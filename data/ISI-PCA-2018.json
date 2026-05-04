@@ -1,0 +1,782 @@
+[
+  {
+    "id": "isi-pca-2018-q01",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Geometry and Counting"
+    },
+    "content": {
+      "questionText": "The number of isosceles (but not equilateral) triangles with integer sides and no side exceeding 10 is",
+      "options": {
+        "A": "65",
+        "B": "75",
+        "C": "81",
+        "D": "90."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q02",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Counting Figures"
+    },
+    "content": {
+      "questionText": "The number of squares in the following figure is [A 4x4 grid]",
+      "options": {
+        "A": "25",
+        "B": "26",
+        "C": "24",
+        "D": "25."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q03",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Factorials and Trailing Zeros"
+    },
+    "content": {
+      "questionText": "The number of trailing zeros in 100! is",
+      "options": {
+        "A": "21",
+        "B": "23",
+        "C": "29",
+        "D": "30."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q04",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Arithmetic Progressions"
+    },
+    "content": {
+      "questionText": "The number of common terms in the two sequences {3, 7, 11,..., 407} and {2, 9, 16,..., 709} is",
+      "options": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "16."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q05",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "System of Equations"
+    },
+    "content": {
+      "questionText": "One needs to choose six real numbers $x_{1},x_{2},...,x_{6}$ such that the product of any five of them is equal to other number. The number of such choices is",
+      "options": {
+        "A": "3",
+        "B": "33",
+        "C": "63",
+        "D": "93."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q06",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Volume and 3D Geometry"
+    },
+    "content": {
+      "questionText": "The volume of the region $S=\\{(x,y,z):|x|+|y|+|z|\\le1\\}$ is",
+      "options": {
+        "A": "$1/6$",
+        "B": "$1/3$",
+        "C": "$2/3$",
+        "D": "$4/3$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q07",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Properties of Primes"
+    },
+    "content": {
+      "questionText": "The greatest common divisor of all numbers of the form $p^{2}-1,$ where $p\\ge7$ is a prime, is",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "24",
+        "D": "48."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q08",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Euclidean Algorithm"
+    },
+    "content": {
+      "questionText": "Let a and b be two positive integers such that $a=k_{1}b+r_{1}$ and $b=k_{2}r_{1}+r_{2},$ where $k_{1}$, $k_{2}$, $r_{1}$, $r_{2}$ are positive integers with $r_{2}<r_{1}<b.$ Then $gcd(a,b)$ is same as",
+      "options": {
+        "A": "$gcd(r_{1},r_{2})$",
+        "B": "$gcd(k_{1},k_{2})$",
+        "C": "$gcd(k_{1},r_{2})$",
+        "D": "$gcd(k_{2},r_{1}).$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q09",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Complex Roots and Unity"
+    },
+    "content": {
+      "questionText": "If $\\alpha$ is a root of $x^{2}-x+1=0$ then $\\alpha^{2018}+\\alpha^{-2018}$ is",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q10",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Permutations with Restrictions"
+    },
+    "content": {
+      "questionText": "A new flag of ISI club is to be designed with 5 vertical strips using some or all of the four colours: green, maroon, red and yellow. In how many ways this can be done so that no two adjacent strips have the same colour?",
+      "options": {
+        "A": "120",
+        "B": "324",
+        "C": "432",
+        "D": "576."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q11",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "System of Linear Equations"
+    },
+    "content": {
+      "questionText": "The value of $\\lambda$ for which the system of linear equations $2x-y-z=12$, $x-2y+z=-4,$ $x+y+\\lambda z=4$ has no solution is",
+      "options": {
+        "A": "2",
+        "B": "-2",
+        "C": "3",
+        "D": "-3."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q12",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank"
+    },
+    "content": {
+      "questionText": "The rank of the matrix $[\\begin{matrix}1&2&3&4\\\\ 5&6&7&8\\\\ 6&8&10&12\\\\ 151&202&373&481\\end{matrix}]$ is",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q13",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Powers and Trace"
+    },
+    "content": {
+      "questionText": "If $A=[\\begin{matrix}2&i\\\\ i&0\\end{matrix}],$ the trace of $A^{10}$ is",
+      "options": {
+        "A": "2",
+        "B": "$2(1+i)$",
+        "C": "0",
+        "D": "$2^{10}.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q14",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Determinants"
+    },
+    "content": {
+      "questionText": "Let A be a $3\\times3$ real matrix with all diagonal entries equal to 0. If $1+i$ is an eigenvalue of A, the determinant of A equals",
+      "options": {
+        "A": "-4",
+        "B": "-2",
+        "C": "2",
+        "D": "4."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q15",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Group Theory (Order of Elements)"
+    },
+    "content": {
+      "questionText": "Let G be a finite group of even order. Then which of the following statements is correct?",
+      "options": {
+        "A": "The number of elements of order 2 in G is even",
+        "B": "The number of elements of order 2 in G is odd",
+        "C": "G has no subgroup of order 2",
+        "D": "None of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q16",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Set Theory and Probability"
+    },
+    "content": {
+      "questionText": "Consider a large village, where only two newspapers $P_{1}$ and $P_{2}$ are available to the families. It is known that the proportion of families (i) not taking $P_{1}$ is 0.48, (ii) not taking $P_{2}$ is 0.58, (iii) taking only $P_{2}$ is 0.30. The probability that a randomly chosen family from the village takes only $P_{1}$ is",
+      "options": {
+        "A": "0.24",
+        "B": "0.28",
+        "C": "0.40",
+        "D": "cannot be determined."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q17",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Conditional Probability"
+    },
+    "content": {
+      "questionText": "There are eight coins, seven of which have the same weight and the other one weighs more. In order to find the coin having more weight, a person randomly chooses two coins and puts one coin on each side of a common balance. If these two coins are found to have the same weight, the person then randomly chooses two more coins from the rest and follows the same method as before. The probability that the coin will be identified at the second draw is",
+      "options": {
+        "A": "$1/2$",
+        "B": "$1/3$",
+        "C": "$1/4$",
+        "D": "$1/6$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q18",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Random Walks"
+    },
+    "content": {
+      "questionText": "Let $A_{1}=(0,0)$, $A_{2}=(1,0)$, $A_{3}=(1,1)$ and $A_{4}=(0,1)$ be the four vertices of a square. A particle starts from the point $A_{1}$ at time 0 and moves either to $A_{2}$ or to $A_{4}$ with equal probability. Similarly, in each of the subsequent steps, it randomly chooses one of its adjacent vertices and moves there. Let T be the minimum number of steps required to cover all four vertices. The probability $P(T=4)$ is",
+      "options": {
+        "A": "0",
+        "B": "$1/16$",
+        "C": "$1/8$",
+        "D": "$1/4$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q19",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Limits and Independent Random Variables"
+    },
+    "content": {
+      "questionText": "Let $X_{1},X_{2},...,X_{n}$ be independent and identically distributed with $P(X_{i}=1)=P(X_{i}=-1)=p$ and $P(X_{i}=0)=1-2p$ for all $i=1,2,...,n$. Define $a_{n}=P(\\prod_{i=1}^{n}X_{i}=1)$, $b_{n}=P(\\prod_{i=1}^{n}X_{i}=-1)$ and $c_{n}=P(\\prod_{i=1}^{n}X_{i}=0).$ Which of the following is true as n tends to infinity?",
+      "options": {
+        "A": "$a_{n}\\rightarrow1/3,b_{n}\\rightarrow1/3,c_{n}\\rightarrow1/3$",
+        "B": "$a_{n}\\rightarrow p, b_{n}\\rightarrow p,c_{n}\\rightarrow1-2p$",
+        "C": "$a_{n}\\rightarrow1/2,b_{n}\\rightarrow1/2,c_{n}\\rightarrow0$",
+        "D": "$a_{n}\\rightarrow0, b_{n}\\rightarrow0, c_{n}\\rightarrow1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q20",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Functions and Probability"
+    },
+    "content": {
+      "questionText": "Consider the set of all functions from $\\{1,2,...,m\\}$ to $\\{1,2,...,n\\}$ where $n>m$. If a function is chosen from this set at random, the probability that it will be strictly increasing is",
+      "options": {
+        "A": "$\\binom{n}{m}/n^{m}$",
+        "B": "$\\binom{n}{m}/m^{n}$",
+        "C": "$\\binom{m+n-1}{m-1}/n^{m}$",
+        "D": "$\\binom{m+n-1}{m}/m^{n}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q21",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Parabola and Tangents"
+    },
+    "content": {
+      "questionText": "The angle between the tangents drawn from the point (1,4) to the parabola $y^{2}=4x$ is",
+      "options": {
+        "A": "$\\pi/2$",
+        "B": "$\\pi/3$",
+        "C": "$\\pi/4$",
+        "D": "$\\pi/6$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q22",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Circles and Area"
+    },
+    "content": {
+      "questionText": "The x-axis divides the circle $x^{2}+y^{2}-6x-4y+5=0$ into two parts. The area of the smaller part is",
+      "options": {
+        "A": "$2\\pi-1$",
+        "B": "$2(\\pi-1)$",
+        "C": "$2\\pi-3$",
+        "D": "$2(\\pi-2)$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q23",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Sequences and Series"
+    },
+    "content": {
+      "questionText": "For $n\\ge1$, let $a_{n}=\\frac{1}{2^{2}}+\\frac{2}{3^{2}}+\\cdot\\cdot\\cdot+\\frac{n}{(n+1)^{2}}$ and $b_{n}=c_{0}+c_{1}r+c_{2}r^{2}+\\cdot\\cdot\\cdot+c_{n}r^{n},$ where $|c_{k}|\\le M$ for all integer k and $|r|<1$ Then",
+      "options": {
+        "A": "both $\\{a_{n}\\}$ and $\\{b_{n}\\}$ are Cauchy sequences",
+        "B": "$\\{a_{n}\\}$ is a Cauchy sequence, but $\\{b_{n}\\}$ is not a Cauchy sequence",
+        "C": "$\\{a_{n}\\}$ is not a Cauchy sequence, but $\\{b_{n}\\}$ is a Cauchy sequence",
+        "D": "neither $\\{a_{n}\\}$ nor $\\{b_{n}\\}$ is a Cauchy sequence."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q24",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Arithmetico-Geometric Progression"
+    },
+    "content": {
+      "questionText": "The sum of the infinite series $1+\\frac{2}{3}+\\frac{6}{3^{2}}+\\frac{10}{3^{3}}+\\frac{14}{3^{4}}+\\cdot\\cdot\\cdot$ is",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q25",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations"
+    },
+    "content": {
+      "questionText": "The solution of the differential equation $(1+x^{2}y^{2})ydx+(x^{2}y^{2}-1)xdy=0$ is",
+      "options": {
+        "A": "$xy=\\log~x-\\log~y+C$",
+        "B": "$xy=\\log~y-\\log~x+C$",
+        "C": "$x^{2}y^{2}=2(\\log~x-\\log~y)+C$",
+        "D": "$x^{2}y^{2}=2(\\log~y-\\log~x)+C.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q26",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Binomial Coefficients"
+    },
+    "content": {
+      "questionText": "Let $C_{i}$ $(i=0,1,...,n)$ be the coefficient of $x^{i}$ in $(1+x)^{n}$. Then $\\frac{C_{0}}{2}-\\frac{C_{1}}{3}+\\frac{C_{2}}{4}-\\cdot\\cdot\\cdot+(-1)^{n}\\frac{C_{n}}{n+2}$ is equal to",
+      "options": {
+        "A": "$\\frac{1}{n+1}$",
+        "B": "$\\frac{1}{n+2}$",
+        "C": "$\\frac{1}{n(n+1)}$",
+        "D": "$\\frac{1}{(n+1)(n+2)}.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q27",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Roots of Polynomials and Monotonicity"
+    },
+    "content": {
+      "questionText": "Number of real solutions of the equation $x^{7}+2x^{5}+3x^{3}+4x=2018$ is",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q28",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Continuity of Functions"
+    },
+    "content": {
+      "questionText": "Consider the following functions $f(x)=\\{\\begin{matrix}1,&|x|\\le1\\\\ 0,&|x|>1\\end{matrix}$ and $g(x)=\\begin{cases}1,&|x|\\le2\\\\ 2,&|x|>2.\\end{cases}$ Define $h_{1}(x)=f(g(x))$ and $h_{2}(x)=g(f(x))$. Which of the following statements is correct?",
+      "options": {
+        "A": "$h_{1}$ and $h_{2}$ are continuous everywhere",
+        "B": "$h_{1}$ is continuous everywhere and $h_{2}$ has discontinuity at $\\pm1$",
+        "C": "$h_{2}$ is continuous everywhere and $h_{1}$ has discontinuity at $\\pm2$",
+        "D": "$h_{1}$ has discontinuity at $\\pm2$ and $h_{2}$ has discontinuity at $\\pm1.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q29",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Leibniz Integral Rule"
+    },
+    "content": {
+      "questionText": "Let f be a continuous function with $f(1)=1$ Define $F(t)=\\int_{t}^{t^{2}}f(x)dx.$ The value of $F^{\\prime}(1)$ is",
+      "options": {
+        "A": "-2",
+        "B": "-1",
+        "C": "1",
+        "D": "2."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2018-q30",
+    "years": [
+      2018
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "Consider the function $f(x)=(1+x+\\frac{x^{2}}{2!}+\\frac{x^{3}}{3!}+...+\\frac{x^{n}}{n!})e^{-x},$ where $n\\ge4$ is a positive integer. Which of the following statements is correct?",
+      "options": {
+        "A": "f has no local extremum",
+        "B": "For every n, f has a local maximum at $x=0$",
+        "C": "f has no local extremum if n is odd and has a local maximum at $x=0$ when n is even",
+        "D": "f has no local extremum if n is even and has a local maximum at $x=0$ when n is odd."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  }
+]

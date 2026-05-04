@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISI Preparation Dashboard</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Prevent dark mode flashing
+        if (localStorage.getItem('isi_theme') === 'dark' || (!localStorage.getItem('isi_theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+        
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        border: "hsl(var(--border))",
+                        input: "hsl(var(--input))",
+                        ring: "hsl(var(--ring))",
+                        background: "hsl(var(--background))",
+                        foreground: "hsl(var(--foreground))",
+                        primary: {
+                            DEFAULT: "hsl(var(--primary))",
+                            foreground: "hsl(var(--primary-foreground))",
+                        },
+                        secondary: {
+                            DEFAULT: "hsl(var(--secondary))",
+                            foreground: "hsl(var(--secondary-foreground))",
+                        },
+                        muted: {
+                            DEFAULT: "hsl(var(--muted))",
+                            foreground: "hsl(var(--muted-foreground))",
+                        },
+                        accent: {
+                            DEFAULT: "hsl(var(--accent))",
+                            foreground: "hsl(var(--accent-foreground))",
+                        },
+                        card: {
+                            DEFAULT: "hsl(var(--card))",
+                            foreground: "hsl(var(--card-foreground))",
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --background: 210 40% 98%;
+            --foreground: 222.2 84% 4.9%;
+            --card: 0 0% 100%;
+            --card-foreground: 222.2 84% 4.9%;
+            --border: 214.3 31.8% 91.4%;
+            --input: 214.3 31.8% 91.4%;
+            --primary: 221.2 83.2% 53.3%;
+            --primary-foreground: 210 40% 98%;
+            --secondary: 210 40% 96.1%;
+            --secondary-foreground: 222.2 47.4% 11.2%;
+            --muted: 210 40% 96.1%;
+            --muted-foreground: 215.4 16.3% 46.9%;
+            --accent: 210 40% 96.1%;
+            --accent-foreground: 222.2 47.4% 11.2%;
+            --ring: 221.2 83.2% 53.3%;
+        }
+        
+        .dark {
+            --background: 0 0% 0%;
+            --foreground: 0 0% 98%;
+            --card: 0 0% 7%;
+            --card-foreground: 0 0% 98%;
+            --border: 0 0% 12%;
+            --input: 0 0% 12%;
+            --primary: 0 0% 98%;
+            --primary-foreground: 0 0% 9%;
+            --secondary: 0 0% 12%;
+            --secondary-foreground: 0 0% 98%;
+            --muted: 0 0% 12%;
+            --muted-foreground: 0 0% 60%;
+            --accent: 0 0% 12%;
+            --accent-foreground: 0 0% 98%;
+            --ring: 0 0% 80%;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: hsl(var(--background)); 
+            color: hsl(var(--foreground)); 
+        }
+        
+        .card {
+            background: hsl(var(--card));
+            border: 1px solid hsl(var(--border));
+        }
+        
+        .katex-display { margin: 0.5em 0; overflow-x: auto; overflow-y: hidden; }
+        
+        .tab-active { 
+            border-bottom: 2px solid hsl(var(--primary)); 
+            color: hsl(var(--primary)); 
+            font-weight: 600; 
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: hsl(var(--muted-foreground) / 0.5); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: hsl(var(--muted-foreground)); }
+        
+        /* Form elements */
+        select, input[type="text"] {
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+            border: 1px solid hsl(var(--border));
+            outline: none;
+        }
+        select:focus, input[type="text"]:focus {
+            border-color: hsl(var(--ring));
+            outline: none;
+        }
+        .dark select option { background-color: hsl(var(--card)); color: hsl(var(--foreground)); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-card border-b border-border sticky top-0 z-20 shadow-sm">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="p-2 bg-primary/10 rounded-lg">
+                    <i data-lucide="graduation-cap" class="w-6 h-6 text-primary"></i>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight text-foreground">ISI Kolkata Maths Prep</h1>
+            </div>
+            <div class="flex items-center gap-6">
+                <nav class="flex gap-2">
+                    <button id="nav-analytics" class="tab-active px-4 py-4 text-sm transition-colors hover:text-foreground" onclick="switchTab('analytics')">
+                        Analytics & Trends
+                    </button>
+                    <button id="nav-practice" class="text-muted-foreground px-4 py-4 text-sm transition-colors hover:text-foreground" onclick="switchTab('practice')">
+                        Practice Arena
+                    </button>
+                </nav>
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full text-muted-foreground hover:bg-muted/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background" aria-label="Toggle Dark Mode">
+                    <i data-lucide="sun" id="theme-icon-light" class="w-5 h-5 hidden"></i>
+                    <i data-lucide="moon" id="theme-icon-dark" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 container mx-auto px-4 py-8">
+        
+        <!-- Loading State -->
+        <div id="loading-state" class="flex flex-col items-center justify-center h-64 gap-4">
+            <i data-lucide="loader-2" class="w-8 h-8 text-primary"></i>
+            <p class="text-muted-foreground">Loading dataset...</p>
+        </div>
+
+        <!-- Analytics View -->
+        <div id="view-analytics" class="hidden space-y-8">
+            <!-- Stats Row -->
+            <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+                <div class="card rounded-md p-6">
+                    <div class="flex flex-row items-center justify-between pb-2">
+                        <h3 class="tracking-tight text-sm font-medium text-muted-foreground">Total Questions</h3>
+                    </div>
+                    <div class="text-3xl font-bold text-foreground" id="stat-total">0</div>
+                </div>
+                <div class="card rounded-md p-6">
+                    <div class="flex flex-row items-center justify-between pb-2">
+                        <h3 class="tracking-tight text-sm font-medium text-muted-foreground">Unique Topics</h3>
+                    </div>
+                    <div class="text-3xl font-bold text-foreground" id="stat-topics">0</div>
+                </div>
+                <div class="card rounded-md p-6">
+                    <div class="flex flex-row items-center justify-between pb-2">
+                        <h3 class="tracking-tight text-sm font-medium text-muted-foreground">Repeated Questions</h3>
+                    </div>
+                    <div class="text-3xl font-bold text-foreground" id="stat-repeats">0</div>
+                </div>
+                <div class="card rounded-md p-6">
+                    <div class="flex flex-row items-center justify-between pb-2">
+                        <h3 class="tracking-tight text-sm font-medium text-muted-foreground">Years Covered</h3>
+                    </div>
+                    <div class="text-3xl font-bold text-foreground" id="stat-years">0</div>
+                </div>
+            </div>
+
+            <!-- ===================== MENTOR ANALYSIS ===================== -->
+            
+            <!-- Section Header -->
+            <div class="border-b border-border pb-3">
+                <h2 class="text-base font-semibold text-foreground">Mentor Analysis — ISI MTech CSA (PCA Paper)</h2>
+                <p class="text-xs text-muted-foreground mt-1">Based on 273 questions from 2017–2026. Read this before you open the Practice Arena.</p>
+            </div>
+
+            <!-- Row 1: What the exam actually is -->
+            <div class="card rounded-md p-5 space-y-3">
+                <h3 class="font-semibold text-foreground">What This Exam Actually Tests</h3>
+                <p class="text-sm text-foreground leading-relaxed">
+                    The PCA paper is <strong>30 MCQs in 2 hours</strong>, mixing Mathematics and Computer Science. From 10 years of data:
+                    <strong>71.4% questions are pure Mathematics</strong>, 15.8% are Discrete Mathematics, and 12.8% are core CS (Algorithms, TOC, Digital Logic).
+                    This is not a CS exam with math sprinkled in — it is fundamentally a <em>mathematics exam</em> that now has a growing CS component.
+                </p>
+                <p class="text-sm text-foreground leading-relaxed">
+                    The difficulty distribution is brutal: <strong>52% Medium, 32% Hard, 16% Easy</strong>. Only 5 of every 30 questions are straightforward.
+                    The exam is testing whether you can think under pressure, not whether you memorized formulas.
+                    Most questions require applying 2–3 concepts together, not recalling one.
+                </p>
+            </div>
+
+            <!-- Row 2: Three columns -->
+            <div class="grid gap-6 md:grid-cols-3">
+                
+                <!-- Topic Priority -->
+                <div class="card rounded-md p-5">
+                    <h3 class="font-semibold text-foreground mb-1">Topic Priority (2021–2026)</h3>
+                    <p class="text-xs text-muted-foreground mb-4">Where to spend your preparation time</p>
+                    <div class="space-y-1 text-sm">
+                        <div class="mb-5">
+                            <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded bg-red-600/10 text-red-500 border border-red-600/20 mb-3">Tier 1 — Non-Negotiable</span>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Calculus</span><span class="text-muted-foreground text-xs">~3.7/yr · 22 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Linear Algebra</span><span class="text-muted-foreground text-xs">~3.0/yr · 18 questions</span></div>
+                            <p class="text-xs text-muted-foreground mt-3 leading-relaxed">Together these two guarantee 6–7 questions every paper. Master them completely — limits, continuity, differentiability, integration techniques, sequences for Calculus; eigenvalues, rank, determinants, linear transformations for Linear Algebra.</p>
+                        </div>
+                        <div class="mb-5">
+                            <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-600/10 text-amber-500 border border-amber-600/20 mb-3">Tier 2 — High Yield</span>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Graph Theory</span><span class="text-muted-foreground text-xs">~2.0/yr · 12 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Theory of Computation</span><span class="text-muted-foreground text-xs">~1.8/yr · 11 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Logic</span><span class="text-muted-foreground text-xs">~1.7/yr · 10 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Combinatorics</span><span class="text-muted-foreground text-xs">~1.5/yr · 9 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Probability</span><span class="text-muted-foreground text-xs">~1.5/yr · 9 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Algorithms</span><span class="text-muted-foreground text-xs">~1.5/yr · 9 questions</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Algebra</span><span class="text-muted-foreground text-xs">~1.5/yr · 9 questions</span></div>
+                        </div>
+                        <div>
+                            <span class="inline-block text-[10px] font-semibold px-2 py-0.5 rounded bg-blue-600/10 text-blue-500 border border-blue-600/20 mb-3">Tier 3 — Know the Basics</span>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Real Analysis</span><span class="text-muted-foreground text-xs">~1.2/yr</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Number Theory</span><span class="text-muted-foreground text-xs">~1.0/yr</span></div>
+                            <div class="flex justify-between py-2 border-b border-border"><span>Abstract Algebra</span><span class="text-muted-foreground text-xs">~0.5/yr</span></div>
+                            <div class="flex justify-between py-2"><span>Complex Numbers</span><span class="text-muted-foreground text-xs">~0.3/yr (tapering)</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trend Shift -->
+                <div class="card rounded-md p-5">
+                    <h3 class="font-semibold text-foreground mb-1">The 2023 Shift</h3>
+                    <p class="text-xs text-muted-foreground mb-4">The most important thing to understand about this exam</p>
+                    <div class="space-y-3 text-sm">
+                        <p class="text-foreground leading-relaxed">From 2017 to 2021, this was almost a <strong>pure mathematics paper</strong>. Calculus alone had <strong>10 questions in both 2020 and 2021</strong>. CS topics barely appeared.</p>
+                        <p class="text-foreground leading-relaxed">In 2023, everything changed. Graph Theory jumped from 0 to 6 questions. Theory of Computation appeared with 6 questions. This CS push has been sustained through 2024, 2025, and 2026.</p>
+                        <div class="border border-border rounded-md p-4 space-y-2 text-xs font-mono bg-muted/20">
+                            <div class="flex justify-between items-center"><span>Graph Theory</span><span>0.0 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-emerald-500 font-bold">2.0/yr</span></span></div>
+                            <div class="flex justify-between items-center"><span>TOC</span><span>0.0 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-emerald-500 font-bold">1.8/yr</span></span></div>
+                            <div class="flex justify-between items-center"><span>Logic</span><span>0.2 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-emerald-500 font-bold">1.7/yr</span></span></div>
+                            <div class="flex justify-between items-center"><span>Algorithms</span><span>0.0 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-emerald-500 font-bold">1.5/yr</span></span></div>
+                            <div class="flex justify-between items-center"><span>Calculus</span><span>6.5 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-red-500 font-bold">3.7/yr</span></span></div>
+                            <div class="flex justify-between items-center"><span>Coord. Geometry</span><span>1.5 <i data-lucide="arrow-right" class="inline w-3 h-3 text-muted-foreground mx-1"></i> <span class="text-red-500 font-bold">0.3/yr</span></span></div>
+                        </div>
+                        <p class="text-foreground leading-relaxed">Calculus is still the single biggest topic, but its dominance has halved. <strong>Do not ignore CS topics thinking this is purely a math exam</strong> — in 2023, 12 out of 30 questions were from CS/Discrete Math.</p>
+                        <p class="text-foreground leading-relaxed">The trend will likely continue. Budget at least <strong>4–5 questions from CS topics</strong> in your mental model for the 2027 exam.</p>
+                    </div>
+                </div>
+
+                <!-- Strategy -->
+                <div class="card rounded-md p-5">
+                    <h3 class="font-semibold text-foreground mb-1">Exam Strategy</h3>
+                    <p class="text-xs text-muted-foreground mb-4">+4 correct · 0 wrong · +1 unattempt · 120 total</p>
+                    <div class="space-y-3 text-sm text-foreground">
+                        <div class="border border-border rounded-md p-3 text-xs space-y-1">
+                            <p class="font-semibold">Score targets to be competitive</p>
+                            <div class="flex justify-between"><span>22 correct + 8 skip</span><span class="font-mono">88 + 8 = 96</span></div>
+                            <div class="flex justify-between"><span>24 correct + 6 skip</span><span class="font-mono">96 + 6 = 102</span></div>
+                            <div class="flex justify-between"><span>26 correct + 4 skip</span><span class="font-mono">104 + 4 = 108</span></div>
+                            <p class="text-muted-foreground mt-1">Most people score 80–100. 96+ is a strong score.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">The Skip Rule</p>
+                            <p class="leading-relaxed">Skipping gives +1. A random guess on 4 options gives an expected value of +1 (= +4 × 0.25). So random guessing is exactly as good as skipping — the exam is designed this way. <strong>Only attempt if you can eliminate at least 2 wrong options.</strong> Then your EV is +4 × 0.5 = +2, which beats skipping.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">Time Allocation</p>
+                            <p class="leading-relaxed">2 hours = 120 min for 30 questions = 4 min/question average. But don't spread evenly. Spend the first 60 min on Calculus + Linear Algebra questions — these are solvable and high volume. Then tackle the CS questions which are often binary (you know it or you don't). Spend the last 20 min on harder algebra/probability where careful reading helps.</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold mb-1">On Hard Questions</p>
+                            <p class="leading-relaxed">32% of questions are Hard. Don't spend more than 6 minutes on any single question. Mark it, skip, and come back. A question you can't solve in 6 min is unlikely to be solved in 10 min under exam stress.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Repeated Questions -->
+            <div class="card rounded-md p-5">
+                <h3 class="font-semibold text-foreground mb-1">Question Patterns That Have Repeated — Study These First</h3>
+                <p class="text-xs text-muted-foreground mb-4">20 questions appeared more than once in the 2017–2026 data. These concept-types are clearly favourites of the paper setters.</p>
+                <div class="grid gap-x-12 gap-y-6 md:grid-cols-2 text-sm">
+                    <div class="space-y-1">
+                        <div onclick="openQuestionModal('isi-pca-2021-q03')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">System of linear equations with infinite solutions — existence and characterization (Linear Algebra)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q04')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Integration by substitution: $\int x^3 f(x^2)\,dx$ pattern (Calculus)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q05')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Combinatorial binomial identity products: $(^nC_0+^nC_1)(^nC_1+^nC_2)\cdots$ (Combinatorics)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q08')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Eigenvalue of $Adj(A)$ when $A$ is a 4×4 matrix (Linear Algebra)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q12')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Number of distinct even divisors of $\prod_{k=1}^5 k!$ (Number Theory)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q11')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">AP and GP mixed: $a, b, c$ in AP and $a^2, b^2, c^2$ in GP (Algebra)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q16')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Series convergence test: $\sum \frac{3\cdot6\cdot9\cdots3n}{7\cdot10\cdots}$ type (Real Analysis)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q02')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Fair dice sum probability — conditional events (Probability)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q20')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Number of real roots of a cubic polynomial $x^3-2x+7$ (Algebra)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q07')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Let $S$ be a set of $n$ elements — number of functions with property (Combinatorics)</span></div>
+                    </div>
+                    <div class="space-y-1">
+                        <div onclick="openQuestionModal('isi-pca-2021-q17')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Eigenvalue relationship: $A$ and $B$ share eigenvalues — $AB$ vs $BA$ (Linear Algebra)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q09')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Integral inequality: $\frac{1}{\sqrt{a}}\int_1^a f(x)\,dx$ type (Calculus)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q10')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Continuous functions on $[0,1]$ forming a set with specified property (Real Analysis)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q14')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Recurrence/sequence $\{x_n\}$ with $\alpha \in (0,1)$ — convergence analysis (Calculus)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q15')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">Straight line through intersection of two lines (Coordinate Geometry)</span></div>
+                        <div onclick="openQuestionModal('isi-pca-2021-q27')" class="flex items-start gap-3 py-2 border-b border-border cursor-pointer hover:bg-muted/50 transition-colors -mx-2 px-2 rounded"><span class="shrink-0 text-[10px] font-bold px-1.5 py-0.5 rounded bg-purple-600/10 text-purple-500 border border-purple-600/20">2×</span><span class="math-content leading-relaxed">$g'(x) = f(x) \Rightarrow \int x^3 f(x^2)\,dx$ — chain rule + integration (Calculus)</span></div>
+                        
+                        <div class="flex items-start gap-3 py-3 col-span-2 mt-4 bg-muted/30 p-4 rounded-md border border-border">
+                            <i data-lucide="info" class="w-5 h-5 text-primary shrink-0"></i>
+                            <span class="text-muted-foreground text-sm leading-relaxed">Click any question above to view its full statement and options. You can also use the <strong class="text-foreground">Repeated Only</strong> filter in the Practice Arena to drill all of these specific problems until you can solve them automatically.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Focus Areas -->
+            <div class="card rounded-md p-6">
+                <h3 class="font-semibold text-foreground mb-6 text-lg">Where to Focus Your Remaining Preparation</h3>
+                <div class="grid gap-8 md:grid-cols-2 text-sm text-foreground">
+                    <div class="space-y-4">
+                        <div class="pb-2 border-b border-border">
+                            <h4 class="font-semibold text-foreground flex items-center gap-2">
+                                <i data-lucide="pi" class="w-4 h-4 text-primary"></i> Mathematics <span class="text-muted-foreground font-normal text-xs">(must be rock solid)</span>
+                            </h4>
+                        </div>
+                        <ul class="space-y-4 text-foreground leading-relaxed list-none">
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i> <span><strong>Calculus:</strong> Limits using L'Hôpital and squeeze, continuity/differentiability (standard discontinuity types), definite integrals with substitution, improper integrals, sequences/series convergence (ratio test, comparison).</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i> <span><strong>Linear Algebra:</strong> Rank-nullity, system of equations (consistency conditions), eigenvalues of functions of matrices (e.g., $A^2$, $Adj(A)$, $A^{-1}$), diagonalization, linear transformations and their matrices.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i> <span><strong>Combinatorics:</strong> Binomial identities, inclusion-exclusion, pigeonhole, counting functions/bijections/surjections, recurrences.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i> <span><strong>Probability:</strong> Conditional probability, Bayes, random variables, expectation/variance from first principles. The dice/coin/card problems are straightforward if you know Bayes well.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i> <span><strong>Algebra:</strong> Roots of polynomials (Descartes, Vieta), AP/GP/HP mixed, inequalities (AM-GM, Cauchy).</span></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="pb-2 border-b border-border">
+                            <h4 class="font-semibold text-foreground flex items-center gap-2">
+                                <i data-lucide="cpu" class="w-4 h-4 text-emerald-500"></i> CS / Discrete Math <span class="text-muted-foreground font-normal text-xs">(the new battleground)</span>
+                            </h4>
+                        </div>
+                        <ul class="space-y-4 text-foreground leading-relaxed list-none">
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span><strong>Graph Theory:</strong> Planarity (Euler's formula), bipartite graphs, Hamiltonian/Eulerian conditions, graph coloring, spanning trees. 2023 had 6 graph questions — this is now a major topic.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span><strong>TOC:</strong> DFA/NFA state minimization, regular languages and closure properties, CFLs and pushdown automata, decidability. Questions are usually conceptual, not computation-heavy.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span><strong>Logic:</strong> Propositional logic (tautology, satisfiability), predicate logic (quantifier manipulation), truth tables. These are typically Easy-Medium and quick to solve.</span></li>
+                            <li class="flex gap-3 items-start"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i> <span><strong>Algorithms:</strong> Worst-case complexity (sorting, searching), divide-and-conquer recurrences (Master theorem), basic dynamic programming patterns.</span></li>
+                            <li class="flex gap-3 items-start mt-6 pt-4 border-t border-border/50"><i data-lucide="x-circle" class="w-4 h-4 text-muted-foreground shrink-0 mt-0.5"></i> <span class="text-muted-foreground"><strong>Skip:</strong> Digital Logic, Data Structures, Coordinate Geometry — appeared once or twice, not worth deep preparation unless you have time.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 1 -->
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-7">
+                <div class="card rounded-md p-6 col-span-4 flex flex-col">
+                    <div class="flex flex-col space-y-1.5 mb-6">
+                        <h3 class="font-semibold text-lg tracking-tight text-foreground">Subject Trends Over Years</h3>
+                        <p class="text-sm text-muted-foreground">How the focus on subjects has shifted.</p>
+                    </div>
+                    <div class="relative w-full flex-1" style="min-height: 300px; max-height: 400px;">
+                        <canvas id="chart-subject-trends"></canvas>
+                    </div>
+                </div>
+                <div class="card rounded-md p-6 col-span-3 flex flex-col">
+                    <div class="flex flex-col space-y-1.5 mb-6">
+                        <h3 class="font-semibold text-lg tracking-tight text-foreground">Subject Distribution</h3>
+                        <p class="text-sm text-muted-foreground">Overall proportion of Subjects.</p>
+                    </div>
+                    <div class="relative w-full flex-1 flex items-center justify-center" style="min-height: 300px; max-height: 400px;">
+                        <canvas id="chart-subjects"></canvas>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Charts Row 2 -->
+            <div class="card rounded-md p-6 flex flex-col">
+                <div class="flex flex-col space-y-1.5 mb-6">
+                    <h3 class="font-semibold text-lg tracking-tight text-foreground">Most Frequently Tested Topics</h3>
+                </div>
+                <div class="relative w-full" style="height: 400px;">
+                    <canvas id="chart-topics"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Practice View -->
+        <div id="view-practice" class="hidden grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Sidebar Filters -->
+            <div class="md:col-span-1 space-y-6 sticky top-24 h-fit">
+                <div class="card rounded-md p-5 space-y-5">
+                    <div class="flex items-center gap-2 border-b border-border pb-3">
+                        <i data-lucide="filter" class="w-4 h-4 text-primary"></i>
+                        <h3 class="font-semibold text-foreground">Filters</h3>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Search</label>
+                        <div class="relative">
+                            <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground"></i>
+                            <input type="text" id="filter-search" placeholder="Keywords..." class="flex h-11 w-full rounded-md border border-input pl-9 pr-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Subject</label>
+                        <select id="filter-subject" class="flex h-11 w-full rounded-md border border-input px-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                            <option value="">All Subjects</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Topic</label>
+                        <select id="filter-topic" class="flex h-11 w-full rounded-md border border-input px-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                            <option value="">All Topics</option>
+                        </select>
+                    </div>
+                    
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Year Range</label>
+                        <div class="flex items-center gap-2">
+                            <select id="filter-year-min" class="flex h-11 w-full rounded-md border border-input px-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                                <option value="">From</option>
+                            </select>
+                            <span class="text-muted-foreground text-xs font-medium">to</span>
+                            <select id="filter-year-max" class="flex h-11 w-full rounded-md border border-input px-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                                <option value="">To</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Difficulty</label>
+                        <select id="filter-difficulty" class="flex h-11 w-full rounded-md border border-input px-3 py-2 text-sm shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary bg-background text-foreground">
+                            <option value="">All Difficulties</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="pt-4 border-t border-border space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer">
+                            <div class="relative flex items-center justify-center">
+                                <input type="checkbox" id="filter-repeating" class="peer sr-only">
+                                <div class="w-5 h-5 rounded border-2 border-muted-foreground peer-checked:bg-primary peer-checked:border-primary"></div>
+                                <i data-lucide="check" class="absolute w-3.5 h-3.5 text-primary-foreground opacity-0 peer-checked:opacity-100"></i>
+                            </div>
+                            <span class="text-sm font-medium text-foreground">Highly Repeated Only</span>
+                        </label>
+                        
+                        <label class="flex items-center gap-3 cursor-pointer">
+                            <div class="relative flex items-center justify-center">
+                                <input type="checkbox" id="filter-flagged" class="peer sr-only">
+                                <div class="w-5 h-5 rounded border-2 border-muted-foreground peer-checked:bg-red-500 peer-checked:border-red-500"></div>
+                                <i data-lucide="check" class="absolute w-3.5 h-3.5 text-white opacity-0 peer-checked:opacity-100"></i>
+                            </div>
+                            <span class="text-sm font-medium text-foreground">Flagged for Review</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question List -->
+            <div class="md:col-span-3 space-y-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 card p-4 rounded-md">
+                    <div class="flex items-center gap-2">
+                        <h2 class="text-lg font-bold text-foreground" id="results-count">0 Questions</h2>
+                    </div>
+                    <div class="flex items-center gap-3 w-full sm:w-auto">
+                        <span class="text-sm font-medium text-muted-foreground whitespace-nowrap">Sort by:</span>
+                        <select id="sort-select" class="h-10 w-full sm:w-auto rounded-md border border-input bg-transparent px-3 py-1 text-sm shadow-sm focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary cursor-pointer">
+                            <option value="year-desc">Newest First</option>
+                            <option value="year-asc">Oldest First</option>
+                            <option value="repeats-desc">Most Repeated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="questions-container" class="space-y-5">
+                    <!-- Questions will be injected here -->
+                </div>
+                
+                <div id="pagination" class="flex justify-center items-center gap-2 mt-8 pb-8">
+                    <!-- Pagination buttons -->
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

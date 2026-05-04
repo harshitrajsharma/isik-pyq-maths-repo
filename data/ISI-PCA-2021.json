@@ -1,0 +1,802 @@
+[
+  {
+    "id": "isi-pca-2021-q01",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and Continuity"
+    },
+    "content": {
+      "questionText": "Suppose $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ is a continuous function such that $f(x)=\\frac{2-\\sqrt{x+4}}{\\sin~2x}$ for all $x\\ne0$. Then the value of $f(0)$ is",
+      "options": {
+        "A": "$-\\frac{1}{8}$",
+        "B": "$\\frac{1}{8}$",
+        "C": "0",
+        "D": "$-\\frac{1}{4}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q02",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Conditional Probability"
+    },
+    "content": {
+      "questionText": "A person throws a pair of fair dice. If the sum of the numbers on the dice is a perfect square, then the probability that the number 3 appeared on at least one of the dice is",
+      "options": {
+        "A": "$1/9$",
+        "B": "$4/7$",
+        "C": "$1/18$",
+        "D": "$7/36$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q03",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "System of Linear Equations"
+    },
+    "content": {
+      "questionText": "Consider the system of linear equations: $x+y+z=5$, $2x+2y+3z=4$. Then",
+      "options": {
+        "A": "the system is inconsistent",
+        "B": "the system has a unique solution",
+        "C": "the system has infinitely many solutions",
+        "D": "none of the above is true"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q04",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Integration by Parts and Substitution"
+    },
+    "content": {
+      "questionText": "If $g^{\\prime}(x)=f(x)$ then $\\int x^{3}f(x^{2})dx$ is given by",
+      "options": {
+        "A": "$x^{2}g(x^{2})-\\int xg(x^{2})dx+C$",
+        "B": "$\\frac{1}{2}x^{2}g(x^{2})-\\int xg(x^{2})dx+C$",
+        "C": "$2x^{2}g(x^{2})-\\int xg(x^{2})dx+C$",
+        "D": "$x^{2}g(x^{2})-\\frac{1}{2}\\int xg(x^{2})dx+C$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q05",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Binomial Coefficients"
+    },
+    "content": {
+      "questionText": "If $(^{n}C_{0}+^{n}C_{1})(^{n}C_{1}+^{n}C_{2})\\cdot\\cdot\\cdot(^{n}C_{n-1}+^{n}C_{n})=k^{n}C_{0}^{n}C_{1}\\cdot\\cdot\\cdot^{n}C_{n-1},$ then k is equal to",
+      "options": {
+        "A": "$\\frac{(n+1)^{n}}{n!}$",
+        "B": "$\\frac{n^{n}}{n!}$",
+        "C": "$\\frac{(n+1)^{n}}{nn!}$",
+        "D": "$\\frac{(n+1)^{n+1}}{n!}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q06",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Sequences of Functions"
+    },
+    "content": {
+      "questionText": "Let $\\{f_{n}\\}$ be a sequence of functions defined as follows: $f_{n}(x)=x^{n}\\cos(2\\pi nx)$ $x\\in[-1,1]$. Then $\\lim_{n\\rightarrow\\infty}f_{n}(x)$ exists if and only if x belongs to the interval",
+      "options": {
+        "A": "(-1,1)",
+        "B": "[-1,1)",
+        "C": "[0, 1]",
+        "D": "(-1,1]"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q07",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Set Theory and Subsets"
+    },
+    "content": {
+      "questionText": "Let S be a set of n elements. The number of ways in which n distinct non-empty subsets $X_{1},...,X_{n}$ of S can be chosen such that $X_{1}\\subseteq X_{2}...\\subseteq X_{n}$ is",
+      "options": {
+        "A": "$\\binom{n}{1}\\binom{n}{2}\\cdot\\cdot\\cdot\\binom{n}{n}$",
+        "B": "1",
+        "C": "n!",
+        "D": "$2^{n}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q08",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Adjoint and Matrix Rank"
+    },
+    "content": {
+      "questionText": "Let A be a $4\\times4$ matrix such that both A and Adj(A) are non-null. If det A = 0 then the rank of A is",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q09",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Definite Integrals and Inequalities"
+    },
+    "content": {
+      "questionText": "The set of all a satisfying the inequality $\\frac{1}{\\sqrt{a}}\\int_{1}^{a}(\\frac{3}{2}\\sqrt{x}+1-\\frac{1}{\\sqrt{x}})dx<4$ is equal to the interval",
+      "options": {
+        "A": "(-5,-2)",
+        "B": "(1,4)",
+        "C": "(0,2)",
+        "D": "(0,4)"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q10",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Function Spaces and Linear Transformations"
+    },
+    "content": {
+      "questionText": "Let $C_{0}$ be the set of all continuous functions $f:[0,1]\\rightarrow\\mathbb{R}$ and $C_{1}$ be the set of all differentiable functions $g:[0,1]\\rightarrow\\mathbb{R}$ such that the derivative $g^{\\prime}$ is continuous. (Here, differentiability at 0 means right differentiability and differentiability at 1 means left differentiability.) If $T:C_{1}\\rightarrow C_{0}$ is defined by $T(g)=g^{\\prime}$ then",
+      "options": {
+        "A": "T is one-to-one and onto",
+        "B": "T is one-to-one but not onto",
+        "C": "T is onto but not one-to-one",
+        "D": "T is neither one-to-one nor onto."
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q11",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Sequences and Series (AP & GP)"
+    },
+    "content": {
+      "questionText": "Suppose a, b, c are in A.P. and $a^{2}$, $b^{2}$ $c^{2}$ are in G.P. If $a<b<c$ and $a+b+c=\\frac{3}{2}$, then the value of a is",
+      "options": {
+        "A": "$\\frac{1}{2\\sqrt{2}}$",
+        "B": "$-\\frac{1}{2\\sqrt{2}}$",
+        "C": "$\\frac{1}{2}-\\frac{1}{\\sqrt{3}}$",
+        "D": "$\\frac{1}{2}-\\frac{1}{\\sqrt{2}}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q12",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Divisors and Factorials"
+    },
+    "content": {
+      "questionText": "The number of distinct even divisors of $\\prod_{k=1}^{5}k!$ is",
+      "options": {
+        "A": "24",
+        "B": "32",
+        "C": "64",
+        "D": "72"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q13",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Double Integrals"
+    },
+    "content": {
+      "questionText": "Let D be the triangular region in the xy-plane with vertices at (0,0), (0,1) and (1, 1). Then the value of $\\int\\int_{D}\\frac{2}{1+x^{2}}dx~dy$ is",
+      "options": {
+        "A": "$\\frac{\\pi}{2}$",
+        "B": "$\\frac{\\pi}{2}-ln~2$",
+        "C": "2ln 2",
+        "D": "ln 2"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q14",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Recurrence Relations and Limits"
+    },
+    "content": {
+      "questionText": "Given a real number $\\alpha\\in(0,1)$ define a sequence $\\{x_{n}\\}_{n\\ge0}$ by the following recurrence relation: $x_{n+1}=\\alpha x_{n}+(1-\\alpha)x_{n-1}$, $n>1$. If $\\lim_{n\\rightarrow\\infty}x_{n}=l$ then the value of l is",
+      "options": {
+        "A": "$\\frac{\\alpha x_{0}+x_{1}}{1-\\alpha}$",
+        "B": "$\\frac{\\alpha x_{0}+x_{1}}{2-\\alpha}$",
+        "C": "$\\frac{(1-\\alpha)x_{0}+x_{1}}{2-\\alpha}$",
+        "D": "$\\frac{(1-\\alpha)x_{1}+x_{0}}{2-\\alpha}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q15",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Straight Lines and Intercepts"
+    },
+    "content": {
+      "questionText": "A straight line passes through the intersection of the lines given by $3x-4y+1=0$ and $5x+y=1$ and makes equal intercepts of the same sign on the coordinate axes. The equation of the straight line is",
+      "options": {
+        "A": "$23x-23y+11=0$",
+        "B": "$23x-23y-11=0$",
+        "C": "$23x+23y+11=0$",
+        "D": "$23x+23y-11=0$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q16",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Power Series and Radius of Convergence"
+    },
+    "content": {
+      "questionText": "The series $\\sum_{n}\\frac{3\\cdot6\\cdot9\\cdot\\cdot\\cdot3n}{7\\cdot10\\cdot13\\cdot\\cdot\\cdot(3n+4)}x^{n},$ $x>0$",
+      "options": {
+        "A": "converges for $0<x\\le1$ and diverges for $x>1$",
+        "B": "converges for all $x>0$",
+        "C": "converges for $0<x<\\frac{1}{2}$ and diverges for $x\\ge\\frac{1}{2}$",
+        "D": "converges for $\\frac{1}{2}<x<1$ and diverges for $0<x\\le\\frac{1}{2}$, $x\\ge1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q17",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Commutators and Eigenvalues"
+    },
+    "content": {
+      "questionText": "Suppose A and B are two square matrices such that the largest eigenvalue of (AB - BA) is positive. Then the smallest eigen value of (AB - BA)",
+      "options": {
+        "A": "must be positive",
+        "B": "must be negative",
+        "C": "must be 0",
+        "D": "is none of the above"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q18",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Multivariable Calculus (Saddle Points)"
+    },
+    "content": {
+      "questionText": "The number of saddle points of the function $f(x,y)=2x^{4}-x^{2}+3y^{2}$ is",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "none of the above"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q19",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Cyclic Groups"
+    },
+    "content": {
+      "questionText": "Suppose G is a cyclic group and a, $b\\in G.$ There does not exist any $x\\in G$ such that $x^{2}=a$. Also, there does not exist an $y\\in G$ such that $y^{2}=b$. Then,",
+      "options": {
+        "A": "there exists an element $g\\in G$ such that $g^{2}=ab$.",
+        "B": "there exists an element $g\\in G$ such that $g^{3}=ab$.",
+        "C": "the smallest exponent $k>1$ such that $g^{k}=ab$ for some $g\\in G$ is 4.",
+        "D": "none of the above is true."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q20",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "The number of real roots of the polynomial $x^{3}-2x+7$ is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q21",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvectors and Null Space"
+    },
+    "content": {
+      "questionText": "Suppose that a $3\\times3$ matrix A has an eigen value 1. If the matrix $A+I$ is equal to $[\\begin{matrix}1&0&-2\\\\ 0&0&0\\\\ 0&0&0\\end{matrix}]$ then the eigen vectors of A corresponding to the eigenvalue -1 are in the form,",
+      "options": {
+        "A": "$[\\begin{matrix}2t\\\\ 0\\\\ t\\end{matrix}], t\\in\\mathbb{R}$",
+        "B": "$[\\begin{matrix}2t\\\\ s\\\\ t\\end{matrix}], s,t\\in\\mathbb{R}$",
+        "C": "$[\\begin{matrix}t\\\\ 0\\\\ -2t\\end{matrix}], t\\in\\mathbb{R}$",
+        "D": "$[\\begin{matrix}t\\\\ s\\\\ 2t\\end{matrix}], s,t\\in\\mathbb{R}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q22",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Directional Derivatives"
+    },
+    "content": {
+      "questionText": "Consider the function $f:\\mathbb{R}^{2}\\rightarrow\\mathbb{R}$ defined by $f(x,y)=x^{2}(y-1)$. For $\\vec{u}=(\\frac{1}{2},\\frac{1}{2})$ and $\\vec{v}=(3,4)$ the value of the limit $\\lim_{t\\rightarrow0}\\frac{f(\\vec{u}+t\\vec{v})-f(\\vec{u})}{t}$ is",
+      "options": {
+        "A": "$\\frac{3}{4}$",
+        "B": "$\\frac{6}{13}$",
+        "C": "$-\\frac{1}{2}$",
+        "D": "none of the above"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q23",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Ordinary Differential Equations"
+    },
+    "content": {
+      "questionText": "Suppose $\\phi$ is a solution of the differential equation $y^{\\prime\\prime}-y^{\\prime}-2y=0$ such that $\\phi(0)=1$ and $\\phi^{\\prime}(0)=5$ Then",
+      "options": {
+        "A": "$\\phi(x)\\rightarrow\\infty$ as $|x|\\rightarrow\\infty$",
+        "B": "$\\phi(x)\\rightarrow-\\infty$ as $|x|\\rightarrow\\infty$",
+        "C": "$\\phi(x)\\rightarrow-\\infty$ as $x\\rightarrow-\\infty$",
+        "D": "$\\phi(x)\\rightarrow\\infty$ as $x\\rightarrow-\\infty$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q24",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Order Statistics and Maxima"
+    },
+    "content": {
+      "questionText": "A fair die is rolled five times. What is the probability that the largest number rolled is 5?",
+      "options": {
+        "A": "$5/6$",
+        "B": "$1/6$",
+        "C": "$1-(1/6)^{6}$",
+        "D": "$(5/6)^{5}-(2/3)^{5}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q25",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Permutations and Arrangements"
+    },
+    "content": {
+      "questionText": "Two rows of n chairs, facing each other, are laid out. The number of different ways that n couples can sit on these chairs such that each person sits directly opposite to his/her partner is",
+      "options": {
+        "A": "n!",
+        "B": "$n!/2$",
+        "C": "$2^{n}n!$",
+        "D": "$2n!$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q26",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Analysis",
+      "concept": "Exponential Function Mappings"
+    },
+    "content": {
+      "questionText": "Consider the function $f:\\mathbb{C}\\rightarrow\\mathbb{C}$ defined on the complex plane C by $f(z)=e^{z}$. For a real number $c>0$, let $A=\\{f(z)|$ Re $z=c\\}$ and $B=\\{f(z)|$ Im z = c\\}. Then",
+      "options": {
+        "A": "both A and B are straight line segments",
+        "B": "A is a circle and B is a straight line segment",
+        "C": "A is a straight line segment and B is a circle",
+        "D": "both A and B are circles"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q27",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inverse Functions and Bijectivity"
+    },
+    "content": {
+      "questionText": "Consider two real valued functions f and g given by $f(x)=\\frac{x}{x-1}$ for $x>1$, and $g(x)=7-x^{3}$ for $x\\in\\mathbb{R}$. Which of the following statements about inverse functions is true?",
+      "options": {
+        "A": "Neither $f^{-1}$ nor $g^{-1}$ exists",
+        "B": "$f^{-1}$ exists, but not $g^{-1}$",
+        "C": "$f^{-1}$ does not exist, but $g^{-1}$ does",
+        "D": "Both $f^{-1}$ and $g^{-1}$ exist."
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q28",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Circles"
+    },
+    "content": {
+      "questionText": "A circle is drawn with centre at (-1, 1) touching $x^{2}+y^{2}-4x+6y-3=0$ externally. Then the circle touches",
+      "options": {
+        "A": "both the axes",
+        "B": "only the x-axis",
+        "C": "none of the two axes",
+        "D": "only the y-axis"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q29",
+    "years": [
+      2021
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Functional Equations and Derivatives"
+    },
+    "content": {
+      "questionText": "Let $f(x-y)=\\frac{f(x)}{f(y)}$ for all x, $y\\in\\mathbb{R}$ and $f^{\\prime}(0)=p$, $f^{\\prime}(5)=q$. Then the value of $f^{\\prime}(-5)$ is",
+      "options": {
+        "A": "q",
+        "B": "-q",
+        "C": "$\\frac{p}{q}$",
+        "D": "$\\frac{p^{2}}{q}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2021-q30",
+    "years": [
+      2021,
+      2023
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank and Determinants"
+    },
+    "content": {
+      "questionText": "Let $A=[\\begin{matrix}a&1&1\\\\ b&a&1\\\\ 1&1&1\\end{matrix}]$. The number of elements in the set $\\{(a,b)\\in\\mathbb{Z}^{2}:0\\le a,b\\le2021,rank(A)=2\\}$ is",
+      "options": {
+        "A": "2021",
+        "B": "2020",
+        "C": "$2021^{2}-1$",
+        "D": "$2020\\times2021$"
+      }
+    },
+    "metadata": {
+      "isRepeating": true,
+      "occurrenceCount": 2,
+      "trend": "Repeated in 2023",
+      "difficulty": "Hard"
+    }
+  }
+]

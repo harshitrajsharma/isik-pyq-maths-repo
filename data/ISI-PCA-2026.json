@@ -1,0 +1,782 @@
+[
+  {
+    "id": "isi-pca-2026-q01",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Valid Inferences and Syllogisms"
+    },
+    "content": {
+      "questionText": "Which of the inferences are valid given the premises?\n(I1) All birds have feathers. Robins are birds. Therefore, robins have feathers.\n(I2) All insects need oxygen. Mosquitoes need oxygen. Therefore, mosquitoes are insects.\n(I3) All flowers need water. Roses need water. Therefore, roses are flowers.\n(I4) All mammals walk. Whales are mammals. Therefore, whales walk.",
+      "options": {
+        "A": "$I_{1}$, $I_{2}$ and $I_{4}$",
+        "B": "$I_{1}$ and $I_{4}$",
+        "C": "$I_{1}$, $I_{2}$ and $I_{3}$",
+        "D": "$I_{1}$ and $I_{3}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q02",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Divisors and Factors"
+    },
+    "content": {
+      "questionText": "The number of factors of 2025 (including 1 and itself) equals",
+      "options": {
+        "A": "15",
+        "B": "25",
+        "C": "35",
+        "D": "45"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q03",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Programming",
+      "concept": "Recursion"
+    },
+    "content": {
+      "questionText": "Suppose the function f is defined by the following pseudocode.\nWhat will be printed when $f(5)$ is called?\nfunction $f(x)$ {\n  if $(x>1)$ {\n    print(x);\n    $f(x-2)$;\n    print(x);\n  }\n}",
+      "options": {
+        "A": "5533",
+        "B": "5353",
+        "C": "5555",
+        "D": "5335"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q04",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Quantifiers and Equivalences"
+    },
+    "content": {
+      "questionText": "Consider the following statements.\nS1: In every country, there is a city through which a river passes.\nS2: There is no country in which every city has a river passing through it.\nS3: There is no country in which there is no city through which a river passes.\nS4: In every country, every river passes through a city.\nWhich of the above statements are equivalent to each other?",
+      "options": {
+        "A": "S1 and S2",
+        "B": "S1 and S3",
+        "C": "S2 and S4",
+        "D": "S2 and S3"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q05",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Determinants"
+    },
+    "content": {
+      "questionText": "If the matrix $A=[\\begin{matrix}a&1\\\\ 2&3\\end{matrix}]$ has 1 as an eigenvalue, then $det(A)$ equals",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "10"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q06",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank"
+    },
+    "content": {
+      "questionText": "Let A be the following $4\\times4$ matrix:\n$A=[\\begin{matrix}1&0&1&0\\\\ 1&0&0&1\\\\ 0&1&1&0\\\\ 0&1&0&1\\end{matrix}].$\nThe rank of A equals",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q07",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Modular Arithmetic and Factorials"
+    },
+    "content": {
+      "questionText": "The remainder obtained when $\\sum_{m=1}^{2025}m!$ is divided by 18 is",
+      "options": {
+        "A": "7",
+        "B": "9",
+        "C": "12",
+        "D": "16"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q08",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus/Algebra",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "Consider the equation $x^{7}+4x^{5}+2x^{3}+x+1=0$ The number of real root(s) of this equation is",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "7"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q09",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Conditional Probability and Binomial Distribution"
+    },
+    "content": {
+      "questionText": "Let Z be the number of heads obtained when Alice tossed an unbiased coin 4 times. Then, Bob tossed the same coin a further Z times. Given that Bob got 2 heads, what is the probability that $Z=3!$",
+      "options": {
+        "A": "$4/9$",
+        "B": "$1/4$",
+        "C": "$2/9$",
+        "D": "$1/2$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q10",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Area of Regions"
+    },
+    "content": {
+      "questionText": "Let R be the region defined by\n$R=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2}\\le50,x+y\\ge0\\}.$\nThe area of R equals",
+      "options": {
+        "A": "$10\\pi$",
+        "B": "$15\\pi$",
+        "C": "$20\\pi$",
+        "D": "$25\\pi$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q11",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Asymptotic Notation"
+    },
+    "content": {
+      "questionText": "For functions f $,g:\\mathbb{N}\\rightarrow\\mathbb{R}$ we say that f is $o(g)$ (in words, f is little-oh of g) if $lim_{n\\rightarrow\\infty}\\frac{f(n)}{g(n)}=0.$ Then",
+      "options": {
+        "A": "n is $o(n^{1/2})$",
+        "B": "$n^{-1/2}$ is $o(n^{-1/4})$",
+        "C": "$n^{-1/4}$ is $o(n^{-1/2})$",
+        "D": "1 is $o(n^{-1/2})$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q12",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Inversion and Polynomials"
+    },
+    "content": {
+      "questionText": "Let A be a $4\\times4$ upper triangular matrix whose diagonal entries are $-1,1,-\\frac{1}{2},\\frac{1}{2}.$ Then $A^{-1}$ equals",
+      "options": {
+        "A": "$5A-4A^{3}$",
+        "B": "$5A+4A^{3}$",
+        "C": "$-5A+4A^{3}$",
+        "D": "$-5A-4A^{3}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q13",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "If $\\alpha$, $\\beta$, $\\gamma$ are roots of $x^{3}+ax+1=0$ then $\\frac{\\alpha}{\\beta}+\\frac{\\beta}{\\alpha}+\\frac{\\beta}{\\gamma}+\\frac{\\gamma}{\\beta}+\\frac{\\alpha}{\\gamma}+\\frac{\\gamma}{\\alpha}$ equals",
+      "options": {
+        "A": "a",
+        "B": "3a",
+        "C": "-1",
+        "D": "-3"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q14",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Functions",
+      "concept": "Injectivity and Surjectivity"
+    },
+    "content": {
+      "questionText": "Let $f:[0,1]\\rightarrow[0,1]$ be defined as follows. For $x\\in[0,1]$, $f(x)=\\{\\begin{matrix}\\frac{x}{2}\\\\ \\frac{x+1}{2}\\end{matrix}$ if x is rational, if x is irrational.",
+      "options": {
+        "A": "f is a bijection.",
+        "B": "f is neither injective, nor surjective.",
+        "C": "f is injective, but not surjective.",
+        "D": "f is surjective, but not injective."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q15",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and Derivatives"
+    },
+    "content": {
+      "questionText": "Suppose f is a real-valued function defined on the set of real numbers. Let $f(x)=\\frac{sin~x}{x}$ for $x\\ne0$ $f(0)=a$ where a is a real number. Let f be differentiable at $x=0$ Let $f^{\\prime}(0)=b.$ Then $a+b$ equals",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q16",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Geometry and Counting"
+    },
+    "content": {
+      "questionText": "There are 10 points on a plane in such a way that 6 of these points are collinear and other than these 6 points, no set of 3 or more points are collinear. The number of triangles which can be formed with vertices among these 10 points equals",
+      "options": {
+        "A": "10",
+        "B": "60",
+        "C": "100",
+        "D": "120"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q17",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Homomorphisms"
+    },
+    "content": {
+      "questionText": "We call a function $\\phi:\\mathbb{R}\\longrightarrow\\mathbb{R}$ a homomorphism if $\\phi(x+y)=\\phi(x)+\\phi(y)$ for all x, $y\\in\\mathbb{R}$ Let $f(x)=2x$, $g(x)=x+1$ and $h(x)=2x+1$. Which of the following statements is correct?",
+      "options": {
+        "A": "f is a homomorphism but g, h are not.",
+        "B": "g is a homomorphism but f. h are not.",
+        "C": "f and g are homomorphisms but h is not.",
+        "D": "f, g, h are all homomorphisms."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q18",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Theory of Computation",
+      "concept": "Regular Languages"
+    },
+    "content": {
+      "questionText": "Let $L=(a+b)(a+b)^{*}a(a+b)^{*}$ be a regular language over {a,b}. Which of the following strings does not belong to L?",
+      "options": {
+        "A": "aaa",
+        "B": "bba",
+        "C": "abb",
+        "D": "aab"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q19",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Digital Logic",
+      "concept": "Number Systems"
+    },
+    "content": {
+      "questionText": "In the decimal system with digits in the set {0,....9}, a notation like 234 stands for $2\\times10^{2}+3\\times10+4$ but in a different base r with digits in the set $\\{0,...,r-1\\}$, the notation 234 will stand for the number $2\\times r^{2}+3\\times r+4.$ If the relation $430+240=1000$ holds when numbers are represented in a certain base r, then r equals",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q20",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Linear Transformations"
+    },
+    "content": {
+      "questionText": "Let R be the set of points (represented by the column vectors $(x_{1}x_{2})^{T})$ on the 2-dimensional vector space $\\mathbb{R}^{2}$, constituting the rectangle shown in the figure on the left. Let T be a linear transformation such that the parallelogram P shown in the figure on the right is obtained by transforming all points in R by T. In other words, $P=\\{Tx:x\\in R\\}$. Then, T can be represented by the matrix:",
+      "options": {
+        "A": "$[\\begin{matrix}1&0\\\\ 0&0.5\\end{matrix}]$",
+        "B": "$[\\begin{matrix}0.5&1\\\\ 0&1\\end{matrix}]$",
+        "C": "$[\\begin{matrix}0.5&1\\\\ 0&-1\\end{matrix}]$",
+        "D": "$[\\begin{matrix}1&1\\\\ 0&-0.5\\end{matrix}]$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q21",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Propositional Logic"
+    },
+    "content": {
+      "questionText": "There are 4 suspects, A, B, C and D, say, in a criminal case. At least one of them is guilty. If A is guilty then so is B. If A and D are innocent, then so is C; and if A or C is innocent, then so is B. Suppose the police found out that B is guilty. From the given information, the persons who can be certainly declared guilty are:",
+      "options": {
+        "A": "A, B, C and D",
+        "B": "A, B and C",
+        "C": "B, C and D",
+        "D": "A, B and D"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q22",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Loop Invariants"
+    },
+    "content": {
+      "questionText": "Let $f(x)$ be defined as follows:\nfunction $f(x)$ {\n  count $:=0$;\n  while $(x>0)$ {\n    x $:=floor(x/2)$;\n    $count:=count+1$;\n  }\n  return count;\n}\nwhere floor(y) is defined as the largest integer less than or equal to y. Suppose, for a positive integer x, $f(x)=8$ What is the maximum possible value of x?",
+      "options": {
+        "A": "255",
+        "B": "256",
+        "C": "511",
+        "D": "512"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q23",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Pigeonhole Principle"
+    },
+    "content": {
+      "questionText": "Twelve monkeys have collected a total of N bananas where every monkey has managed to collect at least one banana. What is the maximum value of N for which you can guarantee that at least two of the monkeys have gathered the same number of bananas?",
+      "options": {
+        "A": "72",
+        "B": "77",
+        "C": "84",
+        "D": "88"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q24",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Inclusion-Exclusion Principle"
+    },
+    "content": {
+      "questionText": "Five marbles of different sizes are to be coloured using the three colours, namely red, yellow and blue, where each marble is coloured with exactly one colour. The number of possible colourings of all the marbles such that each colour is used to colour at least one marble is",
+      "options": {
+        "A": "32",
+        "B": "64",
+        "C": "75",
+        "D": "150"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q25",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Area between Curves"
+    },
+    "content": {
+      "questionText": "Consider the real-valued function $f(x)=x+\\frac{1}{x}$ $x>0$. The tangents to the graph of f at the points (1/2, $f(1/2))$ and $(2,f(2))$ intersect at the point $(4/5,8/5)$ The area of the region enclosed by the graph of f and these two tangents equals",
+      "options": {
+        "A": "$2~log~2+\\frac{15}{8}$",
+        "B": "$2~log~2-\\frac{6}{5}$",
+        "C": "$2~log~2+\\frac{15}{4}$",
+        "D": "$2~log~2-\\frac{3}{5}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q26",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Geometric Distribution"
+    },
+    "content": {
+      "questionText": "A coin with probability of head equal to $1/3$ is repeatedly tossed until at least one head and at least one tail is obtained. The random experiment is stopped as soon as this condition is satisfied. The probability that the experiment stops after exactly 8 tosses equals",
+      "options": {
+        "A": "$\\frac{128}{6561}$",
+        "B": "$\\frac{130}{6561}$",
+        "C": "$\\frac{192}{6561}$",
+        "D": "$\\frac{256}{6561}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q27",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Degree Sequence"
+    },
+    "content": {
+      "questionText": "Which of the following can be the degrees of the vertices of a 5-vertex undirected simple graph?",
+      "options": {
+        "A": "0,1,2,3,4",
+        "B": "0,3,3,4,5",
+        "C": "1,1,2,2,3",
+        "D": "2,2,3,3,4"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q28",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Polynomial Roots"
+    },
+    "content": {
+      "questionText": "Consider the set of all possible polynomials $x^{3}+a_{2}x^{2}+a_{1}x+a_{0}$ with $a_{0}$, $a_{1}$, $a_{2}$ integers and $|a_{0}|\\in\\{0,...,9\\}$, such that for each polynomial, all of its roots are distinct positive integers in some geometric progression. The number of such polynomials is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q29",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Theory of Computation",
+      "concept": "Closure Properties"
+    },
+    "content": {
+      "questionText": "If two languages $L_{1}$ and $L_{2}$ are both non-regular, then which of the following is always true?",
+      "options": {
+        "A": "$L_{1}\\cup L_{2}$ is regular.",
+        "B": "$L_{1}\\cap L_{2}$ is finite.",
+        "C": "Both $L_{1}$ and $L_{2}$ are infinite.",
+        "D": "$L_{1}\\backslash L_{2}$ is not regular."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2026-q30",
+    "years": [
+      2026
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Isomorphic Graphs"
+    },
+    "content": {
+      "questionText": "The complement of a simple graph $G=(V,E)$ is defined as $\\overline{G}=(V,\\overline{E})$ such that for all u, $v\\in V$, $uv\\in E\\iff uv\\notin E.$ Let G be a graph on n verties such that $\\overline{G}$ isomorphic to G. Then, which of the following is necessarily true?",
+      "options": {
+        "A": "$n\\equiv0$ (mod 4) or $n\\equiv1$ (mod 4)",
+        "B": "$n\\equiv0$ (mod 4) or $n\\equiv2$ (mod 4)",
+        "C": "$n\\equiv1$ (mod 4) or $n\\equiv2$ (mod 4)",
+        "D": "$n\\equiv2$ (mod 4) or $n\\equiv3$ (mod 4)"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  }
+]

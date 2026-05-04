@@ -1,0 +1,782 @@
+[
+  {
+    "id": "isi-pca-2020-q01",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Parallelograms"
+    },
+    "content": {
+      "questionText": "Let $A=(1,-1)$, $B=(-2,0)$, $C=(1,2)$ and D be the vertices of a parallelogram in the X-Y plane listed clockwise. Then the point D is",
+      "options": {
+        "A": "(4, 1)",
+        "B": "(-2, -3)",
+        "C": "(3,0)",
+        "D": "(-2,1)"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q02",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Locus"
+    },
+    "content": {
+      "questionText": "Let $z=(1-t^{2})+i\\sqrt{1-t^{2}}$ be a complex number where t is a real number such that $|t|<1$ Then the locus of z in the complex plane is",
+      "options": {
+        "A": "an ellipse",
+        "B": "a hyperbola",
+        "C": "a parabola",
+        "D": "a pair of straight lines"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q03",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Definite Integrals and Inverses"
+    },
+    "content": {
+      "questionText": "Let $\\int_{1}^{2}e^{x^{2}}dx=a.$ Then the value of $\\int_{e}^{e^{4}}\\sqrt{\\log_{e}x}dx$ is",
+      "options": {
+        "A": "$e^{4}-a$",
+        "B": "$2e^{4}-a$",
+        "C": "$e^{4}-e-4a$",
+        "D": "$2e^{4}-e-a$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q04",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Area between Curves"
+    },
+    "content": {
+      "questionText": "The area bounded by the curves $y=e^{x}$, $y=xe^{x}$ and the y-axis is",
+      "options": {
+        "A": "$e-2$",
+        "B": "$e+2$",
+        "C": "$e-1$",
+        "D": "2e-3"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q05",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inequalities"
+    },
+    "content": {
+      "questionText": "The set of all solutions of the inequality $\\frac{1}{2^{x}-1}>\\frac{1}{1-2^{x-1}}$ is",
+      "options": {
+        "A": "$(1,\\infty)$",
+        "B": "$(0,\\log_{2}(\\frac{4}{3}))$",
+        "C": "$(0,\\log_{2}(\\frac{4}{3}))\\cup(1,\\infty)$",
+        "D": "$(-1,\\infty)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q06",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and L'Hopital's Rule"
+    },
+    "content": {
+      "questionText": "If $\\lim_{x\\rightarrow0}\\frac{ae^{x}-b~\\cos~x}{x}=5$ then",
+      "options": {
+        "A": "a and b are uniquely determined",
+        "B": "a is uniquely determined, but not b",
+        "C": "b is uniquely determined, but not a",
+        "D": "neither a nor b is uniquely determined"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q07",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Propositional Logic"
+    },
+    "content": {
+      "questionText": "Consider four events P, Q, R and S such that if any of P and Q occurs, then either R occurs or S doesn't occur. If exactly one of R and S always occurs, which of the following statements is necessarily true? (The notation $E^{c}$ denotes the complement of the event E)",
+      "options": {
+        "A": "$R\\Rightarrow P$",
+        "B": "$R\\Rightarrow P^{c}$",
+        "C": "$R^{c}\\Rightarrow Q^{c}$",
+        "D": "$R^{c}\\Rightarrow Q$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q08",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations"
+    },
+    "content": {
+      "questionText": "The particular solution of $\\log_{e}(\\frac{dy}{dx})=5x+7y$, $y(0)=0$ is",
+      "options": {
+        "A": "$e^{5x}+5e^{-7y}=7$",
+        "B": "$7e^{5x}-5e^{-7y}=5$",
+        "C": "$5e^{5x}+7e^{7y}=12$",
+        "D": "$7e^{5x}+5e^{-7y}=12$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q09",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and Sums of Powers"
+    },
+    "content": {
+      "questionText": "Define $A_{j}=\\sum_{i=1}^{n}i^{j}$, $j=0,1,2,3$ Then $\\lim_{n\\rightarrow\\infty}\\frac{A_{1}A_{2}}{A_{0}A_{3}}$ is",
+      "options": {
+        "A": "0",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{3}$",
+        "D": "1"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q10",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Functional Equations"
+    },
+    "content": {
+      "questionText": "Let p, q, $r\\in\\mathbb{R}$ If $f(x)=px^{2}+qx+r$ be such that $p+q+r=3$ and $f(x+y)=f(x)+f(y)+xy$, for all x, $y\\in\\mathbb{R}.$ Then the value of $f(5)$ is",
+      "options": {
+        "A": "25",
+        "B": "30",
+        "C": "35",
+        "D": "40"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q11",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Binomial Distribution Expected Values"
+    },
+    "content": {
+      "questionText": "If $^{n}C_{0},^{n}C_{1},^{n}C_{2},...,^{n}C_{n}$ denote the binomial coefficients in the expansion of $(1+x)^{n}$ $p>0$ is a real number and $q=1-p$ then $\\sum_{r=0}^{n}r^{2~n}C_{r}p^{n-r}q^{r}$ is",
+      "options": {
+        "A": "$np^{2}q^{2}$",
+        "B": "$n^{2}p^{2}q^{2}$",
+        "C": "$npq+n^{2}p^{2}$",
+        "D": "$npq+n^{2}q^{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q12",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Modulus and Geometry"
+    },
+    "content": {
+      "questionText": "If $|z+3-2i|=8$ and the maximum and the minimum values of $|2z+9-8i|$ are $\\alpha$ and $\\beta$, respectively, then the value of $\\alpha+\\beta$ is",
+      "options": {
+        "A": "10",
+        "B": "21",
+        "C": "32",
+        "D": "27"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q13",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "Consider the cubic equation $x^{3}=2x+5$ Which of the following statements about the above equation is true?",
+      "options": {
+        "A": "All its roots are real and positive",
+        "B": "It has two positive real roots and one negative real root",
+        "C": "It has two negative real roots and one positive real root",
+        "D": "It has one real root and a pair of complex roots"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q14",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Sequences and Limits"
+    },
+    "content": {
+      "questionText": "Consider two real-valued sequences $\\{x_{n}\\}$ and $\\{y_{n}\\}$ satisfying the condition $x_{n}^{3}-y_{n}^{3}\\rightarrow0$ as $n\\rightarrow\\infty$ Then, as $n\\rightarrow\\infty,$",
+      "options": {
+        "A": "$x_{n}-y_{n}\\rightarrow0$ always",
+        "B": "$x_{n}-y_{n}\\rightarrow0$ only if $\\{x_{n}\\}$ converges",
+        "C": "$x_{n}-y_{n}\\rightarrow0$ only if $\\{|x_{n}|-|y_{n}|\\}$ converges",
+        "D": "$x_{n}-y_{n}\\rightarrow0$ only if $\\{|x_{n}^{2}+x_{n}y_{n}+y_{n}^{2}|\\}$ converges"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q15",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Definite Integrals and Substitution"
+    },
+    "content": {
+      "questionText": "Let $\\frac{d}{dx}P(x)=\\frac{e^{\\sin~x}}{x}$, $x>0$. If $\\int_{1}^{2}\\frac{3}{x}e^{\\sin~x^{3}}dx=P(k)-P(1)$ , then which of the following is a possible value of k?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "16"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q16",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "3D Geometry",
+      "concept": "Distance and Lines"
+    },
+    "content": {
+      "questionText": "The distance of the point (1,2,3) from the plane $x-y+z=11$ measured along a line parallel to $\\frac{x}{2}=\\frac{y}{3}=\\frac{z}{6}$ is",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q17",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Permutations and Words"
+    },
+    "content": {
+      "questionText": "The number of words that can be constructed using 10 letters of the English alphabet such that all five vowels appear exactly once in the word is",
+      "options": {
+        "A": "$^{21}C_{5} 10!$",
+        "B": "$^{21}C_{5}(5!)^{2}$",
+        "C": "$^{10}P_{5}{}^{21}P_{5}$",
+        "D": "$^{10}P_{5}(21)^{5}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q18",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Area and Monotonicity"
+    },
+    "content": {
+      "questionText": "Let $f:[0,\\infty)\\rightarrow\\mathbb{R}$ be a differentiable function with $f(0)=1$ and $f(x)f^{\\prime}(x)>0$ for all x. Let A(n) be the area of the region bounded by x-axis, y-axis, graph of f and the line x=n. Then",
+      "options": {
+        "A": "$\\{A(n)\\}_{n\\ge1}$ is a convergent sequence",
+        "B": "$\\{A(n)\\}_{n\\ge1}$ is an oscillatory sequence",
+        "C": "the function $A:\\mathbb{N}\\rightarrow\\mathbb{R}$ is increasing",
+        "D": "none of the above statements is true"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q19",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Number of Divisors"
+    },
+    "content": {
+      "questionText": "Let x, y, z be three natural numbers. Then the number of triplets (x, y, z) such that $xyz=100$ is",
+      "options": {
+        "A": "36",
+        "B": "25",
+        "C": "72",
+        "D": "18"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q20",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Distinct Lines and Coprime Pairs"
+    },
+    "content": {
+      "questionText": "How many distinct straight lines can one form that are given by an equation $ax+by=0$, where a and b are numbers from the set {0, 1, 2, 3, 4, 5, 6, 7}?",
+      "options": {
+        "A": "63",
+        "B": "57",
+        "C": "37",
+        "D": "49"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q21",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank and Multiplication"
+    },
+    "content": {
+      "questionText": "Consider three non-zero matrices A, B and C such that $ABB^{\\prime}=CBB^{\\prime}$ where $B^{\\prime}$ is the transpose of B. Which of the following statements is necessarily true?",
+      "options": {
+        "A": "$r(A)=r(C)$",
+        "B": "non-zero eigenvalues of A and C are identical",
+        "C": "$AB=CB$",
+        "D": "none of the above"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q22",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "Let m and n be nonzero integers. Define $A_{m,n}=\\{x\\in\\mathbb{R}:n^{2}x^{3}+2020x^{2}+mx=0\\}$. Then the number of pairs $(m,n)$ for which $A_{m,n}$ has exactly two points is",
+      "options": {
+        "A": "0",
+        "B": "10",
+        "C": "16",
+        "D": "$\\infty$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q23",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Independent Events and Functions"
+    },
+    "content": {
+      "questionText": "Consider two independent events with the same probability p $(0<p<1)$. Then the probability of occurrence of at least one of the two events is",
+      "options": {
+        "A": "the same for all p",
+        "B": "linearly increasing in p",
+        "C": "strictly convex in p",
+        "D": "strictly concave in p"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q24",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank Properties"
+    },
+    "content": {
+      "questionText": "Let S be the set of all $3\\times3$ real matrices $A=((a_{ij}))$ such that the matrix $((a_{ij}^{3}))$ has rank one. Define a set $R=\\{rank(A):A\\in S\\}$. Then R is equal to",
+      "options": {
+        "A": "{1}",
+        "B": "{1,2}",
+        "C": "{1,3}",
+        "D": "{1,2,3}"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q25",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Continuity and Differentiability"
+    },
+    "content": {
+      "questionText": "The function $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ is defined by $f(x)=\\begin{cases}e^{-\\frac{1}{x}},&x>0\\\\ 0,&x\\le0\\end{cases}$. Then",
+      "options": {
+        "A": "f is not continuous",
+        "B": "f is continuous, but not differentiable everywhere",
+        "C": "f is differentiable but $f^{\\prime}$ is not continuous",
+        "D": "f is differentiable and $f^{\\prime}$ is continuous"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q26",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Cyclic Groups and Divisors"
+    },
+    "content": {
+      "questionText": "For a cyclic group G of order 12, the number of subgroups of G is",
+      "options": {
+        "A": "2",
+        "B": "6",
+        "C": "8",
+        "D": "11"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q27",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and L'Hopital's Rule"
+    },
+    "content": {
+      "questionText": "Let $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ be a continuously differentiable function and $f(1)=4.$ Then the value of $lim_{x\\rightarrow1}\\int_{4}^{f(x)}\\frac{2t}{x-1}dt$ is",
+      "options": {
+        "A": "$8f^{\\prime}(1)$",
+        "B": "$2f^{\\prime}(1)$",
+        "C": "$4f^{\\prime}(1)$",
+        "D": "$f^{\\prime}(1)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q28",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Uniform Convergence"
+    },
+    "content": {
+      "questionText": "The series $\\frac{2x}{1+x^{2}}+\\frac{4x^{3}}{1+x^{4}}+\\frac{8x^{7}}{1+x^{8}}+...$",
+      "options": {
+        "A": "is uniformly convergent for all x",
+        "B": "is convergent for all x, but the convergence is not uniform",
+        "C": "is convergent only for $|x|\\le\\frac{1}{2}$ but the convergence is not uniform",
+        "D": "is uniformly convergent on [-]"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q29",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Set Theory",
+      "concept": "Function Properties (Injectivity)"
+    },
+    "content": {
+      "questionText": "Let S and T be two non-empty sets and $f:S\\rightarrow T$ be a function such that $f(A\\cap B)=f(A)\\cap f(B)$ for all subsets A and B of S. Then",
+      "options": {
+        "A": "there exist $A\\subset S$ such that $f^{-1}f(A)\\ne A$",
+        "B": "f is one-to-one",
+        "C": "there exist disjoint subsets A, B of S such that $f(A)\\cap f(B)\\ne\\phi$",
+        "D": "none of the above statements is necessarily true"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2020-q30",
+    "years": [
+      2020
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Step Functions and Sets"
+    },
+    "content": {
+      "questionText": "Let $x_{1},x_{2},...,x_{n}\\in\\mathbb{R}$ be distinct reals. Define the set $A=\\{(f_{1}(t),f_{2}(t),...,f_{n}(t)):t\\in\\mathbb{R}\\}$, where for $1\\le k\\le n$, $f_{k}(t)=\\begin{cases}1,&\\text{if } x_{k}\\le t\\\\ 0,&\\text{otherwise}\\end{cases}$. Then A contains",
+      "options": {
+        "A": "exactly n distinct elements",
+        "B": "exactly (n+1) distinct elements",
+        "C": "exactly $2^{n}$ distinct elements",
+        "D": "infinitely many distinct elements"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  }
+]

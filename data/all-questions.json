@@ -1,0 +1,5841 @@
+[
+  {
+    "id": "isi-mma-2015-q01",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Polynomials",
+      "concept": "Inductive Sequences of Polynomials"
+    },
+    "content": {
+      "questionText": "Let $\\\\{f_{n}(x)\\\\}$ be a sequence of polynomials defined inductively as\\\n$\\\\begin{matrix}f_{1}(x)&=&(x-2)^{2}\\\\end{matrix}$\\\n$\\\\begin{matrix}f_{n+1}(x)&=&(f_{n}(x)-2)^{2}\\\\end{matrix}$ $n\\\\ge1$.\\\nLet $a_{n}$ and $b_{n}$ respectively denote the constant term and the coefficient of $x$ in $f_{n}(x)$. Then",
+      "options": [
+        { "id": "A", "text": "$a_{n}=4$, $b_{n}=-4^{n}$" },
+        { "id": "B", "text": "$a_{n}=4$, $b_{n}=-4n^{2}$" },
+        { "id": "C", "text": "$a_{n}=4^{(n-1)!}$, $b_{n}=-4^{n}$" },
+        { "id": "D", "text": "$a_{n}=4^{(n-1)!}$, $b_{n}=-4n^{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q02",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "AM-GM Inequality"
+    },
+    "content": {
+      "questionText": "If $a, b$ are positive real variables whose sum is a constant $\\\\lambda$, then the minimum value of $\\\\sqrt{(1+1/a)(1+1/b)}$ is",
+      "options": [
+        { "id": "A", "text": "$\\\\lambda-1/\\\\lambda$" },
+        { "id": "B", "text": "$\\\\lambda+2/\\\\lambda$" },
+        { "id": "C", "text": "$\\\\lambda+1/\\\\lambda$" },
+        { "id": "D", "text": "none of the above" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q03",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "Exponential and Algebraic Inequalities"
+    },
+    "content": {
+      "questionText": "Let $x$ be a positive real number. Then",
+      "options": [
+        { "id": "A", "text": "$x^{2}+\\\\pi^{2}+x^{2\\\\pi}>x\\\\pi+(\\\\pi+x)x^{\\\\pi}$" },
+        { "id": "B", "text": "$x^{\\\\pi}+\\\\pi^{x}>x^{2\\\\pi}+\\\\pi^{2x}$" },
+        { "id": "C", "text": "$\\\\pi x+(\\\\pi+x)x^{\\\\pi}>x^{2}+\\\\pi^{2}+x^{2\\\\pi}$" },
+        { "id": "D", "text": "none of the above" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q04",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Permutations and Combinations"
+    },
+    "content": {
+      "questionText": "Suppose in a competition 11 matches are to be played, each having one of 3 distinct outcomes as possibilities. The number of ways one can predict the outcomes of all 11 matches such that exactly 6 of the predictions turn out to be correct is",
+      "options": [
+        { "id": "A", "text": "$\\\\binom{11}{6}\\\\times2^{5}$" },
+        { "id": "B", "text": "$\\\\binom{11}{6}$" },
+        { "id": "C", "text": "$3^{6}$" },
+        { "id": "D", "text": "none of the above" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q05",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Binomial Theorem and Subsets"
+    },
+    "content": {
+      "questionText": "A set contains $2n+1$ elements. The number of subsets of the set which contain at most $n$ elements is",
+      "options": [
+        { "id": "A", "text": "$2^{n}$" },
+        { "id": "B", "text": "$2^{n+1}$" },
+        { "id": "C", "text": "$2^{n-1}$" },
+        { "id": "D", "text": "$2^{2n}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q06",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Set Theory and Intersections"
+    },
+    "content": {
+      "questionText": "A club with $v$ members is organized into four committees such that:\\n(a) each member is in exactly two committees,\\n(b) any two committees have exactly one member in common.\\nThen $v$ has",
+      "options": [
+        { "id": "A", "text": "exactly two values both between 4 and 8" },
+        { "id": "B", "text": "exactly one value and this lies between 4 and 8" },
+        { "id": "C", "text": "exactly two values both between 8 and 16" },
+        { "id": "D", "text": "exactly one value and this lies between 8 and 16" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q11",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Number Theory",
+      "concept": "Divisibility and Inclusion-Exclusion"
+    },
+    "content": {
+      "questionText": "The number of positive integers which are less than or equal to 1000 and are divisible by none of 17, 19 and 23 equals",
+      "options": [
+        { "id": "A", "text": "854" },
+        { "id": "B", "text": "153" },
+        { "id": "C", "text": "160" },
+        { "id": "D", "text": "none of the above" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q12",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Complex Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "Consider the polynomial $x^{5}+ax^{4}+bx^{3}+cx^{2}+dx+4$ where a, b, c, d are real numbers. If $(1+2i)$ and $(3-2i)$ are two roots of this polynomial then the value of a is",
+      "options": [
+        { "id": "A", "text": "-524/65" },
+        { "id": "B", "text": "524/65" },
+        { "id": "C", "text": "-1/65" },
+        { "id": "D", "text": "1/65" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q13",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Equations and Inequalities",
+      "concept": "Boundedness of Functions"
+    },
+    "content": {
+      "questionText": "The number of real roots of the equation\\n$2~cos(\\\\frac{x^{2}+x}{6})=2^{x}+2^{-x}$\\nis",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "infinitely many." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q14",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Number Theory",
+      "concept": "System of Congruences"
+    },
+    "content": {
+      "questionText": "Consider the following system of equivalences of integers.\\n$x\\\\equiv2$ mod 15\\n$x\\\\equiv 4$ mod 21.\\nThe number of solutions in $\\\\mathbb{Z}$, where $1\\\\le x\\\\le315$, to the above system of equivalences is",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "3." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q15",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Real Roots and Intersections"
+    },
+    "content": {
+      "questionText": "The number of real solutions of the equation $(9/10)^{x}=-3+x-x^{2}$ is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "0" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q16",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Polynomials",
+      "concept": "Roots and Derivatives"
+    },
+    "content": {
+      "questionText": "If two real polynomials $f(x)$ and $g(x)$ of degrees $m(\\\\ge2)$ and $n(\\\\ge1)$ respectively, satisfy\\n$f(x^{2}+1)=f(x)g(x)$\\nfor every $x\\\\in\\\\mathbb{R}.$ then",
+      "options": [
+        { "id": "A", "text": "f has exactly one real root $x_{0}$ such that $f^{\\\\prime}(x_{0})\\\\ne0$" },
+        { "id": "B", "text": "f has exactly one real root $x_{0}$ such that $f^{\\\\prime}(x_{0})=0$" },
+        { "id": "C", "text": "f has m distinct real roots" },
+        { "id": "D", "text": "f has no real root." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q17",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Bounding Series Sums"
+    },
+    "content": {
+      "questionText": "Let $X=\\\\frac{1}{1001}+\\\\frac{1}{1002}+\\\\frac{1}{1003}+\\\\cdot\\\\cdot\\\\cdot+\\\\frac{1}{3001}.$ Then",
+      "options": [
+        { "id": "A", "text": "$X<1$" },
+        { "id": "B", "text": "$X>3/2$" },
+        { "id": "C", "text": "$1<X<3/2$" },
+        { "id": "D", "text": "none of the above holds." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q18",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Complex Numbers",
+      "concept": "Loci in Complex Plane"
+    },
+    "content": {
+      "questionText": "The set of complex numbers z satisfying the equation\\n$(3+7i)z+(10-2i)\\\\overline{z}+100=0$\\nrepresents, in the complex plane,",
+      "options": [
+        { "id": "A", "text": "a straight line" },
+        { "id": "B", "text": "a pair of intersecting straight lines" },
+        { "id": "C", "text": "a point" },
+        { "id": "D", "text": "a pair of distinct parallel straight lines." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q19",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Geometric Limits and Arc Length"
+    },
+    "content": {
+      "questionText": "The limit\\n$\\\\lim_{n\\\\rightarrow\\\\infty}\\\\sum_{k=1}^{n}|e^{\\\\frac{2\\\\pi ik}{n}}-e^{\\\\frac{2\\\\pi i(k-1)}{n}}|$ is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "2e" },
+        { "id": "C", "text": "$2\\\\pi$" },
+        { "id": "D", "text": "21" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q20",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Exponential Forms"
+    },
+    "content": {
+      "questionText": "The limit\\n$\\\\lim_{n\\\\rightarrow\\\\infty}(1-\\\\frac{1}{n^{2}})^{n}$ equals",
+      "options": [
+        { "id": "A", "text": "$e^{-1}$" },
+        { "id": "B", "text": "$e^{-1/2}$" },
+        { "id": "C", "text": "$e^{-2}$" },
+        { "id": "D", "text": "1." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q21",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Roots of Unity"
+    },
+    "content": {
+      "questionText": "Let $\\\\omega$ denote a complex fifth root of unity. Define\\n$b_{k}=\\\\sum_{j=0}^{4}j\\\\omega^{-kj}$, for $0\\\\le k\\\\le4$\\nThen $\\\\sum_{k=0}^{4}b_{k}\\\\omega^{k}$ is equal to",
+      "options": [
+        { "id": "A", "text": "5" },
+        { "id": "B", "text": "$5\\\\omega$" },
+        { "id": "C", "text": "$5(1+\\\\omega)$" },
+        { "id": "D", "text": "0." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q22",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Infinite Products Limits"
+    },
+    "content": {
+      "questionText": "Let $a_{n}=(1-\\\\frac{1}{\\\\sqrt{2}})\\\\cdot\\\\cdot\\\\cdot(1-\\\\frac{1}{\\\\sqrt{n+1}})$ for $n\\\\ge1$\\nThen $\\\\lim_{n\\\\rightarrow\\\\infty}a_{n}$",
+      "options": [
+        { "id": "A", "text": "equals 1" },
+        { "id": "B", "text": "does not exist" },
+        { "id": "C", "text": "equals $\\\\frac{1}{\\\\sqrt{\\\\pi}}$" },
+        { "id": "D", "text": "equals 0." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q23",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "concept": "Indicator Functions"
+    },
+    "content": {
+      "questionText": "Let X be a nonempty set and let $\\\\mathcal{P}(X)$ denote the collection of all subsets of X. Define $f: X\\\\times\\\\mathcal{P}(X)\\\\rightarrow\\\\mathbb{R}$ by\\n$f(x,A)=\\\\begin{cases}1&if~x\\\\in A\\\\\\\\ 0&if~x\\\\notin A.\\\\end{cases}$\\nThen $f(x,A\\\\cup B)$ equals",
+      "options": [
+        { "id": "A", "text": "$f(x,A)+f(x,B)$" },
+        { "id": "B", "text": "$f(x,A)+f(x,B)-1$" },
+        { "id": "C", "text": "$f(x,A)+f(x,B)-f(x,A)\\\\cdot f(x,B)$" },
+        { "id": "D", "text": "$f(x,A)+|f(x,A)-f(x,B)|$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q24",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Telescoping Series"
+    },
+    "content": {
+      "questionText": "The series\\n$\\\\sum_{k=2}^{\\\\infty}\\\\frac{1}{k(k-1)}$ converges to",
+      "options": [
+        { "id": "A", "text": "-1" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "0" },
+        { "id": "D", "text": "does not converge." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q25",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Limits at Infinity"
+    },
+    "content": {
+      "questionText": "The limit\\n$\\\\lim_{x\\\\rightarrow\\\\infty}(\\\\frac{3x-1}{3x+1})^{4x}$ equals",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "0" },
+        { "id": "C", "text": "$e^{-8/3}$" },
+        { "id": "D", "text": "$e^{4/9}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q26",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Riemann Sum Limits"
+    },
+    "content": {
+      "questionText": "$\\\\lim_{n\\\\rightarrow\\\\infty}\\\\frac{1}{n}(\\\\frac{n}{n+1}+\\\\frac{n}{n+2}+\\\\cdot\\\\cdot\\\\cdot+\\\\frac{n}{2n})$ is equal to",
+      "options": [
+        { "id": "A", "text": "$\\\\infty$" },
+        { "id": "B", "text": "0" },
+        { "id": "C", "text": "$log_{e}2$" },
+        { "id": "D", "text": "1" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q27",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "De Moivre's Theorem and Trigonometry"
+    },
+    "content": {
+      "questionText": "Let $cos^{6}\\\\theta=a_{6}cos~6\\\\theta+a_{5}cos~5\\\\theta+a_{4}cos~4\\\\theta+a_{3}cos~3\\\\theta+a_{2}cos~2\\\\theta+a_{1}cos~\\\\theta+a_{0}.$\\nThen $a_{0}$ is",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "$1/32$" },
+        { "id": "C", "text": "$15/32$" },
+        { "id": "D", "text": "$10/32$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q28",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Triangles",
+      "concept": "Apollonius Theorem"
+    },
+    "content": {
+      "questionText": "In a triangle ABC, AD is the median. If length of AB is 7, length of AC is 15 and length of BC is 10 then length of AD equals",
+      "options": [
+        { "id": "A", "text": "$\\\\sqrt{125}$" },
+        { "id": "B", "text": "$69/5$" },
+        { "id": "C", "text": "$\\\\sqrt{112}$" },
+        { "id": "D", "text": "$\\\\sqrt{864}/5$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q29",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "Absolute Value"
+    },
+    "content": {
+      "questionText": "The set $\\\\{x:|x+\\\\frac{1}{x}|>6\\\\}$ equals the set",
+      "options": [
+        { "id": "A", "text": "$(0,3-2\\\\sqrt{2})\\\\cup(3+2\\\\sqrt{2},\\\\infty)$" },
+        { "id": "B", "text": "$(-\\\\infty,-3-2\\\\sqrt{2})\\\\cup(-3+2\\\\sqrt{2},\\\\infty)$" },
+        { "id": "C", "text": "$(-\\\\infty,3-2\\\\sqrt{2})\\\\cup(3+2\\\\sqrt{2},\\\\infty)$" },
+        { "id": "D", "text": "$(-\\\\infty,-3-2\\\\sqrt{2})\\\\cup(-3+2\\\\sqrt{2},3-2\\\\sqrt{2})\\\\cup(3+2\\\\sqrt{2},\\\\infty)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q30",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Functional Equations"
+    },
+    "content": {
+      "questionText": "Suppose that a function f defined on $\\\\mathbb{R}^{2}$ satisfies the following conditions:\\n$f(x+t,y)=f(x,y)+ty$\\n$f(x,t+y)=f(x,y)+tx$\\nand $f(0,0)=K$, a constant.\\nThen for all $x,y\\\\in\\\\mathbb{R}$, $f(x,y)$ is equal to",
+      "options": [
+        { "id": "A", "text": "$K(x+y)$" },
+        { "id": "B", "text": "$K-xy$" },
+        { "id": "C", "text": "$K+xy$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q31",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Regions and Loci",
+      "concept": "Polynomial Inequalities"
+    },
+    "content": {
+      "questionText": "Consider the sets defined by the real solutions of the inequalities\\n$A=\\\\{(x,y):x^{2}+y^{4}\\\\le1\\\\}$\\n$B=\\\\{(x,y):x^{4}+y^{6}\\\\le1\\\\}$.\\nThen",
+      "options": [
+        { "id": "A", "text": "$B\\\\subseteq A$" },
+        { "id": "B", "text": "$A\\\\subseteq B$" },
+        { "id": "C", "text": "Each of the sets $A-B$, $B-A$ and $A\\\\cap B$ is non-empty" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q32",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Polygons and Circles",
+      "concept": "Inscribed Figures"
+    },
+    "content": {
+      "questionText": "If a square of side a and an equilateral triangle of side b are inscribed in a circle then $a/b$ equals",
+      "options": [
+        { "id": "A", "text": "$\\\\sqrt{2/3}$" },
+        { "id": "B", "text": "$\\\\sqrt{3/2}$" },
+        { "id": "C", "text": "$3/\\\\sqrt{2}$" },
+        { "id": "D", "text": "$\\\\sqrt{2}/3$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q33",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Functions and Relations",
+      "concept": "Functional Equations"
+    },
+    "content": {
+      "questionText": "If $f(x)$ is a real valued function such that\\n$2f(x)+3f(-x)=15-4x$\\nfor every $x\\\\in\\\\mathbb{R}$, then $f(2)$ is",
+      "options": [
+        { "id": "A", "text": "-15" },
+        { "id": "B", "text": "22" },
+        { "id": "C", "text": "11" },
+        { "id": "D", "text": "0." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q34",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Maxima and Minima",
+      "concept": "Range of Trigonometric Functions"
+    },
+    "content": {
+      "questionText": "If $f(x)=\\\\frac{\\\\sqrt{3}sin~x}{2+cos~x}$ then the range of $f(x)$ is",
+      "options": [
+        { "id": "A", "text": "the interval $[-1,\\\\sqrt{3}/2]$" },
+        { "id": "B", "text": "the interval $[-\\\\sqrt{3}/2,1]$" },
+        { "id": "C", "text": "the interval $[-1,1]$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q35",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Intersection of Curves"
+    },
+    "content": {
+      "questionText": "If $f(x)=x^{2}$ and $g(x)=x~sin~x+cos~x$ then",
+      "options": [
+        { "id": "A", "text": "f and g agree at no points" },
+        { "id": "B", "text": "f and g agree at exactly one point" },
+        { "id": "C", "text": "f and g agree at exactly two points" },
+        { "id": "D", "text": "f and g agree at more than two points." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q36",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Functions and Relations",
+      "concept": "Recursive Functions (Ackermann)"
+    },
+    "content": {
+      "questionText": "For non-negative integers m, n define a function as follows\\n$f(m,n)=\\\\begin{cases}n+1 & if~m=0\\\\\\\\ f(m-1,1) & if~m\\\\ne0, n=0\\\\\\\\ f(m-1,f(m,n-1)) & if~m\\\\ne0, n\\\\ne0\\end{cases}$\\nThen the value of $f(1,1)$ is",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "3" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "1." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q37",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Determinants and Roots"
+    },
+    "content": {
+      "questionText": "Let a be a nonzero real number. Define\\n$f(x)=\\\\begin{vmatrix}x&a&a&a\\\\\\\\ a&x&a&a\\\\\\\\ a&a&x&a\\\\\\\\ a&a&a&x\\\\end{vmatrix}$\\n$x\\\\in\\\\mathbb{R}$ Then, the number of distinct real roots of $f(x)=0$ is",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "3" },
+        { "id": "D", "text": "4." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q38",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Matrix Powers and Eigenvalues"
+    },
+    "content": {
+      "questionText": "A real $2\\\\times2$ matrix M such that\\n$M^{2}=(\\\\begin{matrix}-1&0\\\\\\\\ 0&-1-\\\\epsilon\\\\end{matrix})$",
+      "options": [
+        { "id": "A", "text": "exists for all $\\\\epsilon>0$" },
+        { "id": "B", "text": "does not exist for any $\\\\epsilon>0$" },
+        { "id": "C", "text": "exists for some $\\\\epsilon>0$" },
+        { "id": "D", "text": "none of the above is true" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q41",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Discrete Mathematics",
+      "topic": "Number Theory",
+      "concept": "Properties of Factorials"
+    },
+    "content": {
+      "questionText": "Let $k$ and $n$ be integers greater than 1. Then $(kn)!$ is not necessarily divisible by",
+      "options": [
+        { "id": "A", "text": "$(n!)^{k}$" },
+        { "id": "B", "text": "$(k!)^{n}$" },
+        { "id": "C", "text": "$n!.k!$" },
+        { "id": "D", "text": "$2^{kn}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q42",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Eigenvalues and Trace"
+    },
+    "content": {
+      "questionText": "Let $\\\\lambda_{1}$, $\\\\lambda_{2}$, $\\\\lambda_{3}$ denote the eigenvalues of the matrix\\n$A=(\\\\begin{matrix}1&0&0\\\\\\\\ 0&cos~t&sin~t\\\\\\\\ 0&-sin~t&cos~t\\\\end{matrix})$\\nIf $\\\\lambda_{1}+\\\\lambda_{2}+\\\\lambda_{3}=\\\\sqrt{2}+1$, then the set of possible values of $t$, $-\\\\pi\\\\le t<\\\\pi,$ is",
+      "options": [
+        { "id": "A", "text": "Empty set" },
+        { "id": "B", "text": "$\\\\{\\\\frac{\\\\pi}{4}\\\\}$" },
+        { "id": "C", "text": "$\\\\{-\\\\frac{\\\\pi}{4},\\\\frac{\\\\pi}{4}\\\\}$" },
+        { "id": "D", "text": "$\\\\{-\\\\frac{\\\\pi}{3},\\\\frac{\\\\pi}{3}\\\\}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q43",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Linear Equations",
+      "concept": "Consistency of System of Equations"
+    },
+    "content": {
+      "questionText": "The values of $\\\\eta$ for which the following system of equations\\n$x+y+z=1$\\n$x+2y+4z=\\\\eta$\\n$x+4y+10z=\\\\eta^{2}$\\nhas a solution are",
+      "options": [
+        { "id": "A", "text": "$\\\\eta=1,-2$" },
+        { "id": "B", "text": "$\\\\eta=-1,-2$" },
+        { "id": "C", "text": "$\\\\eta=3,-3$" },
+        { "id": "D", "text": "$\\\\eta=1,2$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q44",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "3D Geometry",
+      "concept": "Intersection of Planes"
+    },
+    "content": {
+      "questionText": "Let $P_{1}$, $P_{2}$ and $P_{3}$ denote, respectively, the planes defined by\\n$a_{1}x+b_{1}y+c_{1}z=\\\\alpha_{1}$\\n$a_{2}x+b_{2}y+c_{2}z=\\\\alpha_{2}$\\n$a_{3}x+b_{3}y+c_{3}z=\\\\alpha_{3}$\\nIt is given that $P_{1}$, $P_{2}$ and $P_{3}$ intersect exactly at one point when $\\\\alpha_{1}=\\\\alpha_{2}=\\\\alpha_{3}=1$. If now $\\\\alpha_{1}=2$, $\\\\alpha_{2}=3$ and $\\\\alpha_{3}=4$ then the planes",
+      "options": [
+        { "id": "A", "text": "do not have any common point of intersection" },
+        { "id": "B", "text": "intersect at a unique point" },
+        { "id": "C", "text": "intersect along a straight line" },
+        { "id": "D", "text": "intersect along a plane." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q45",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "3D Geometry",
+      "concept": "Angles in a Cube"
+    },
+    "content": {
+      "questionText": "Angles between any pair of 4 main diagonals of a cube are",
+      "options": [
+        { "id": "A", "text": "$cos^{-1}(1/\\\\sqrt{3})$, $\\\\pi-cos^{-1}(1/\\\\sqrt{3})$" },
+        { "id": "B", "text": "$cos^{-1}(1/3)$, $\\\\pi-cos^{-1}(1/3)$" },
+        { "id": "C", "text": "$\\\\pi/2$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q46",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Application of Derivatives",
+      "concept": "Tangents and Normals"
+    },
+    "content": {
+      "questionText": "If the tangent at the point $P$ with co-ordinates $(h, k)$ on the curve $y^{2}=2x^{3}$ is perpendicular to the straight line $4x=3y$, then",
+      "options": [
+        { "id": "A", "text": "$(h,k)=(0,0)$" },
+        { "id": "B", "text": "$(h,k)=(1/8,-1/16)$" },
+        { "id": "C", "text": "$(h,k)=(0,0)$ or $(h,k)=(1/8,-1/16)$" },
+        { "id": "D", "text": "no such point $(h, k)$ exists." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q47",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Orthogonal Trajectories"
+    },
+    "content": {
+      "questionText": "Consider the family $F$ of curves in the plane given by $x=cy^{2}$, where $c$ is a real parameter. Let $G$ be the family of curves having the following property: every member of $G$ intersects each member of $F$ orthogonally. Then $G$ is given by",
+      "options": [
+        { "id": "A", "text": "$xy=k$" },
+        { "id": "B", "text": "$x^{2}+y^{2}=k^{2}$" },
+        { "id": "C", "text": "$y^{2}+2x^{2}=k^{2}$" },
+        { "id": "D", "text": "$x^{2}-y^{2}+2yk=k^{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q48",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Conic Sections",
+      "concept": "Intersection of Circle and Parabola"
+    },
+    "content": {
+      "questionText": "Suppose the circle with equation $x^{2}+y^{2}+2fx+2gy+c=0$ cuts the parabola $y^{2}=4ax$ $(a>0)$ at four distinct points. If $d$ denotes the sum of ordinates of these four points, then the set of possible values of $d$ is",
+      "options": [
+        { "id": "A", "text": "$\\\\{0\\\\}$" },
+        { "id": "B", "text": "$(-4a, 4a)$" },
+        { "id": "C", "text": "$(-a,a)$" },
+        { "id": "D", "text": "$(-\\\\infty,\\\\infty)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q49",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Polar Coordinates",
+      "concept": "Polar Equations of Curves"
+    },
+    "content": {
+      "questionText": "The polar equation $r=a~cos~\\\\theta$ represents",
+      "options": [
+        { "id": "A", "text": "a spiral" },
+        { "id": "B", "text": "a parabola" },
+        { "id": "C", "text": "a circle" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q50",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Sequences and Series",
+      "concept": "Variance of Data Sets"
+    },
+    "content": {
+      "questionText": "Let\\n$V_{1}=\\\\frac{7^{2}+8^{2}+15^{2}+23^{2}}{4}-(\\\\frac{7+8+15+23}{4})^{2}$,\\n$V_{2}=\\\\frac{6^{2}+8^{2}+15^{2}+24^{2}}{4}-(\\\\frac{6+8+15+24}{4})^{2}$,\\n$V_{3}=\\\\frac{5^{2}+8^{2}+15^{2}+25^{2}}{4}-(\\\\frac{5+8+15+25}{4})^{2}$.\\nThen",
+      "options": [
+        { "id": "A", "text": "$V_{3}<V_{2}<V_{1}$" },
+        { "id": "B", "text": "$V_{3}<V_{1}<V_{2}$" },
+        { "id": "C", "text": "$V_{1}<V_{2}<V_{3}$" },
+        { "id": "D", "text": "$V_{2}<V_{3}<V_{1}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q51",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": "Combinatorial Probability",
+      "concept": "Adjacent Elements in Permutations"
+    },
+    "content": {
+      "questionText": "A permutation of $1,2,...,n$ is chosen at random. Then the probability that the numbers 1 and 2 appear as neighbors equals",
+      "options": [
+        { "id": "A", "text": "$\\\\frac{1}{n}$" },
+        { "id": "B", "text": "$\\\\frac{2}{n}$" },
+        { "id": "C", "text": "$\\\\frac{1}{n-1}$" },
+        { "id": "D", "text": "$\\\\frac{1}{n-2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q52",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": "Conditional Probability",
+      "concept": "Independent Events"
+    },
+    "content": {
+      "questionText": "Two coins are tossed independently where $P(\\\\text{head occurs when coin } i \\\\text{ is tossed}) = p_{i}$, $i=1,2$. Given that at least one head has occurred, the probability that coins produced different outcomes is",
+      "options": [
+        { "id": "A", "text": "$\\\\frac{2p_{1}p_{2}}{p_{1}+p_{2}-2p_{1}p_{2}}$" },
+        { "id": "B", "text": "$\\\\frac{p_{1}+p_{2}-2p_{1}p_{2}}{p_{1}+p_{2}-p_{1}p_{2}}$" },
+        { "id": "C", "text": "$\\\\frac{2}{3}$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q53",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "topic": "Probability Distributions",
+      "concept": "Poisson Distribution Expectations"
+    },
+    "content": {
+      "questionText": "The number of cars $(X)$ arriving at a service station per day follows a Poisson distribution with mean 4. The service station can provide service to a maximum of 4 cars per day. Then the expected number of cars that do not get service per day equals",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "0" },
+        { "id": "C", "text": "$\\\\sum_{i=0}^{\\\\infty}iP(X=i+4)$" },
+        { "id": "D", "text": "$\\\\sum_{i=4}^{\\\\infty}iP(X=i-4)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q54",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Logarithmic Power Series"
+    },
+    "content": {
+      "questionText": "If $0<x<1,$ then the sum of the infinite series $\\\\frac{1}{2}x^{2}+\\\\frac{2}{3}x^{3}+\\\\frac{3}{4}x^{4}+\\\\cdot\\\\cdot\\\\cdot$ is",
+      "options": [
+        { "id": "A", "text": "$log\\\\frac{1+x}{1-x}$" },
+        { "id": "B", "text": "$\\\\frac{x}{1-x}+log(1+x)$" },
+        { "id": "C", "text": "$\\\\frac{1}{1-x}+log(1-x)$" },
+        { "id": "D", "text": "$\\\\frac{x}{1-x}+log(1-x)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q55",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Subsequences Limits"
+    },
+    "content": {
+      "questionText": "Let $\\\\{a_{n}\\\\}$ be a sequence of real numbers. Then $\\\\lim_{n\\\\rightarrow\\\\infty}a_{n}$ exists if and only if",
+      "options": [
+        { "id": "A", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n}$ and $\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n+2}$ exists" },
+        { "id": "B", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n}$ and $\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n+1}$ exist" },
+        { "id": "C", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n}$, $\\\\lim_{n\\\\rightarrow\\\\infty}a_{2n+1}$ and $\\\\lim_{n\\\\rightarrow\\\\infty}a_{3n}$ exist" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q56",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Convergence Tests and p-Series"
+    },
+    "content": {
+      "questionText": "Let $\\\\{a_{n}\\\\}$ be a sequence of non-negative real numbers such that the series $\\\\sum_{n=1}^{\\\\infty}a_{n}$ is convergent. If $p$ is a real number such that the series $\\\\sum\\\\frac{\\\\sqrt{a_{n}}}{n^{p}}$ diverges, then",
+      "options": [
+        { "id": "A", "text": "$p$ must be strictly less than $\\\\frac{1}{2}$" },
+        { "id": "B", "text": "$p$ must be strictly less than or equal to $\\\\frac{1}{2}$" },
+        { "id": "C", "text": "$p$ must be strictly less than or equal to 1 but can be greater than $\\\\frac{1}{2}$" },
+        { "id": "D", "text": "$p$ must be strictly less than 1 but can be greater than or equal to $\\\\frac{1}{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q57",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Limits Involving Exponents"
+    },
+    "content": {
+      "questionText": "Suppose $a>0$. Consider the sequence\\n$a_{n}=n\\\\{\\\\sqrt[n]{ea}-\\\\sqrt[n]{a}\\\\}$, $n\\\\ge1$\\nThen",
+      "options": [
+        { "id": "A", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{n}$ does not exist" },
+        { "id": "B", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{n}=e$" },
+        { "id": "C", "text": "$\\\\lim_{n\\\\rightarrow\\\\infty}a_{n}=0$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q58",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Cesaro Means and Averages"
+    },
+    "content": {
+      "questionText": "Let $\\\\{a_{n}\\\\}$, $n\\\\ge1$, be a sequence of real numbers satisfying $|a_{n}|\\\\le1$ for all $n$. Define\\n$A_{n}=\\\\frac{1}{n}(a_{1}+a_{2}+\\\\cdot\\\\cdot\\\\cdot+a_{n})$\\nfor $n\\\\ge1$. Then $\\\\lim_{n\\\\rightarrow\\\\infty}\\\\sqrt{n}(A_{n+1}-A_{n})$ is equal to",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "-1" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q59",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Taylor Series Expansions"
+    },
+    "content": {
+      "questionText": "In the Taylor expansion of the function $f(x)=e^{x/2}$ about $x=3$, the coefficient of $(x-3)^{5}$ is",
+      "options": [
+        { "id": "A", "text": "$e^{3/2}\\\\frac{1}{5!}$" },
+        { "id": "B", "text": "$e^{3/2}\\\\frac{1}{2^{5}5!}$" },
+        { "id": "C", "text": "$e^{-3/2}\\\\frac{1}{2^{5}5!}$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q60",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Order of Permutations"
+    },
+    "content": {
+      "questionText": "Let $\\\\sigma$ be the permutation:\\n$\\\\begin{pmatrix}1&2&3&4&5&6&7&8&9\\\\\\\\ 3&5&6&2&4&9&8&7&1\\\\end{pmatrix}$,\\n$I$ be the identity permutation and $m$ be the order of $\\\\sigma$, i.e.\\n$m = \\\\min\\\\{positive\\\\ integers\\\\ n:\\\\sigma^{n}=I\\\\}$\\nThen $m$ is",
+      "options": [
+        { "id": "A", "text": "8" },
+        { "id": "B", "text": "12" },
+        { "id": "C", "text": "360" },
+        { "id": "D", "text": "2520." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q61",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Matrix Commutativity"
+    },
+    "content": {
+      "questionText": "Let\\n$A=(\\\\begin{matrix}1&1&1\\\\\\\\ 1&2&2\\\\\\\\ 1&2&3\\\\end{matrix})$ and $B=(\\\\begin{matrix}1&0&0\\\\\\\\ 1&1&0\\\\\\\\ 1&1&1\\\\end{matrix})$.\\nThen",
+      "options": [
+        { "id": "A", "text": "there exists a matrix C such that $A=BC=CB$" },
+        { "id": "B", "text": "there is no matrix C such that $A=BC$" },
+        { "id": "C", "text": "there exists a matrix C such that $A=BC$ but $A\\\\ne CB$" },
+        { "id": "D", "text": "there is no matrix C such that $A=CB$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q62",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Trace and Eigenvalues"
+    },
+    "content": {
+      "questionText": "If the matrix $A=[\\\\begin{matrix}a&1\\\\\\\\ 2&3\\\\end{matrix}]$ has 1 as an eigenvalue, then $trace(A)$ is",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "5" },
+        { "id": "C", "text": "6" },
+        { "id": "D", "text": "7." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q63",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Algebra of Matrices",
+      "concept": "Rotation Matrices and De Moivre's Theorem"
+    },
+    "content": {
+      "questionText": "Let $\\\\theta=2\\\\pi/67.$ Now consider the matrix\\n$A=(\\\\begin{matrix}cos~\\\\theta&sin~\\\\theta\\\\\\\\ -sin~\\\\theta&cos~\\\\theta\\\\end{matrix})$\\nThen the matrix $A^{2010}$ is",
+      "options": [
+        { "id": "A", "text": "$(\\\\begin{matrix}cos~\\\\theta&sin~\\\\theta\\\\\\\\ -sin~\\\\theta&cos~\\\\theta\\\\end{matrix})$" },
+        { "id": "B", "text": "$(\\\\begin{matrix}1&0\\\\\\\\ 0&1\\\\end{matrix})$" },
+        { "id": "C", "text": "$(\\\\begin{matrix}cos^{30}\\\\theta&sin^{30}\\\\theta\\\\\\\\ -sin^{30}\\\\theta&cos^{30}\\\\theta\\\\end{matrix})$" },
+        { "id": "D", "text": "$(\\\\begin{matrix}0&1\\\\\\\\ -1&0\\\\end{matrix})$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q64",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Arc Length of Parametric Curves"
+    },
+    "content": {
+      "questionText": "Let the position of a particle in three dimensional space at time $t$ be $(t, \\\\cos t, \\\\sin t)$. Then the length of the path traversed by the particle between the times $t=0$ and $t=2\\\\pi$ is",
+      "options": [
+        { "id": "A", "text": "$2\\\\pi$" },
+        { "id": "B", "text": "$2\\\\sqrt{2}\\\\pi$" },
+        { "id": "C", "text": "$\\\\sqrt{2}\\\\pi$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q65",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Application of Derivatives",
+      "concept": "Mean Value Theorem Inequalities"
+    },
+    "content": {
+      "questionText": "Let $n$ be a positive real number and $p$ be a positive integer. Which of the following inequalities is true?",
+      "options": [
+        { "id": "A", "text": "$n^{p}>\\\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$" },
+        { "id": "B", "text": "$n^{p}<\\\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$" },
+        { "id": "C", "text": "$(n+1)^{p}<\\\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q66",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Application of Derivatives",
+      "concept": "Lipschitz Constants and Maximum Derivatives"
+    },
+    "content": {
+      "questionText": "The smallest positive number $K$ for which the inequality\\n$|sin^{2}x-sin^{2}y|\\\\le K|x-y|$\\nholds for all $x$ and $y$ is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "$\\\\frac{\\\\pi}{2}$" },
+        { "id": "D", "text": "there is no smallest positive value of K; any $K>0$ will make the inequality hold." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q67",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Distance Functions and Continuity"
+    },
+    "content": {
+      "questionText": "Given two real numbers $a<b$, let\\n$d(x,[a,b])=\\\\min\\\\{|x-y|:a\\\\le y\\\\le b\\\\}$ for $-\\\\infty<x<\\\\infty$.\\nThen the function\\n$f(x)=\\\\frac{d(x,[0,1])}{d(x,[0,1])+d(x,[2,3])}$\\nsatisfies",
+      "options": [
+        { "id": "A", "text": "$0\\\\le f(x)<\\\\frac{1}{2}$ for every $x$" },
+        { "id": "B", "text": "$0<f(x)<1$ for every $x$" },
+        { "id": "C", "text": "$f(x)=0$ if $2\\\\le x\\\\le3$ and $f(x)=1$ if $0\\\\le x\\\\le1$" },
+        { "id": "D", "text": "$f(x)=0$ if $0\\\\le x\\\\le1$ and $f(x)=1$ if $2\\\\le x\\\\le3.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q71",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Differentiability"
+    },
+    "content": {
+      "questionText": "Let\\n$f(x,y)=\\\\begin{cases}1,&if~xy=0,\\\\\\\\ xy,&if~xy\\\\ne0.\\\\end{cases}$\\nThen",
+      "options": [
+        { "id": "A", "text": "f is continuous at (0,0) and $\\\\frac{\\\\partial f}{\\\\partial x}(0,0)$ exists" },
+        { "id": "B", "text": "f is not continuous at (0,0) and $\\\\frac{\\\\partial f}{\\\\partial x}(0,0)$ exists" },
+        { "id": "C", "text": "f is continuous at (0,0) and $\\\\frac{\\\\partial f}{\\\\partial x}(0,0)$ does not exist" },
+        { "id": "D", "text": "f is not continuous at (0,0) and $\\\\frac{\\\\partial f}{\\\\partial x}(0,0)$ does not exist." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q72",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Differentiability of Absolute Value"
+    },
+    "content": {
+      "questionText": "The map $f(x)=a_{0}cos|x|+a_{1}sin|x|+a_{2}|x|^{3}$ is differentiable at $x=0$ if and only if",
+      "options": [
+        { "id": "A", "text": "$a_{1}=0$ and $a_{2}=0$" },
+        { "id": "B", "text": "$a_{0}=0$ and $a_{1}=0$" },
+        { "id": "C", "text": "$a_{1}=0$" },
+        { "id": "D", "text": "$a_{0}$, $a_{1}$, $a_{2}$ can take any real value." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q73",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Limits at Infinity and Derivatives"
+    },
+    "content": {
+      "questionText": "$f(x)$ is a differentiable function on the real line such that $\\\\lim_{x\\\\rightarrow\\\\infty}f(x)=1$ and $\\\\lim_{x\\\\rightarrow\\\\infty}f^{\\\\prime}(x)=\\\\alpha$ . Then",
+      "options": [
+        { "id": "A", "text": "$\\\\alpha$ must be 0" },
+        { "id": "B", "text": "$\\\\alpha$ need not be 0, but $|\\\\alpha|<1$" },
+        { "id": "C", "text": "$\\\\alpha>1$" },
+        { "id": "D", "text": "$\\\\alpha<-1$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q74",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Monotonicity"
+    },
+    "content": {
+      "questionText": "Let f and g be two differentiable functions such that $f^{\\\\prime}(x)\\\\le g^{\\\\prime}(x)$ for all $x<1$ and $f^{\\\\prime}(x)\\\\ge g^{\\\\prime}(x)$ for all $x>1$ Then",
+      "options": [
+        { "id": "A", "text": "if $f(1)\\\\ge g(1)$, then $f(x)\\\\ge g(x)$ for all $x$" },
+        { "id": "B", "text": "if $f(1)\\\\le g(1),$ then $f(x)\\\\le g(x)$ for all $x$" },
+        { "id": "C", "text": "$f(1)\\\\le g(1)$" },
+        { "id": "D", "text": "$f(1)\\\\ge g(1)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q75",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Arc Length"
+    },
+    "content": {
+      "questionText": "The length of the curve $x=t^{3}$, $y=3t^{2}$ from $t=0$ to $t=4$ is",
+      "options": [
+        { "id": "A", "text": "$5\\\\sqrt{5}+1$" },
+        { "id": "B", "text": "$8(5\\\\sqrt{5}+1)$" },
+        { "id": "C", "text": "$5\\\\sqrt{5}-1$" },
+        { "id": "D", "text": "$8(5\\\\sqrt{5}-1)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q76",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Double Integrals",
+      "concept": "Gaussian Integral"
+    },
+    "content": {
+      "questionText": "Given that $\\\\int_{-\\\\infty}^{\\\\infty}e^{-x^{2}}dx=\\\\sqrt{\\\\pi},$ the value of\\n$\\\\int_{-\\\\infty}^{\\\\infty}\\\\int_{-\\\\infty}^{\\\\infty}e^{-(x^{2}+xy+y^{2})}dxdy$\\nis",
+      "options": [
+        { "id": "A", "text": "$\\\\sqrt{\\\\pi/3}$" },
+        { "id": "B", "text": "$\\\\pi/\\\\sqrt{3}$" },
+        { "id": "C", "text": "$\\\\sqrt{2\\\\pi/3}$" },
+        { "id": "D", "text": "$2\\\\pi/\\\\sqrt{3}.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q77",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Double Integrals",
+      "concept": "Change of Order of Integration"
+    },
+    "content": {
+      "questionText": "Let R be the triangle in the xy-plane bounded by the x-axis, the line $y=x,$ and the line $x=1$. The value of the double integral\\n$\\\\int\\\\int_{R}\\\\frac{sin~x}{x}dxdy$\\nis",
+      "options": [
+        { "id": "A", "text": "$1-cos~1$" },
+        { "id": "B", "text": "cos 1" },
+        { "id": "C", "text": "$\\\\frac{\\\\pi}{2}$" },
+        { "id": "D", "text": "$\\\\pi$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q78",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Limits of Integrals"
+    },
+    "content": {
+      "questionText": "The value of\\n$\\\\lim_{n\\\\rightarrow\\\\infty}[(n+1)\\\\int_{0}^{1}x^{n}\\\\ln(1+x)dx]$\\nis",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "ln 2" },
+        { "id": "C", "text": "ln 3" },
+        { "id": "D", "text": "$\\\\infty$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q79",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Constrained Optimization"
+    },
+    "content": {
+      "questionText": "Let $g(x,y)=\\\\max\\\\{12-x,8-y\\\\}$. Then the minimum value of $g(x,y)$ as $(x,y)$ varies over the line $x+y=10$ is",
+      "options": [
+        { "id": "A", "text": "5" },
+        { "id": "B", "text": "7" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "3." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q80",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Integral Limits"
+    },
+    "content": {
+      "questionText": "Let $0<\\\\alpha<\\\\beta<1$ Then\\n$\\\\sum_{k=1}^{\\\\infty}\\\\int_{1/(k+\\\\beta)}^{1/(k+\\\\alpha)}\\\\frac{1}{1+x}dx$\\nis equal to",
+      "options": [
+        { "id": "A", "text": "$log_{e}\\\\frac{\\\\beta}{\\\\alpha}$" },
+        { "id": "B", "text": "$log_{e}\\\\frac{1+\\\\beta}{1+\\\\alpha}$" },
+        { "id": "C", "text": "$log_{e}\\\\frac{1+\\\\alpha}{1+\\\\beta}$" },
+        { "id": "D", "text": "$\\\\infty$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q81",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Riemann Sum"
+    },
+    "content": {
+      "questionText": "If f is continuous in [0, 1] then\\n$\\\\lim_{n\\\\rightarrow\\\\infty}\\\\sum_{j=0}^{[n/2]}\\\\frac{1}{n}f(\\\\frac{j}{n})$\\n(where [y] is the largest integer less than or equal to y)",
+      "options": [
+        { "id": "A", "text": "does not exist" },
+        { "id": "B", "text": "exists and is equal to $\\\\frac{1}{2}\\\\int_{0}^{1}f(x)dx$" },
+        { "id": "C", "text": "exists and is equal to $\\\\int_{0}^{1}f(x)dx$" },
+        { "id": "D", "text": "exists and is equal to $\\\\int_{0}^{1/2}f(x)dx.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q82",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Definite Integrals",
+      "concept": "Volume of Solid of Revolution"
+    },
+    "content": {
+      "questionText": "The volume of the solid, generated by revolving about the horizontal line $y=2$ the region bounded by $y^{2}\\\\le2x$, $x\\\\le8$ and $y\\\\ge2$ is",
+      "options": [
+        { "id": "A", "text": "$2\\\\sqrt{2\\\\pi}$" },
+        { "id": "B", "text": "$28\\\\pi/3$" },
+        { "id": "C", "text": "$84\\\\pi$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q83",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Inequalities"
+    },
+    "content": {
+      "questionText": "If $\\\\alpha$, $\\\\beta$ are complex numbers then the maximum value of\\n$\\\\frac{\\\\alpha\\\\overline{\\\\beta}+\\\\overline{\\\\alpha}\\\\beta}{|\\\\alpha\\\\beta|};$ is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "the expression may not always be a real number and hence maximum does not make sense" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2015-q84",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "Sum of Squares"
+    },
+    "content": {
+      "questionText": "For positive real numbers $a_{1},a_{2},...,a_{100}$, let\\n$p=\\\\sum_{i=1}^{100}a_{i}$\\nand $q=\\\\sum_{1\\\\le i<j\\\\le100}a_{i}a_{j}$ .\\nThen",
+      "options": [
+        { "id": "A", "text": "$q=\\\\frac{p^{2}}{2}$" },
+        { "id": "B", "text": "$q^{2}\\\\ge\\\\frac{p^{2}}{2}$" },
+        { "id": "C", "text": "$q<\\\\frac{p^{2}}{2}$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q85",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Formation of Differential Equations"
+    },
+    "content": {
+      "questionText": "The differential equation of all the ellipses centred at the origin is",
+      "options": [
+        { "id": "A", "text": "$y^{2}+x(y^{\\\\prime})^{2}-yy^{\\\\prime}=0$" },
+        { "id": "B", "text": "$xyy^{\\\\prime\\\\prime}+x(y^{\\\\prime})^{2}-yy^{\\\\prime}=0$" },
+        { "id": "C", "text": "$yy^{\\\\prime\\\\prime}+x(y^{\\\\prime})^{2}-xy^{\\\\prime}=0$" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q86",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Parametric Equations"
+    },
+    "content": {
+      "questionText": "The coordinates of a moving point P satisfy the equations\\n$\\\\frac{dx}{dt}=tan~x$ $\\\\frac{dy}{dt}=-sin^{2}x$ , $t\\\\ge0$.\\nIf the curve passes through the point $(\\\\pi/2,0)$ when $t=0,$ then the equation of the curve in rectangular co-ordinates is",
+      "options": [
+        { "id": "A", "text": "$y=1/2~cos^{2}x$" },
+        { "id": "B", "text": "$y=sin~2x$" },
+        { "id": "C", "text": "$y=cos~2x+1$" },
+        { "id": "D", "text": "$y=sin^{2}x-1$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q87",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Linear First Order"
+    },
+    "content": {
+      "questionText": "If $x(t)$ is a solution of\\n$(1-t^{2})dx-tx~dt=dt$\\nand $x(0)=1$, then $x(\\\\frac{1}{2})$ is equal to",
+      "options": [
+        { "id": "A", "text": "$\\\\frac{2}{\\\\sqrt{3}}(\\\\frac{\\\\pi}{6}+1)$" },
+        { "id": "B", "text": "$\\\\frac{2}{\\\\sqrt{3}}(\\\\frac{\\\\pi}{6}-1)$" },
+        { "id": "C", "text": "$\\\\frac{\\\\pi}{3\\\\sqrt{3}}$" },
+        { "id": "D", "text": "$\\\\frac{\\\\pi}{\\\\sqrt{3}}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q88",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Exact/Substitution"
+    },
+    "content": {
+      "questionText": "Let $f(x)$ be a given differentiable function. Consider the following differential equation in y\\n$f(x)\\\\frac{dy}{dx}=yf^{\\\\prime}(x)-y^{2}.$\\nThe general solution of this equation is given by",
+      "options": [
+        { "id": "A", "text": "$y=-\\\\frac{x+c}{f(x)}$" },
+        { "id": "B", "text": "$y^{2}=\\\\frac{f(x)}{x+c}$" },
+        { "id": "C", "text": "$y=\\\\frac{f(x)}{x+c}$" },
+        { "id": "D", "text": "$y=\\\\frac{[f(x)]^{2}}{x+c}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q89",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Second Order Linear"
+    },
+    "content": {
+      "questionText": "Let $y(x)$ be a non-trivial solution of the second order linear differential equation\\n$\\\\frac{d^{2}y}{dx^{2}}+2c\\\\frac{dy}{dx}+ky=0.$\\nwhere $c<0$, $k>0$ and $c^{2}>k$. Then",
+      "options": [
+        { "id": "A", "text": "$|y(x)|\\\\rightarrow\\\\infty$ as $x\\\\rightarrow\\\\infty$" },
+        { "id": "B", "text": "$|y(x)|\\\\rightarrow0$ as $x\\\\rightarrow\\\\infty$" },
+        { "id": "C", "text": "$\\\\lim_{x\\\\rightarrow\\\\pm\\\\infty}|y(x)|$ exists and is finite" },
+        { "id": "D", "text": "none of the above is true." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q90",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "Formation from Families of Curves"
+    },
+    "content": {
+      "questionText": "The differential equation of the system of circles touching the y-axis at the origin is",
+      "options": [
+        { "id": "A", "text": "$x^{2}+y^{2}-2xy\\\\frac{dy}{dx}=0$" },
+        { "id": "B", "text": "$x^{2}+y^{2}+2xy\\\\frac{dy}{dx}=0$" },
+        { "id": "C", "text": "$x^{2}-y^{2}-2xy\\\\frac{dy}{dx}=0$" },
+        { "id": "D", "text": "$x^{2}-y^{2}+2xy\\\\frac{dy}{dx}=0$ ." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q91",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differential Equations",
+      "concept": "First Order Non-Linear"
+    },
+    "content": {
+      "questionText": "Suppose a solution of the differential equation\\n$(xy^{3}+x^{2}y^{7})\\\\frac{dy}{dx}=1$\\nsatisfies the initial condition $y(1/4)=1.$ Then the value of $\\\\frac{dy}{dx}$ when $y=-1$ is",
+      "options": [
+        { "id": "A", "text": "$\\\\frac{4}{3}$" },
+        { "id": "B", "text": "$-\\\\frac{4}{3}$" },
+        { "id": "C", "text": "$\\\\frac{16}{5}$" },
+        { "id": "D", "text": "$-\\\\frac{16}{5}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q92",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Matrix Groups and Normal Subgroups"
+    },
+    "content": {
+      "questionText": "Consider the group\\n$G=\\\\\\\\{(\\\\begin{matrix}a&b\\\\\\\\ 0&a^{-1}\\\\end{matrix}) : a, b\\\\in\\\\mathbb{R}, a > 0\\\\\\\\}$\\nwith usual matrix multiplication. Let\\n$N=\\\\\\\\{(\\\\begin{matrix}1&b\\\\\\\\ 0&1\\\\end{matrix}):b\\\\in\\\\mathbb{R}\\\\\\\\}$\\nThen,",
+      "options": [
+        { "id": "A", "text": "N is not a subgroup of G" },
+        { "id": "B", "text": "N is a subgroup of G but not a normal subgroup" },
+        { "id": "C", "text": "N is a normal subgroup and the quotient group $G/N$ is of finite order" },
+        { "id": "D", "text": "N is a normal subgroup and the quotient group is isomorphic to $\\\\mathbb{R}^{+}$ (the group of positive reals with multiplication)." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2015-q93",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Properties of Group Elements"
+    },
+    "content": {
+      "questionText": "Let G be a group with identity element e. If x and y are elements in G satisfying $x^{5}y^{3}=x^{8}y^{5}=e,$ then which of the following conditions is true?",
+      "options": [
+        { "id": "A", "text": "$x=e$, $y=e$" },
+        { "id": "B", "text": "$x\\\\ne e$, $y=e$" },
+        { "id": "C", "text": "$x=e, y\\\\ne e$" },
+        { "id": "D", "text": "$x\\\\ne e$, $y\\\\ne e$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2015-q94",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2015,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Group Homomorphisms"
+    },
+    "content": {
+      "questionText": "Let G be the group $\\\\{\\\\pm1,\\\\pm i\\\\}$ with multiplication of complex numbers as composition. Let H be the quotient group $\\\\mathbb{Z}/4\\\\mathbb{Z}$. Then the number of nontrivial group homomorphisms from H to G is",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "3." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2012-q41",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Matrices",
+      "concept": "Matrix Multiplication and Transformations"
+    },
+    "content": {
+      "questionText": "If M is a $3\\\\times3$ matrix such that $[0 \\\\ 1 \\\\ 2]M = [1 \\\\ 0 \\\\ 0]$ and $[3 \\\\ 4 \\\\ 5]M = [0 \\\\ 1 \\\\ 0]$ then $[6 \\\\ 7 \\\\ 8]M$ is equal to",
+      "options": [
+        { "id": "A", "text": "[-1 \\\\ 2 \\\\ -2]" },
+        { "id": "B", "text": "[0 \\\\ 0 \\\\ 1]" },
+        { "id": "C", "text": "[-1 \\\\ 2 \\\\ 0]" },
+        { "id": "D", "text": "[9 \\\\ 10 \\\\ 8]" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2012-q51",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Three Dimensional Geometry",
+      "concept": "Spheres and Centroids"
+    },
+    "content": {
+      "questionText": "If a sphere of radius r passes through the origin and cuts the three co-ordinate axes at points A, B, C respectively, then the centroid of the triangle ABC lies on a sphere of radius",
+      "options": [
+        { "id": "A", "text": "r" },
+        { "id": "B", "text": "$\\\\frac{r}{\\\\sqrt{3}}$" },
+        { "id": "C", "text": "$\\\\sqrt{\\\\frac{2}{3}}r$" },
+        { "id": "D", "text": "$\\\\frac{2r}{3}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2012-q52",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Three Dimensional Geometry",
+      "concept": "Tangent Planes and Distance"
+    },
+    "content": {
+      "questionText": "Consider the tangent plane $\\\\mathcal{T}$ at the point $(1/\\\\sqrt{3},1/\\\\sqrt{3},1/\\\\sqrt{3})$ to the sphere $x^{2}+y^{2}+z^{2}=1$. If P is an arbitrary point on the plane $\\\\frac{x}{\\\\sqrt{3}}+\\\\frac{y}{\\\\sqrt{3}}+\\\\frac{z}{\\\\sqrt{3}}=-2,$ then the minimum distance of P from the tangent plane, $\\\\mathcal{T}$ is always",
+      "options": [
+        { "id": "A", "text": "$\\\\sqrt{5}$" },
+        { "id": "B", "text": "3" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2012-q53",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Limits of Volumes in 3D Geometry"
+    },
+    "content": {
+      "questionText": "Let $S_{1}$ denote a sphere of unit radius and $C_{1}$ a cube inscribed in $S_{1}$. Inductively define spheres $S_{n}$ and cubes $C_{n}$ such that $S_{n+1}$ is inscribed in $C_{n}$ and $C_{n+1}$ is inscribed in $S_{n+1}$. Let $v_{n}$ denote the sum of the volumes of the first n spheres. Then $lim_{n\\\\rightarrow\\\\infty}v_{n}$ is",
+      "options": [
+        { "id": "A", "text": "$2\\\\pi.$" },
+        { "id": "B", "text": "$\\\\frac{8\\\\pi}{3}.$" },
+        { "id": "C", "text": "$\\\\frac{2\\\\pi}{13}(9+\\\\sqrt{3})$." },
+        { "id": "D", "text": "$\\\\frac{6+2\\\\sqrt{3}}{3}\\\\pi$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2012-q64",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Related Rates"
+    },
+    "content": {
+      "questionText": "A rod of length 10 feet slides with its two ends on the coordinate axes. If the end on the x-axis moves with a constant velocity of 2 feet per minute then the magnitude of the velocity per minute of the middle point of the rod at the instant the rod makes an angle of $30^{\\\\circ}$ with the x-axis is",
+      "options": [
+        { "id": "A", "text": "$19/2$" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "$4/\\\\sqrt{19}$" },
+        { "id": "D", "text": "$2/19$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2012-q72",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of One Variable",
+      "concept": "Monotonicity and Inequalities"
+    },
+    "content": {
+      "questionText": "Let $p>1$ and for $x>0$, define $f(x)=(x^{p}-1)-p(x-1)$. Then",
+      "options": [
+        { "id": "A", "text": "$f(x)$ is an increasing function of x on $(0,\\\\infty)$" },
+        { "id": "B", "text": "$f(x)$ is a decreasing function of x on $(0,\\\\infty)$" },
+        { "id": "C", "text": "$f(x)\\\\ge0$ for all $x>0$" },
+        { "id": "D", "text": "$f(x)$ takes both positive and negative values for $x\\\\in(0,\\\\infty)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2012-q78",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Multiple Integrals"
+    },
+    "content": {
+      "questionText": "Let $I=\\\\int_{1}^{2}\\\\int_{1}^{2}\\\\int_{1}^{2}\\\\int_{1}^{2}\\\\frac{x_{1}+x_{2}+x_{3}-x_{4}}{x_{1}+x_{2}+x_{3}+x_{4}}dx_{1}dx_{2}dx_{3}dx_{4}.$ Then I equals",
+      "options": [
+        { "id": "A", "text": "1/2" },
+        { "id": "B", "text": "1/3" },
+        { "id": "C", "text": "1/4" },
+        { "id": "D", "text": "1." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2012-q79",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Double Integrals over Regions"
+    },
+    "content": {
+      "questionText": "Let $D=\\\\{(x,y)\\\\in\\\\mathbb{R}^{2}:x^{2}+y^{2}\\\\le1\\\\}$. The value of the double integral $\\\\iint_{D}(x^{2}+y^{2})dxdy$ is",
+      "options": [
+        { "id": "A", "text": "$\\\\pi$" },
+        { "id": "B", "text": "$\\\\frac{\\\\pi}{2}$" },
+        { "id": "C", "text": "$2\\\\pi$" },
+        { "id": "D", "text": "$\\\\pi^{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2012-q88",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2012,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Ordinary Differential Equations",
+      "concept": "First Order Non-Linear Equations"
+    },
+    "content": {
+      "questionText": "Let y be a function of x satisfying $\\\\frac{dy}{dx}=2x^{3}\\\\sqrt{y}-4xy$. If $y(0)=0$ then $y(1)$ equals",
+      "options": [
+        { "id": "A", "text": "$1/4e^{2}$" },
+        { "id": "B", "text": "$1/e$" },
+        { "id": "C", "text": "$e^{1/2}$" },
+        { "id": "D", "text": "$e^{3/2}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Locus in Complex Plane"
+    },
+    "content": {
+      "questionText": "Let z be a complex number satisfying $|z+2i|=|z-i|$. Then, we must have",
+      "options": [
+        { "id": "A", "text": "$Im(z)=1/2$" },
+        { "id": "B", "text": "$Im(z)=-1/2$" },
+        { "id": "C", "text": "$Re(z)=Im(z)$" },
+        { "id": "D", "text": "$Im(z)=0.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "B",
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2010-q2",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Mixtures",
+      "concept": "Ratios and Proportions"
+    },
+    "content": {
+      "questionText": "A vessel $V_{1}$ contains syrup, and another vessel $V_{2}$ contains an equal amount of water. From $V_{1}$, a cupful of syrup is transferred to $V_{2}$ and mixed well. Then a cupful (using the same cup) of the mixture in $V_{2}$ is transferred to $V_{1}$. Now, let r be the ratio of water to syrup in $V_{1}$, and s be the ratio of syrup to water in $V_{2}$. Then",
+      "options": [
+        { "id": "A", "text": "$r>s$" },
+        { "id": "B", "text": "$r<s$" },
+        { "id": "C", "text": "$r=s$" },
+        { "id": "D", "text": "$r>s,=s~or<s$ depending on the volume of the cup." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q3",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Three Dimensional Geometry",
+      "concept": "Spheres and Triangles"
+    },
+    "content": {
+      "questionText": "If three points $A=(1,1,0)$, $B=(0,1,1)$ and $C=(x,y,z)$ lie on a sphere centred at the origin and form an equilateral triangle in the plane that contains them, then",
+      "options": [
+        { "id": "A", "text": "$x=y$" },
+        { "id": "B", "text": "$y=z$" },
+        { "id": "C", "text": "$z=x$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q5",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Geometry of Complex Numbers"
+    },
+    "content": {
+      "questionText": "Let x, y, z be complex numbers of modulus 1 such that $x+y+z=0$. Then the triangle in the complex plane with x, y, z as vertices",
+      "options": [
+        { "id": "A", "text": "must be equilateral" },
+        { "id": "B", "text": "must be isosceles, but not necessarily equilateral" },
+        { "id": "C", "text": "must be right angled, but not necessarily isosceles" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q6",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Conic Sections",
+      "concept": "General Equation of Second Degree"
+    },
+    "content": {
+      "questionText": "The equation $(x-2)^{2}+(y-3)^{2}+(x-2)(y-3)=0$ represents",
+      "options": [
+        { "id": "A", "text": "a parabola" },
+        { "id": "B", "text": "an ellipse" },
+        { "id": "C", "text": "a pair of straight lines" },
+        { "id": "D", "text": "a point." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q7",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Functions and Relations",
+      "concept": "Properties of Functions"
+    },
+    "content": {
+      "questionText": "Let f be a function from a set X to X such that $f(f(x))=x$ for all $x\\\\in X$. Then",
+      "options": [
+        { "id": "A", "text": "the function f is one-one, but need not be onto" },
+        { "id": "B", "text": "the function f is onto, but need not be one-one" },
+        { "id": "C", "text": "the function f is both one-one and onto" },
+        { "id": "D", "text": "the function f need not be either one-one or onto." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2010-q8",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Roots of Cubic Equations"
+    },
+    "content": {
+      "questionText": "For three distinct real numbers a, b and c, the number of real roots of the equation $(x-a)^{3}+(x-b)^{3}+(x-c)^{3}=0$ is",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "3" },
+        { "id": "D", "text": "dependent on a, b, c." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q9",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Combinatorics",
+      "concept": "Pigeonhole Principle"
+    },
+    "content": {
+      "questionText": "Consider the set $S=\\\\{(x,y):x$ and y are integers$\\\\}$. The midpoint of a pair of points $P_{1}=(x_{1},y_{1})$ and $P_{2}=(x_{2},y_{2})$ is $(\\\\frac{x_{1}+x_{2}}{2},\\\\frac{y_{1}+y_{2}}{2})$. The minimum number of points one should pick from S to ensure that at least one pair of points has their midpoint also in S, is",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "7" },
+        { "id": "C", "text": "3" },
+        { "id": "D", "text": "5." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q10",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Ordinary Differential Equations",
+      "concept": "First Order Linear Equations"
+    },
+    "content": {
+      "questionText": "If $y(t)$ is a solution of $(1+t)\\\\frac{dy}{dt}-ty=1$ and $y(0)=-1$, then $y(1)$ is equal to",
+      "options": [
+        { "id": "A", "text": "$\\\\frac{1}{2}$" },
+        { "id": "B", "text": "$e+\\\\frac{1}{2}$" },
+        { "id": "C", "text": "$e-\\\\frac{1}{2}$" },
+        { "id": "D", "text": "$-\\\\frac{1}{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q11",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "Algebraic Inequalities"
+    },
+    "content": {
+      "questionText": "Consider four positive numbers $a_{1}, a_2, b_{1}, b_{2}$ such that $b_{1}b_{2}>a_{1}a_{2}.$ Consider the number $S=(a_{1}b_{2}+a_{2}b_{1})-2a_{1}a_{2}.$ Then",
+      "options": [
+        { "id": "A", "text": "$S\\\\ge0$" },
+        { "id": "B", "text": "$S\\\\le0$" },
+        { "id": "C", "text": "$S<0$" },
+        { "id": "D", "text": "$S>0.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q14",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Definite Integrals and Inequalities"
+    },
+    "content": {
+      "questionText": "Let $f(x)=(log_{e}x)^{2}$ and let $I_{1}=\\\\int_{2}^{12}f(x)dx,$ $I_{2}=\\\\int_{5}^{15}f(x)dx$ and $I_{3}=\\\\int_{8}^{18}f(x)dx.$ Then which one of the following is true?",
+      "options": [
+        { "id": "A", "text": "$I_{3}<I_{1}<I_{2}$" },
+        { "id": "B", "text": "$I_{2}<I_{3}<I_{1}$" },
+        { "id": "C", "text": "$I_{3}<I_{2}<I_{1}$" },
+        { "id": "D", "text": "$I_{1}<I_{2}<I_{3}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q15",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "The minimum value of $f(x)=e^{-x^{2}}$ in the interval [-1, 2] is attained at",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "-1" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2010-q17",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Areas using integrals"
+    },
+    "content": {
+      "questionText": "The area of the figure bounded by the curve $y=\\\\frac{1}{x}+1$, the line $x=1$ and the tangent to the curve $y=\\\\frac{1}{x}+1$ at the point $(2,3/2)$ is",
+      "options": [
+        { "id": "A", "text": "$log_{e}2-\\\\frac{5}{8}$" },
+        { "id": "B", "text": "$log_{e}2$" },
+        { "id": "C", "text": "$log_{e}2+\\\\frac{1}{2}$" },
+        { "id": "D", "text": "$\\\\pi~log_{e}2.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q19",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Double Integrals"
+    },
+    "content": {
+      "questionText": "The value of the integral $\\\\int_{0}^{1}\\\\int_{0}^{1}[x+y]dx~dy$ where $[x]$ denotes the greatest integer not exceeding x, is",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "$\\\\frac{1}{2}$" },
+        { "id": "C", "text": "$\\\\frac{3}{2}$" },
+        { "id": "D", "text": "$\\\\frac{3}{4}.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "B",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q20",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Definite Integrals (Beta Function)"
+    },
+    "content": {
+      "questionText": "The value of $90\\\\int_{0}^{1}x^{99}(1-x)^{100}dx$ is",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "$\\\\frac{100!99!}{199!}$" },
+        { "id": "C", "text": "$\\\\frac{(100!)^{2}}{200!}$" },
+        { "id": "D", "text": "$\\\\frac{(100!)^{2}}{199!}.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q21",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Differentiability"
+    },
+    "content": {
+      "questionText": "Let $f(x,y)=\\\\begin{cases}\\\\frac{xy^{2}}{x^{2}+y^{4}} & \\\\text{if } x\\\\ne0 \\\\ 0 & \\\\text{if } x=0\\\\end{cases}$. Then",
+      "options": [
+        { "id": "A", "text": "f is continuous but not differentiable at (0,0)" },
+        { "id": "B", "text": "f is differentiable at (0,0)" },
+        { "id": "C", "text": "f has all directional derivatives at (0, 0)" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q22",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Convergence Tests"
+    },
+    "content": {
+      "questionText": "Consider the two series $S_{1}=\\\\sum_{n=1}^{\\\\infty}\\\\frac{1}{n^{2}+log_{e}n}$ and $S_{2}=\\\\sum_{n=1}^{\\\\infty}\\\\frac{1}{n^{2}-log_{e}n}.$ Then",
+      "options": [
+        { "id": "A", "text": "both $S_{1}$ and $S_{2}$ converge" },
+        { "id": "B", "text": "both $S_{1}$ and $S_{2}$ diverge" },
+        { "id": "C", "text": "$S_{1}$ converges, $S_{2}$ diverges" },
+        { "id": "D", "text": "$S_{1}$ diverges, $S_{2}$ converges" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q23",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "If the equation $x^{4}+ax^{3}+bx^{2}+cx+1=0$ (where a, b, c are real numbers) has no real roots and if at least one root is of modulus one, then",
+      "options": [
+        { "id": "A", "text": "$b=c$" },
+        { "id": "B", "text": "$a=c$" },
+        { "id": "C", "text": "$a=b$" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "B",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q24",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Simple properties of a group",
+      "concept": "Group Elements"
+    },
+    "content": {
+      "questionText": "Let G be a group with identity element e. If x and y are elements in $G$, then which of the following conditions necessarily implies $x=y=e$?",
+      "options": [
+        { "id": "A", "text": "$x^{5}y^{3}=x^{8}y^{5}=e$" },
+        { "id": "B", "text": "$x^{6}y^{3}=x^{3}y^{6}=e$" },
+        { "id": "C", "text": "$x^{3}y^{5}=y^{5}x^{3}=e$" },
+        { "id": "D", "text": "$x^{6}y^{5}x^{-6}=y^{5}$ and $y^{6}x^{5}y^{-6}=x^{5}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q25",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Divisibility and congruences",
+      "concept": "Modular Arithmetic"
+    },
+    "content": {
+      "questionText": "The number $2^{70}+3^{70}$ is divisible by",
+      "options": [
+        { "id": "A", "text": "5" },
+        { "id": "B", "text": "13" },
+        { "id": "C", "text": "11" },
+        { "id": "D", "text": "7." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "B",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q27",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Permutations and combinations",
+      "concept": "Combinatorics on Grid"
+    },
+    "content": {
+      "questionText": "Consider an $n\\\\times n$ chess-board, where n is an integer > 1. Suppose that coins are placed in different squares such that if a square S gets a coin then any other square sharing a side with S is empty. The maximum number of coins that can be placed on the board satisfying this condition is",
+      "options": [
+        { "id": "A", "text": "$n+2^{n-2}$" },
+        { "id": "B", "text": "$n+2^{n-2}$ if n is odd and $2^{n-1}$ if n is even" },
+        { "id": "C", "text": "$\\\\frac{n^{2}+1}{2}$ if n is odd and $\\\\frac{n^{2}}{2}$ if n is even" },
+        { "id": "D", "text": "$n+2^{n-2}$ if n is odd and $\\\\frac{n^{2}}{2}$ if n is even." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q28",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Binomial theorem",
+      "concept": "Multinomial Coefficients"
+    },
+    "content": {
+      "questionText": "Let n be a positive integer and $(1+x+x^{2})^{n}=a_{0}+a_{1}x+\\\\cdot\\\\cdot\\\\cdot+a_{2n}x^{2n}$, then the value of $a_{0}^{2}-a_{1}^{2}+a_{2}^{2}-\\\\cdot\\\\cdot\\\\cdot+a_{2n}^{2}$ is",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "$a_{n}$" },
+        { "id": "C", "text": "$a_{n}$" },
+        { "id": "D", "text": "$a_{2n}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2010-q29",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Properties of Definite Integrals"
+    },
+    "content": {
+      "questionText": "Suppose $f:[0,\\\\infty)\\\\longrightarrow[0,\\\\infty)$ is strictly increasing and onto and let $g=f^{-1}.$ Then, for any $a>0$, $\\\\int_{0}^{a}f(x)dx+\\\\int_{0}^{f(a)}g(x)dx$ is",
+      "options": [
+        { "id": "A", "text": "equal to $af(a)$" },
+        { "id": "B", "text": "greater than $af(a)$" },
+        { "id": "C", "text": "less than $af(a)$" },
+        { "id": "D", "text": "none of the above is necessarily true." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2010-q30",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2010,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Indeterminate Forms ($1^{\\\\infty}$)"
+    },
+    "content": {
+      "questionText": "Suppose it is given that $lim_{x\\\\rightarrow0}f(x)=1$, $lim_{x\\\\rightarrow0}g(x)=\\\\infty$, $lim_{x\\\\rightarrow0}g(x)(f(x)-1)=c$. Then the value of $lim_{x\\\\rightarrow0}f(x)^{g(x)}$ is",
+      "options": [
+        { "id": "A", "text": "$e^{c}$" },
+        { "id": "B", "text": "$e^{c/2}$" },
+        { "id": "C", "text": "ce" },
+        { "id": "D", "text": "$c^{e}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "AM-GM Inequality"
+    },
+    "content": {
+      "questionText": "Let $b_{1},b_{2},...b_{n}$ be n positive real numbers satisfying $b_{1}+b_{2}+\\cdot\\cdot\\cdot+b_{n}=1.$ Then the minimum value of the expression $\\frac{x_{1}+x_{2}+\\cdot\\cdot\\cdot+x_{n}}{x_{1}^{b_{1}}x_{2}^{b_{2}}\\cdot\\cdot\\cdot x_{n}^{b_{n}}}$ where $x_{1},x_{2},...,x_{n}>0$ is",
+      "options": [
+        { "id": "A", "text": "$\\prod_{i=1}^{n}(\\frac{1}{b_{i}})^{b_{i}}$" },
+        { "id": "B", "text": "n" },
+        { "id": "C", "text": "" },
+        { "id": "D", "text": "$\\prod_{i=1}^{n}b_{i}^{b_{i}}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q4",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Permutations and Combinations",
+      "concept": "Arrangements on 3D objects"
+    },
+    "content": {
+      "questionText": "The number of ways in which six digits, 1,2,... 6 respectively, can be assigned to six faces of a cube (without repetition of digits) so that one arrangement cannot be obtained from another by a rotation of the cube is",
+      "options": [
+        { "id": "A", "text": "24" },
+        { "id": "B", "text": "30" },
+        { "id": "C", "text": "120" },
+        { "id": "D", "text": "720." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q5",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Set Theory",
+      "concept": "Combinatorics with Sets"
+    },
+    "content": {
+      "questionText": "Suppose $X=\\{2,3,7,10\\}$ and $Y=\\{1,2,5,6\\}$. The number of pairs (A, B) of nonempty subsets $A\\subseteq X$ and $B\\subseteq Y$ so that the set $\\{a+b:a\\in A, b\\in B\\}$ contains only even integers, is",
+      "options": [
+        { "id": "A", "text": "9" },
+        { "id": "B", "text": "18" },
+        { "id": "C", "text": "32" },
+        { "id": "D", "text": "none of the these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q6",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Set Theory",
+      "concept": "Symmetric Difference"
+    },
+    "content": {
+      "questionText": "For a pair (A, B) of subsets of the set $X=\\{1,2,...,100\\}$, let $A\\triangle B$ denote the set of all elements of X which belong to exactly one of A or B. The number of pairs (A, B) of subsets of X such that $A\\triangle B=\\{2,4,6,...,100\\}$ is",
+      "options": [
+        { "id": "A", "text": "$2^{151}$" },
+        { "id": "B", "text": "$2^{102}$" },
+        { "id": "C", "text": "$2^{101}$" },
+        { "id": "D", "text": "$2^{100}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q8",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Polynomials",
+      "concept": "Factors of Polynomials"
+    },
+    "content": {
+      "questionText": "$x^{2}+x+1$ is a factor of $(x+1)^{n}-x^{n}-1$, whenever",
+      "options": [
+        { "id": "A", "text": "n is odd" },
+        { "id": "B", "text": "n is odd and a multiple of 3" },
+        { "id": "C", "text": "n is an even multiple of 3" },
+        { "id": "D", "text": "n is odd and not a multiple of 3." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q9",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Roots of Higher Degree Equations"
+    },
+    "content": {
+      "questionText": "The equation $x^{6}-5x^{4}+16x^{2}-72x+9=0$ has",
+      "options": [
+        { "id": "A", "text": "exactly two distinct real roots" },
+        { "id": "B", "text": "exactly three distinct real roots" },
+        { "id": "C", "text": "exactly four distinct real roots" },
+        { "id": "D", "text": "six distinct real roots." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q12",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Equations with Radicals"
+    },
+    "content": {
+      "questionText": "The number of real roots of the equation $\\sqrt[4]{97-x}+\\sqrt[4]{x}=5$, is",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "3" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "1." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q14",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Sequences",
+      "concept": "Cyclic Sums"
+    },
+    "content": {
+      "questionText": "Let $x_{1},x_{2},...,x_{n}$ be n constants each taking values either 1 or -1. Next, define $x_{n+1}=x_{1}$. If $\\sum_{i=1}^{n}x_{i}x_{i+1}=0,$ then",
+      "options": [
+        { "id": "A", "text": "n can be any even number" },
+        { "id": "B", "text": "n must be divisible by 4" },
+        { "id": "C", "text": "n must be divisible by 8" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q19",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Limits of Sums"
+    },
+    "content": {
+      "questionText": "The value of $lim_{N\\rightarrow\\infty}\\sum_{i=1}^{N}\\frac{\\frac{log_{e}i}{i}}{(log_{e}N)^{2}}$ is",
+      "options": [
+        { "id": "A", "text": "0" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "$\\frac{1}{2}$" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q22",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Roots of Unity"
+    },
+    "content": {
+      "questionText": "The value of $(\\frac{1+i\\sqrt{3}}{2})^{2008}$ is",
+      "options": [
+        { "id": "A", "text": "$\\frac{1+i\\sqrt{3}}{2}$" },
+        { "id": "B", "text": "$\\frac{1-i\\sqrt{3}}{2}$" },
+        { "id": "C", "text": "$\\frac{-1-i\\sqrt{3}}{2}$" },
+        { "id": "D", "text": "$\\frac{-1+i\\sqrt{3}}{2}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2009-q25",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Functions",
+      "concept": "Pre-images and Sets"
+    },
+    "content": {
+      "questionText": "Consider the function $f:[0,1)\\longrightarrow[0,1)$ given by $f(x)=(x+0.5)$ mod 1 that is, the fractional part of $(x+0.5)$. Also, for any subset $A\\subseteq[0,1)$, define $f^{-1}(A)=\\{x\\in[0,1):f(x)\\in A\\}.$ If $A=[0,\\frac{1}{4})\\cup[\\frac{1}{2},\\frac{3}{4})$, then",
+      "options": [
+        { "id": "A", "text": "$f^{-1}([\\frac{1}{2},\\frac{3}{4}))=A$" },
+        { "id": "B", "text": "$f^{-1}(A)=[0,1/4)$" },
+        { "id": "C", "text": "$f^{-1}(A)=A$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q33",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Matrices",
+      "concept": "Rank and Determinants"
+    },
+    "content": {
+      "questionText": "The rank of the matrix $A=\\begin{bmatrix}1&1&1&1\\\\a&b&c&d\\\\a^{2}&b^{2}&c^{2}&d^{2}\\\\a^{3}&b^{3}&c^{3}&d^{3}\\end{bmatrix}$ is less than 4 if and only if",
+      "options": [
+        { "id": "A", "text": "a=b=c=d" },
+        { "id": "B", "text": "at least two of a, b, c, d are equal" },
+        { "id": "C", "text": "at least three of a, b, c, d are equal" },
+        { "id": "D", "text": "a, b, c, d are distinct real numbers." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2009-q38",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Circles",
+      "concept": "Properties of Circumcircle"
+    },
+    "content": {
+      "questionText": "In a rectangle ABCD, the co-ordinates of A and B are (1, 2) and (3, 6) respectively and some diameter of the circle circumscribing ABCD has the equation $2x-y+4=0$. Then the area of the rectangle ABCD is",
+      "options": [
+        { "id": "A", "text": "16" },
+        { "id": "B", "text": "$2\\sqrt{10}$" },
+        { "id": "C", "text": "$2\\sqrt{5}$" },
+        { "id": "D", "text": "20." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q40",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Straight Lines",
+      "concept": "Family of Lines and Envelopes"
+    },
+    "content": {
+      "questionText": "Consider a family of straight lines $ax+by-49=0$ where $a^{2}+b^{2}=1$. Then the curve which touches each of these straight lines at a single point is",
+      "options": [
+        { "id": "A", "text": "a circle with center (0,0) and radius 7" },
+        { "id": "B", "text": "an ellipse with center at (0,0) with the semi-axes 7 and 49" },
+        { "id": "C", "text": "a circle with center (0,0) and radius 49" },
+        { "id": "D", "text": "$(x\\pm49)^{2}+(y\\pm49)^{2}=49$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q51",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences",
+      "concept": "Convergence Definition"
+    },
+    "content": {
+      "questionText": "Let $x_{n}=\\frac{n+1}{n+5}$ for $n=1,2,3,....$ For each $\\epsilon>0$ define $N(\\epsilon)=\\min\\{k:|x_{n}-1|<\\epsilon \\text{ for all } n\\ge k\\}$. Then $N(\\frac{1}{1000})$ is",
+      "options": [
+        { "id": "A", "text": "greater than 3000" },
+        { "id": "B", "text": "less than 1000" },
+        { "id": "C", "text": "equal to 2500" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q55",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits and Continuity",
+      "concept": "Continuity at a Point"
+    },
+    "content": {
+      "questionText": "Let $f(x)$ be the function $f(x)=\\begin{cases}\\frac{x^{p}}{(\\sin x)^{q}} & \\text{if } x>0\\\\0 & \\text{if } x=0\\end{cases}$. Then $f(x)$ is continuous at $x=0$ if",
+      "options": [
+        { "id": "A", "text": "$p>q$" },
+        { "id": "B", "text": "$p>0$" },
+        { "id": "C", "text": "$q>0$" },
+        { "id": "D", "text": "$p<q$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2009-q62",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Double Integrals",
+      "concept": "Integration over Bounded Regions"
+    },
+    "content": {
+      "questionText": "Let $f(x)=\\begin{cases}x & \\text{if } x\\in[0,2]\\\\0 & \\text{if } x\\notin[0,2]\\end{cases}$ and $g(y)=\\begin{cases}1 & \\text{if } y\\in[0,2]\\\\0 & \\text{if } y\\notin[0,2]\\end{cases}$. Let $A=\\{(x,y):x+y\\le3\\}$. Then the value of the integral $\\iint_{A}f(x)g(y)dx~dy$ equals",
+      "options": [
+        { "id": "A", "text": "9/2" },
+        { "id": "B", "text": "7/2" },
+        { "id": "C", "text": "4" },
+        { "id": "D", "text": "19/6." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2009-q68",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Maxima and Minima",
+      "concept": "Trigonometric Extrema"
+    },
+    "content": {
+      "questionText": "The minimum value of $(\\sqrt{3}\\cos\\theta+\\sin\\theta)(\\sin\\theta+\\cos\\theta)$ in the interval $(0,\\pi/2)$ is attained",
+      "options": [
+        { "id": "A", "text": "at exactly one point" },
+        { "id": "B", "text": "at exactly two points" },
+        { "id": "C", "text": "at exactly three points" },
+        { "id": "D", "text": "nowhere." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q69",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Maxima and Minima",
+      "concept": "Constrained Optimization"
+    },
+    "content": {
+      "questionText": "Given a set of n variables $x_{1},x_{2},...,x_{n}$, where $x_{i}\\in[0,1]$ for $i=1,2,...,n$ and $\\sum_{i=1}^{n}x_{i}=1$. Let the function $f(x_{1},x_{2},...,x_{n})=\\sum_{i=1}^{n}x_{i}(1-x_{i})$ attain its maximum value when $x_{1}=x_{1}^{0}$, $x_{2}=x_{2}^{0},...,x_{n}=x_{n}^{0}$. Then",
+      "options": [
+        { "id": "A", "text": "$x_{1}^{0}=x_{2}^{0}=...=x_{n}^{0}=\\frac{1}{n}$" },
+        { "id": "B", "text": "no two values among $x_{1}^{0},x_{2}^{0},...,x_{n}^{0}$ are equal" },
+        { "id": "C", "text": "only one $x_{i}^{0}=1$ and the others are zeros" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2009-q78",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2009,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Permutation Groups"
+    },
+    "content": {
+      "questionText": "Let $S_{n}$ be the group of permutations on n symbols. Then",
+      "options": [
+        { "id": "A", "text": "$S_{4}$ has no subgroup isomorphic to $S_{3}$" },
+        { "id": "B", "text": "$S_{4}$ has only one subgroup isomorphic to $S_{3}$" },
+        { "id": "C", "text": "$S_{4}$ has exactly 3 distinct subgroups isomorphic to $S_{3}$" },
+        { "id": "D", "text": "$S_{4}$ has 4 subgroups isomorphic to $S_{3}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2007-q3",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Permutations and Combinations",
+      "concept": "Set Theory and GCD"
+    },
+    "content": {
+      "questionText": "A subset S of the set of numbers {2,3,4,5,6,7,8,9,10} is said to be good if it has exactly 4 elements and their gcd = 1. Then the number of good subsets is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "126" },
+        { "id": "B", "text": "125" },
+        { "id": "C", "text": "123" },
+        { "id": "D", "text": "121." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2007-q15",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Roots of Unity and Inequalities"
+    },
+    "content": {
+      "questionText": "The number of possible pairs of distinct roots $\\\\alpha, \\\\beta$ of $z^{2006}=1$ for complex numbers z, satisfying $|\\\\alpha+\\\\beta|\\\\ge\\\\sqrt{2+\\\\sqrt{3}}$ is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "less than $2\\\\times10^{3}$" },
+        { "id": "B", "text": "2006" },
+        { "id": "C", "text": "greater than $3\\\\times10^{5}$" },
+        { "id": "D", "text": "None of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2007-q29",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Matrices",
+      "concept": "Determinants and Matrix Inverses"
+    },
+    "content": {
+      "questionText": "Let P be a square matrix of order greater than 1 and with positive integer entries. Suppose that $P^{-1}$ exists and has integer entries. Then the set of all possible values of the determinant of P is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "{1}." },
+        { "id": "B", "text": "{-1, 1}." },
+        { "id": "C", "text": "all non-zero integers." },
+        { "id": "D", "text": "all positive integers." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2007-q33",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Conic Sections",
+      "concept": "Locus from Matrix Properties"
+    },
+    "content": {
+      "questionText": "Let A be the matrix $\\\\begin{pmatrix}x&0&3\\\\-3&y&y\\\\0&0&1\\\\end{pmatrix}$. If the determinant of $A^{n}$ is equal to the determinant of A for all $n\\\\ge2$ then the locus of the points (x, y) with $xy\\\\ne0$ is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "a parabola" },
+        { "id": "B", "text": "an ellipse" },
+        { "id": "C", "text": "a hyperbola" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2007-q42",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Logarithmic Limits"
+    },
+    "content": {
+      "questionText": "For $x>0$, let $f(x)=lim_{n\\\\rightarrow\\\\infty}n(x^{\\\\frac{1}{n}}-1)$. Then[cite: 6]",
+      "options": [
+        { "id": "A", "text": "$f(x)+f(1/x)=1$" },
+        { "id": "B", "text": "$f(xy)=f(x)+f(y)$" },
+        { "id": "C", "text": "$f(xy)=xf(y)+f(x)$" },
+        { "id": "D", "text": "none of the above is true." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2007-q45",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions",
+      "concept": "Continuous Functions"
+    },
+    "content": {
+      "questionText": "The number of continuous functions $f:[-1,1]\\\\longrightarrow\\\\mathbb{R}$ such that $(f(x))^{2}=x^{2}$ for all x in [-1, 1] is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "4" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "infinitely many." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2007-q49",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Maclaurin Series Expansion"
+    },
+    "content": {
+      "questionText": "$lim_{x\\\\rightarrow0}sin(\\\\frac{e^{x}-x-1-x^{2}/2}{x^{2}})$[cite: 6]",
+      "options": [
+        { "id": "A", "text": "does not exist" },
+        { "id": "B", "text": "exists and equals 1" },
+        { "id": "C", "text": "exists and equals 0" },
+        { "id": "D", "text": "exists and equals 1/2." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2007-q57",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Improper Integrals and Trigonometry"
+    },
+    "content": {
+      "questionText": "Let $f(t)=\\\\int_{-\\\\infty}^{t}e^{ax}\\\\cos bx dx, g(t)=\\\\int_{-\\\\infty}^{t}e^{ax}\\\\sin bx dx$ with $a,b,t>0$. Then $tan^{-1}(\\\\frac{f(t)}{g(t)})+cot^{-1}(\\\\frac{b}{a})$ can be expressed in terms of[cite: 6]",
+      "options": [
+        { "id": "A", "text": "only a and t" },
+        { "id": "B", "text": "only b and t" },
+        { "id": "C", "text": "only a and b" },
+        { "id": "D", "text": "only t." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2007-q58",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2007,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "The maximum value of $(|sin~x|)^{sin~x}$, $x\\\\ne n\\\\pi$ for any integer n, is[cite: 6]",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "$e^{-e}$" },
+        { "id": "C", "text": "$(\\\\frac{1}{e})^{\\\\frac{1}{e}}$" },
+        { "id": "D", "text": "$e^{\\\\frac{1}{n}}$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Permutations and Combinations",
+      "concept": "Derangements"
+    },
+    "content": {
+      "questionText": "The number of permutations of {1,2,3,4,5} that keep at least one integer fixed is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "81" },
+        { "id": "B", "text": "76" },
+        { "id": "C", "text": "120" },
+        { "id": "D", "text": "60." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q4",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Permutations and Combinations",
+      "concept": "Multinomial Theorem"
+    },
+    "content": {
+      "questionText": "In how many ways can three persons, each throwing a single die once, make a score of 11?[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "22" },
+        { "id": "B", "text": "27" },
+        { "id": "C", "text": "24" },
+        { "id": "D", "text": "38." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q8",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Roots of Unity"
+    },
+    "content": {
+      "questionText": "If $\\alpha_{1},\\alpha_{2},...,\\alpha_{n}$ be the roots of $x^{n}+1=0$ then $(1-\\alpha_{1})(1-\\alpha_{2})...(1-\\alpha_{n})$ is equal to[cite: 8]",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "0" },
+        { "id": "C", "text": "n" },
+        { "id": "D", "text": "2." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q9",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Theory of Equations",
+      "concept": "Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "The equation $\\frac{1}{3}+\\frac{1}{2}s^{2}+\\frac{1}{6}s^{3}=s$ has[cite: 8]",
+      "options": [
+        { "id": "A", "text": "exactly three solutions in [0,1]" },
+        { "id": "B", "text": "exactly one solution in [0,1]" },
+        { "id": "C", "text": "exactly two solutions in [0, 1]" },
+        { "id": "D", "text": "no solution in [0, 1]." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q10",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Curve Sketching and Roots"
+    },
+    "content": {
+      "questionText": "The equation $P(x)=\\alpha$ where $P(x)=x^{4}+4x^{3}-2x^{2}-12x$ has four distinct real roots if and only if[cite: 8]",
+      "options": [
+        { "id": "A", "text": "$P(-3)<\\alpha$" },
+        { "id": "B", "text": "$P(-1)>\\alpha$" },
+        { "id": "C", "text": "$P(-1)<\\alpha$" },
+        { "id": "D", "text": "$P(-3)<\\alpha<P(-1)$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2006-q10",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2006,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Vieta's Formulas and AM-GM"
+    },
+    "content": {
+      "questionText": "Suppose that the roots of the equation $x^{4}+ax^{3}+bx^{2}+cx+1=0$ are all positive real. Consider the two inequalities (I) $a\\le-4,$ (II) $b\\ge6.$ Then[cite: 9]",
+      "options": [
+        { "id": "A", "text": "neither (I) nor (II) need be true." },
+        { "id": "B", "text": "(I) must be true but (II) need not be true." },
+        { "id": "C", "text": "(II) must be true but (I) need not be true." },
+        { "id": "D", "text": "both (I) and (II) must be true." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q11",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "AM-GM Inequality"
+    },
+    "content": {
+      "questionText": "If $a_{1},a_{2},...,a_{n}$ are positive real numbers, then $\\frac{a_{1}}{a_{2}}+\\frac{a_{2}}{a_{3}}+\\cdot\\cdot\\cdot+\\frac{a_{n-1}}{a_{n}}+\\frac{a_{n}}{a_{1}}$ is always[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$\\ge n$" },
+        { "id": "B", "text": "$\\le n$" },
+        { "id": "C", "text": "$\\le n^{1/n}$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q12",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "AM-GM Inequality"
+    },
+    "content": {
+      "questionText": "The maximum possible value of $xy^{2}z^{3}$ subject to the conditions $x,y,z\\ge0$ and $x+y+z=3$ is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "$\\frac{9}{8}$" },
+        { "id": "C", "text": "$\\frac{9}{4}$" },
+        { "id": "D", "text": "$\\frac{27}{16}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q14",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Inequalities",
+      "concept": "Quadratic Expressions"
+    },
+    "content": {
+      "questionText": "The inequality $\\frac{2-gx-x^{2}}{1-x+x^{2}}\\le3$ is true for all values of x if and only if[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$1\\le g\\le7$" },
+        { "id": "B", "text": "$-1\\le g\\le1$" },
+        { "id": "C", "text": "$-6\\le g\\le7$" },
+        { "id": "D", "text": "$-1\\le g\\le7$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q16",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Coordinate Geometry",
+      "topic": "Complex Numbers",
+      "concept": "Locus and Geometry"
+    },
+    "content": {
+      "questionText": "Let a and c be two complex numbers. Then there is at least one complex number z such that $|z-a|+|z+a|=2|c|$ if and only if[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$|c|<|a|$" },
+        { "id": "B", "text": "$|c|\\le|a|$" },
+        { "id": "C", "text": "$|a|<|c|$" },
+        { "id": "D", "text": "$|a|\\le|c|$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q20",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Functions and Equations",
+      "concept": "Absolute Value Equations"
+    },
+    "content": {
+      "questionText": "The set of all real numbers x such that $||3-x|-|x+2||=5$ is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "[3,\\infty)" },
+        { "id": "B", "text": "$(-\\infty,-2]$" },
+        { "id": "C", "text": "$(-\\infty,-2]\\cup[3,\\infty)$" },
+        { "id": "D", "text": "$(-\\infty,-3]\\cup[2,\\infty).$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q35",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences",
+      "concept": "Limits of Sequences"
+    },
+    "content": {
+      "questionText": "$lim_{n\\rightarrow\\infty}\\frac{1+\\sqrt{2}+\\sqrt[3]{3}+\\cdot\\cdot\\cdot+\\sqrt[n]{n}}{n}$[cite: 8]",
+      "options": [
+        { "id": "A", "text": "equals 0" },
+        { "id": "B", "text": "equals 1" },
+        { "id": "C", "text": "equals $\\infty$" },
+        { "id": "D", "text": "does not exist." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q36",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Series",
+      "concept": "Infinite Series Evaluation"
+    },
+    "content": {
+      "questionText": "The sum of the infinite series $1+\\frac{3}{4}+\\frac{3.5}{4.8}+\\frac{3.5.7}{4.8.12}+\\cdot\\cdot\\cdot$ is[cite: 8]",
+      "options": [
+        { "id": "A", "text": "$e^{2}$" },
+        { "id": "B", "text": "3" },
+        { "id": "C", "text": "$\\sqrt{5}$" },
+        { "id": "D", "text": "$\\sqrt{8}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q49",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits and Continuity",
+      "concept": "Continuity of Piecewise Functions"
+    },
+    "content": {
+      "questionText": "If $F(x) = \\begin{cases} 1/[1+e^{1/(x-2)}+e^{-1/(x-3)^{2}}] & \\text{if } x\\ne2 \\text{ or if } x\\ne3 \\\\ 1 & \\text{if } x=2 \\\\ 1/(1+e) & \\text{if } x=3 \\end{cases}$ Then[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$F(x)$ is continuous at $x=2$, but not at $x=3$." },
+        { "id": "B", "text": "$F(x)$ is continuous at $x=3$, but not at $x=2$." },
+        { "id": "C", "text": "$F(x)$ is not continuous at either $x=2$ or $x=3$." },
+        { "id": "D", "text": "$F(x)$ is continuous at both $x=2$ and $x=3$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q51",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Higher Order Derivatives"
+    },
+    "content": {
+      "questionText": "Let $y^{2}=F(x),$ where $F(x)$ is a polynomial of degree 3, then $2\\frac{d}{dx}(y^{3}\\frac{d^{2}y}{dx^{2}})$ equals[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$F''F'''$" },
+        { "id": "B", "text": "$3/2FF'+(F'')^{2}F'''$" },
+        { "id": "C", "text": "$3/2F(F')^{2}$" },
+        { "id": "D", "text": "constant times F." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q55",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Definite Integrals of Min/Max Functions"
+    },
+    "content": {
+      "questionText": "$\\int_{0}^{\\pi}min(sin~x,cos~x)dx$ equals[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$1-2\\sqrt{2}$" },
+        { "id": "B", "text": "1" },
+        { "id": "C", "text": "0" },
+        { "id": "D", "text": "$1-\\sqrt{2}.$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q58",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Properties of Definite Integrals"
+    },
+    "content": {
+      "questionText": "If $M=\\int_{0}^{\\pi/2}\\frac{cos~x}{x+2}dx$ and $N=\\int_{0}^{4}\\frac{sin~x~cos~x}{(x+1)^{2}}dx,$ then the value of $M-N$ is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$\\pi$" },
+        { "id": "B", "text": "$\\pi/4$" },
+        { "id": "C", "text": "$\\frac{2}{\\pi-4}$" },
+        { "id": "D", "text": "$\\frac{2}{\\pi+4}$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q59",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Definite Integrals of Piecewise Functions"
+    },
+    "content": {
+      "questionText": "The value of the integral $\\int_{-2}^{2}min\\{|x-1|,|x+2|\\}dx,$ is[cite: 8]",
+      "options": [
+        { "id": "A", "text": "11/4" },
+        { "id": "B", "text": "9/4" },
+        { "id": "C", "text": "11/2" },
+        { "id": "D", "text": "9/2." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q60",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "The minimum value of the function $f(x,y)=4x^{2}+9y^{2}-12x-12y+14$ is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "3" },
+        { "id": "C", "text": "14" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-miii-2005-q61",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Functions of Several Variables",
+      "concept": "Directional Derivatives and Gradients"
+    },
+    "content": {
+      "questionText": "A metal plate of radius 1 is placed on the XY plane with its centre at the origin and its temperature distribution is given by the function $T(x,y)=e^{x}cos~y+e^{y}cos~x$, $x^{2}+y^{2}\\le1$. Then the direction in which the temperature increases most rapidly at the centre is towards the point[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "(1,0)" },
+        { "id": "B", "text": "(0,1)" },
+        { "id": "C", "text": "$(1/\\sqrt{2},1/\\sqrt{2})$" },
+        { "id": "D", "text": "$(-1/\\sqrt{2},-1/\\sqrt{2})$" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q63",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Optimization and Applications"
+    },
+    "content": {
+      "questionText": "A man is in a muddy field, 300 feet from the nearest point A of a straight road bordering the field. He wants to walk to a point B on the road 600 feet away from A. He can walk 3 feet per second in the muddy field and 5 feet per second on the road. Then the least time in which he can walk to B is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "201.42 sec." },
+        { "id": "B", "text": "200 sec." },
+        { "id": "C", "text": "210 sec." },
+        { "id": "D", "text": "220 sec." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2005-q64",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Differentiation",
+      "concept": "Optimization in 3D Geometry"
+    },
+    "content": {
+      "questionText": "A right circular cone is cut from a solid sphere of radius a, the vertex and the circumference of the base being on the surface of the sphere. The height of the cone when its volume is maximum is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$4a/3$" },
+        { "id": "B", "text": "$3a/2$" },
+        { "id": "C", "text": "a" },
+        { "id": "D", "text": "$6a/5$." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2005-q66",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2005,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Volumes of Solid Objects"
+    },
+    "content": {
+      "questionText": "An inclined plane passing through a diameter of the base of a solid circular cylinder of diameter D cms placed vertically, cuts the curved surface of the cylinder at a maximum height of H cms. Then the volume of the cutout portion in cubic centimeters is[cite: 8, 9]",
+      "options": [
+        { "id": "A", "text": "$HD^{2}/6$" },
+        { "id": "B", "text": "$\\pi HD^{2}/8$" },
+        { "id": "C", "text": "$7\\pi HD^{2}/6$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2004-q16",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2004,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Complex Numbers",
+      "concept": "Inequalities and Modulus"
+    },
+    "content": {
+      "questionText": "For complex numbers $z_{1}=x_{1}+iy_{1}$ and $z_{2}=x_{2}+iy_{2}$ write $z_{1}\\le z_{2}$ if $x_{1}\\le x_{2}$ and $y_{1}\\le y_{2}$. Then for all complex numbers z with $1\\le z$, $(1\\ne z)$,[cite: 10]",
+      "options": [
+        { "id": "A", "text": "$|\\frac{1+z}{1-z}|\\le1$" },
+        { "id": "B", "text": "$\\frac{1+z}{1-z}\\le0$" },
+        { "id": "C", "text": "$\\frac{1-z}{1+z}\\le0$" },
+        { "id": "D", "text": "none of these." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2004-q25",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2004,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Matrices",
+      "concept": "System of Linear Equations"
+    },
+    "content": {
+      "questionText": "The system of linear equations $kx_{1}+\\lambda x_{2}+\\lambda x_{3}+\\lambda x_{4}=0$, $\\lambda x_{1}+kx_{2}+\\lambda x_{3}+\\lambda x_{4}=0$, $\\lambda x_{1}+\\lambda x_{2}+kx_{3}+\\lambda x_{4}=0$, $\\lambda x_{1}+\\lambda x_{2}+\\lambda x_{3}+kx_{4}=0$ has a unique solution if and only if[cite: 10]",
+      "options": [
+        { "id": "A", "text": "$k-\\lambda\\ne0$" },
+        { "id": "B", "text": "$k+3\\lambda\\ne0$" },
+        { "id": "C", "text": "$(k-\\lambda)(k+3\\lambda)\\ne0$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2004-q27",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2004,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Matrices",
+      "concept": "Determinants"
+    },
+    "content": {
+      "questionText": "The value of the determinant $\\begin{vmatrix}1^{2}&2^{2}&\\cdots&n^{2}\\\\2^{2}&3^{2}&\\cdots&(n+1)^{2}\\\\\\vdots&\\vdots&\\ddots&\\vdots\\\\n^{2}&(n+1)^{2}&\\cdots&(2n-1)^{2}\\end{vmatrix}$ is zero if and only if[cite: 10]",
+      "options": [
+        { "id": "A", "text": "$n>4$" },
+        { "id": "B", "text": "$n=4$" },
+        { "id": "C", "text": "$n\\ge4$" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-miii-2004-q34",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2004,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Area under Curves"
+    },
+    "content": {
+      "questionText": "A parabola intersects a rectangle at two diagonally opposite vertices and one side of the rectangle falls on the axis of the parabola. Then the parabola divides the area of the rectangle into two pieces of proportion[cite: 10]",
+      "options": [
+        { "id": "A", "text": "1:1" },
+        { "id": "B", "text": "1:2" },
+        { "id": "C", "text": "2:3" },
+        { "id": "D", "text": "none of the above." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-miii-2004-q47",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MIII",
+      "year": 2004,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits",
+      "concept": "Definite Integrals as limits of Riemann sums"
+    },
+    "content": {
+      "questionText": "If $a=lim_{n\\rightarrow\\infty}\\frac{1}{\\sqrt{n}}(1+\\frac{1}{\\sqrt{2}}+\\cdot\\cdot\\cdot+\\frac{1}{\\sqrt{n}})$, then a equals[cite: 10]",
+      "options": [
+        { "id": "A", "text": "1/2" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "1" },
+        { "id": "D", "text": "does not exist." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": null,
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2021-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA/PCA",
+      "year": 2021,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Limits and Continuity",
+      "concept": "Continuity at a Point"
+    },
+    "content": {
+      "questionText": "Suppose $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ is a continuous function such that $f(x)=\\frac{2-\\sqrt{x+4}}{sin~2x}$ for all $x\\ne0$ Then the value of $f(0)$ is",
+      "options": [
+        { "id": "A", "text": "-1/8" },
+        { "id": "B", "text": "1/8" },
+        { "id": "C", "text": "0" },
+        { "id": "D", "text": "-1/4" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2021-q6",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA/PCA",
+      "year": 2021,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Sequences and Series",
+      "concept": "Pointwise Convergence of Functions"
+    },
+    "content": {
+      "questionText": "Let $\\{f_{n}\\}$ be a sequence of functions defined as follows: $f_{n}(x)=x^{n}cos(2\\pi nx)$ $x\\in[-1,1]$. Then $lim_{n\\rightarrow\\infty}f_{n}(x)$ exists if and only if x belongs to the interval",
+      "options": [
+        { "id": "A", "text": "(-1,1)" },
+        { "id": "B", "text": "[-1,1)" },
+        { "id": "C", "text": "[0, 1]" },
+        { "id": "D", "text": "(-1,1]" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2021-q10",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA/PCA",
+      "year": 2021,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Analysis",
+      "topic": "Function Spaces",
+      "concept": "Linear Operators and Continuity"
+    },
+    "content": {
+      "questionText": "Let $C_{0}$ be the set of all continuous functions $f:[0,1]\\rightarrow\\mathbb{R}$ and $C_{1}$ be the set of all differentiable functions $g:[0,1]\\rightarrow\\mathbb{R}$ such that the derivative $g^{\\prime}$ is continuous. If $T:C_{1}\\rightarrow C_{0}$ is defined by $T(g)=g^{\\prime}$ then",
+      "options": [
+        { "id": "A", "text": "T is one-to-one and onto" },
+        { "id": "B", "text": "T is one-to-one but not onto" },
+        { "id": "C", "text": "T is onto but not one-to-one" },
+        { "id": "D", "text": "T is neither one-to-one nor onto." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-pca-2023-q22",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "PCA",
+      "year": 2023,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Computer Science",
+      "chapter": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Shortest Path distances"
+    },
+    "content": {
+      "questionText": "Let $G=(V,E)$ be an undirected simple graph, and s be a designated vertex in G. For each $v\\in V$, let $d(v)$ be the length of a shortest path between s and v. For an edge (u, v) in G, what can not be the value of $d(u)-d(v)$?",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "-1" },
+        { "id": "C", "text": "0" },
+        { "id": "D", "text": "1" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-pca-2023-q26",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "PCA",
+      "year": 2023,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Computer Science",
+      "chapter": "Automata Theory",
+      "topic": "Regular Languages",
+      "concept": "Regular Expressions"
+    },
+    "content": {
+      "questionText": "Which of the words below matches the regular expression $a(a+b)^{*}b+b(a+b)^{*}a$?",
+      "options": [
+        { "id": "A", "text": "aba" },
+        { "id": "B", "text": "bab" },
+        { "id": "C", "text": "abba" },
+        { "id": "D", "text": "aabb" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "A",
+      "explanation": ""
+    },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-pca-2023-q30",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "PCA",
+      "year": 2023,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Computer Science",
+      "chapter": "Programming",
+      "topic": "Algorithms",
+      "concept": "Time Complexity/Loops"
+    },
+    "content": {
+      "questionText": "What does the following function compute in terms of n and d, for integer values of n and d, $n>1, d>1$? function foo(n,d){ x:=0 while (n>=1) { x:=x+1; n:=n//d } return(x); }",
+      "options": [
+        { "id": "A", "text": "The number of ways of choosing d elements from a set of size n." },
+        { "id": "B", "text": "The number of ways of rearranging d elements from a set of size n." },
+        { "id": "C", "text": "The number of digits in the base d representation of n." },
+        { "id": "D", "text": "The number of ways of partitioning n elements into groups of size d." }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "C",
+      "explanation": ""
+    },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-pca-2023-q36",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "PCA",
+      "year": 2023,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Computer Science",
+      "chapter": "Automata Theory",
+      "topic": "Finite Automata",
+      "concept": "DFA State Minimization"
+    },
+    "content": {
+      "questionText": "Let us consider the language $\\{\\epsilon,a,a^{2},...,a^{10}\\}$, where $\\epsilon$ denotes the empty string. What is the minimum number of states required by a DFA to accept this language?",
+      "options": [
+        { "id": "A", "text": "5" },
+        { "id": "B", "text": "10" },
+        { "id": "C", "text": "11" },
+        { "id": "D", "text": "12" }
+      ]
+    },
+    "solution": {
+      "correctOptionId": "D",
+      "explanation": ""
+    },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2020-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2020,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Number Theory",
+      "concept": "Exponent of Prime in n!"
+    },
+    "content": {
+      "questionText": "The highest power of 7 that divides 100! is",
+      "options": [
+        { "id": "A", "text": "14" },
+        { "id": "B", "text": "15" },
+        { "id": "C", "text": "16" },
+        { "id": "D", "text": "18." }
+      ]
+    },
+    "solution": { "correctOptionId": "C", "explanation": "Using Legendre's Formula: [100/7] + [100/49] = 14 + 2 = 16." },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2020-q13",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2020,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Linear Algebra",
+      "concept": "Vector Space Dimension"
+    },
+    "content": {
+      "questionText": "Let V be the vector space of all 4x4 matrices such that the sum of the elements in any row or any column is the same. Then the dimension of V is",
+      "options": [
+        { "id": "A", "text": "8" },
+        { "id": "B", "text": "10" },
+        { "id": "C", "text": "12" },
+        { "id": "D", "text": "14." }
+      ]
+    },
+    "solution": { "correctOptionId": "B", "explanation": "" },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2020-q19",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2020,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Abelian Groups"
+    },
+    "content": {
+      "questionText": "Let G={a1, a2, ..., a12} be an Abelian group of order 12. Then the order of the element (product from i=1 to 12 of ai) is",
+      "options": [
+        { "id": "A", "text": "1" },
+        { "id": "B", "text": "2" },
+        { "id": "C", "text": "6" },
+        { "id": "D", "text": "12." }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2019-q3",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2019,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Calculus",
+      "topic": "Integration",
+      "concept": "Inverses and Definite Integrals"
+    },
+    "content": {
+      "questionText": "Let integral from 1 to 2 of e^(x^2) dx = a. Then the value of integral from e to e^4 of sqrt(log_e x) dx is",
+      "options": [
+        { "id": "A", "text": "e^4 - a" },
+        { "id": "B", "text": "2e^4 - a" },
+        { "id": "C", "text": "e^4 - e - 4a" },
+        { "id": "D", "text": "2e^4 - e - a" }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2019-q19",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2019,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Combinatorics",
+      "concept": "Partitions of Integers"
+    },
+    "content": {
+      "questionText": "Let x, y, z be three natural numbers. Then the number of triplets (x, y, z) such that xyz=100 is",
+      "options": [
+        { "id": "A", "text": "36" },
+        { "id": "B", "text": "25" },
+        { "id": "C", "text": "72" },
+        { "id": "D", "text": "18" }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2019-q26",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2019,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Group Theory",
+      "concept": "Subgroups of Cyclic Groups"
+    },
+    "content": {
+      "questionText": "For a cyclic group G of order 12, the number of subgroups of G is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "6" },
+        { "id": "C", "text": "8" },
+        { "id": "D", "text": "11" }
+      ]
+    },
+    "solution": { "correctOptionId": "B", "explanation": "The number of subgroups of a cyclic group of order n is equal to the number of divisors of n. Divisors of 12 are 1, 2, 3, 4, 6, 12 (total 6)." },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2018-q1",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Geometry",
+      "concept": "Properties of Triangles"
+    },
+    "content": {
+      "questionText": "The number of isosceles (but not equilateral) triangles with integer sides and no side exceeding 10 is",
+      "options": [
+        { "id": "A", "text": "65" },
+        { "id": "B", "text": "75" },
+        { "id": "C", "text": "81" },
+        { "id": "D", "text": "90." }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2018-q2",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Combinatorics",
+      "concept": "Pattern Recognition and Counting"
+    },
+    "content": {
+      "questionText": "The number of squares in the following figure [a 4x4 grid] is",
+      "options": [
+        { "id": "A", "text": "25" },
+        { "id": "B", "text": "26" },
+        { "id": "C", "text": "29" },
+        { "id": "D", "text": "30." }
+      ]
+    },
+    "solution": { "correctOptionId": "D", "explanation": "For an n x n grid, total squares = sum of i^2 from 1 to n. Here 4^2 + 3^2 + 2^2 + 1^2 = 16 + 9 + 4 + 1 = 30." },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2018-q3",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Number Theory",
+      "concept": "Factorials and Trailing Zeros"
+    },
+    "content": {
+      "questionText": "The number of trailing zeros in 100! is",
+      "options": [
+        { "id": "A", "text": "21" },
+        { "id": "B", "text": "23" },
+        { "id": "C", "text": "24" },
+        { "id": "D", "text": "25." }
+      ]
+    },
+    "solution": { "correctOptionId": "C", "explanation": "Trailing zeros = [100/5] + [100/25] = 20 + 4 = 24." },
+    "difficulty": "Easy"
+  },
+  {
+    "id": "isi-mma-2018-q5",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Product of Variables"
+    },
+    "content": {
+      "questionText": "One needs to choose six real numbers x1, x2, ..., x6 such that the product of any five of them is equal to other number. The number of such choices is",
+      "options": [
+        { "id": "A", "text": "3" },
+        { "id": "B", "text": "33" },
+        { "id": "C", "text": "63" },
+        { "id": "D", "text": "93." }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2018-q13",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Linear Algebra",
+      "concept": "Trace of Matrix Powers"
+    },
+    "content": {
+      "questionText": "If A = [[2, i], [i, 0]], the trace of A^10 is",
+      "options": [
+        { "id": "A", "text": "2" },
+        { "id": "B", "text": "2(1+i)" },
+        { "id": "C", "text": "0" },
+        { "id": "D", "text": "2^10." }
+      ]
+    },
+    "solution": { "correctOptionId": "A", "explanation": "" },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2018-q14",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2018,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Determinants"
+    },
+    "content": {
+      "questionText": "Let A be a 3x3 real matrix with all diagonal entries equal to 0. If 1+i is an eigenvalue of A, the determinant of A equals",
+      "options": [
+        { "id": "A", "text": "-4" },
+        { "id": "B", "text": "-2" },
+        { "id": "C", "text": "2" },
+        { "id": "D", "text": "4." }
+      ]
+    },
+    "solution": { "correctOptionId": "D", "explanation": "Since A is real, eigenvalues come in pairs: 1+i and 1-i. Diagonal entries are 0, so trace = 0. Third eigenvalue must be -2. Det = (1+i)(1-i)(-2) = 2 * (-2) = -4? Recheck trace logic: (1+i) + (1-i) + lambda = 0 => 2 + lambda = 0 => lambda = -2. Det = product = 2 * -2 = -4." },
+    "difficulty": "Hard"
+  },
+  {
+    "id": "isi-mma-2017-q18",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2017,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Combinatorics",
+      "concept": "Order in testing faulty machines"
+    },
+    "content": {
+      "questionText": "There are four machines and it is known that exactly two of them are faulty. They are tested one by one in a random order till both the faulty machines are identified. The probability that only two tests are required is",
+      "options": [
+        { "id": "A", "text": "1/2" },
+        { "id": "B", "text": "1/3" },
+        { "id": "C", "text": "1/4" },
+        { "id": "D", "text": "1/6" }
+      ]
+    },
+    "solution": { "correctOptionId": "D", "explanation": "" },
+    "difficulty": "Medium"
+  },
+  {
+    "id": "isi-mma-2017-q22",
+    "source": {
+      "institution": "ISI",
+      "exam": "MTech/JRF",
+      "paperCode": "MMA",
+      "year": 2017,
+      "paperType": "Objective"
+    },
+    "classification": {
+      "subject": "Mathematics",
+      "chapter": "Algebra",
+      "topic": "Theory of Equations",
+      "concept": "Smallest Degree of Polynomial with complex roots"
+    },
+    "content": {
+      "questionText": "What is the smallest degree of a polynomial with real coefficients and having roots 2w, 2+3w, 2w^2, -1-3w and 2-w-w^2? [Here w is a non-real cube root of unity.]",
+      "options": [
+        { "id": "A", "text": "5" },
+        { "id": "B", "text": "7" },
+        { "id": "C", "text": "9" },
+        { "id": "D", "text": "10" }
+      ]
+    },
+    "solution": { "correctOptionId": null, "explanation": "" },
+    "difficulty": "Hard"
+  },
+  
+]

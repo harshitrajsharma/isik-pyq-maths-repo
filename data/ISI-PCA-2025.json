@@ -1,0 +1,782 @@
+[
+  {
+    "id": "isi-pca-2025-q01",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Roots of Unity"
+    },
+    "content": {
+      "questionText": "The roots of the equation $x^{4}+x^{3}+x^{2}+x+1=0$ are",
+      "options": {
+        "A": "the vertices of a square.",
+        "B": "(some of) the vertices of a regular pentagon.",
+        "C": "(some of) the vertices of a regular hexagon.",
+        "D": "(some of) the vertices of a regular heptagon."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q02",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Linear Transformations and Basis"
+    },
+    "content": {
+      "questionText": "Let $C=\\{\\begin{pmatrix}1\\\\ 2\\end{pmatrix},\\begin{pmatrix}2\\\\ 1\\end{pmatrix}\\}$ be a basis of $\\mathbb{R}^{2}$ and $T:\\mathbb{R}^{2}\\rightarrow\\mathbb{R}^{2}$ be defined by $T\\begin{pmatrix}x\\\\ y\\end{pmatrix}=\\begin{pmatrix}x+y\\\\ x-2y\\end{pmatrix}$. If $T(C)$ represents the matrix of T with respect to the basis C, then which of the following is true?",
+      "options": {
+        "A": "$T(C)=\\begin{pmatrix}-3&-2\\\\ 3&1\\end{pmatrix}$",
+        "B": "$T(C)=\\begin{pmatrix}3&-2\\\\ -3&1\\end{pmatrix}$",
+        "C": "$T(C)=\\begin{pmatrix}-3&-1\\\\ 3&2\\end{pmatrix}$",
+        "D": "$T(C)=\\begin{pmatrix}3&-1\\\\ -3&2\\end{pmatrix}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q03",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Theory of Computation",
+      "concept": "Regular Expressions"
+    },
+    "content": {
+      "questionText": "Which of the following pairs of regular expressions are not equivalent?",
+      "options": {
+        "A": "$xx^{*}$ and $x^{*}x$",
+        "B": "$x(yx)^{*}$ and $(xy)^{*}x$",
+        "C": "$x(xx)^{*}$ and $(xx)^{*}x$",
+        "D": "$(xy)^{*}$ and $x^{*}y^{*}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q04",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Kinematics and Transformations"
+    },
+    "content": {
+      "questionText": "Consider the disc on the (x, y) plane with centre at (0,1) and radius 1 unit. Let A be the highest point on the disk, that is, (0,2). If this disk rolls on the x-axis such that its centre is now at (1, 1), then the new coordinates of A are",
+      "options": {
+        "A": "$(1+\\sin(1/2\\pi),1+\\cos(1/2\\pi))$",
+        "B": "$(1+\\sin(1),1+\\cos(1))$",
+        "C": "$(1+\\sin(1/2\\pi), 1-\\cos(1/2\\pi))$",
+        "D": "(1,2)"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q05",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Definite Integrals and Functions"
+    },
+    "content": {
+      "questionText": "Let $f:[0,1]\\rightarrow(0,\\infty)$ be a continuous function. Define $g(x)=\\int_{0}^{x}f(t)dt$ for $0\\le x\\le1$ If $g(1)=1$, the equation $g(x)=1/2$",
+      "options": {
+        "A": "may not have a solution.",
+        "B": "may have more than one solution.",
+        "C": "will have at least two solutions.",
+        "D": "will have a unique solution."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q06",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Digital Logic",
+      "concept": "Boolean Algebra and Arithmetic Circuits"
+    },
+    "content": {
+      "questionText": "Let $A=\\langle a_{1}a_{0}\\rangle$ and $B=\\langle b_{1}b_{0}\\rangle$ be two 2-bit numbers and $C=\\langle c_{3}c_{2}c_{1}c_{0}\\rangle$ be a 4-bit number, where $c_{0}=a_{0}$, $c_{1}=a_{1}\\oplus b_{0}$, $c_{2}=b_{1}\\oplus a_{1}b_{0}$, and $c_{3}=a_{1}b_{0}b_{1}$ ($\\oplus$ denotes the XOR operation). If X+Y and XY denote the arithmetic sum and product (of X and Y) respectively, which of the following is true?",
+      "options": {
+        "A": "$C=A+B$",
+        "B": "$C=AB$",
+        "C": "$C=2A+B$",
+        "D": "$C=A+2B$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q07",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Median Selection and Arrays"
+    },
+    "content": {
+      "questionText": "Let $A=\\{a_{1},a_{2},...,a_{n}\\}$ be a set of n natural numbers and let n be odd. For any finite set $X\\subseteq\\mathbb{N}$, Max(X) and Min(X) denote the maximum and minimum elements in X respectively. Let $|X|$ denote the number of elements in X. If $|X|$ is odd, Median(X) returns the $(|X|+1)/2$-th smallest element in X. Consider the following pseudo-code, which takes as input the set A and outputs a set S.\n1: function FUN(A)\n2: $Y:=\\{a_{1},a_{2},a_{3}\\}$\n3: $m:=Median(Y)$\n4: $Y:=Y\\setminus\\{m\\}$\n5: $i=4$ to n do\n6: $Y:=Y\\cup\\{a_{i}\\}$\n7: $m:=Median(Y)$\n8: $Y:=Y\\setminus\\{m\\}$\n9: $S:=Y$\n10: Return S\nWhich of the following is not correct?",
+      "options": {
+        "A": "$Median(A)=Median(A\\setminus S)$",
+        "B": "$Max(A)=Max(S)$",
+        "C": "$Min(A)=Min(S)$",
+        "D": "There is an $x\\in S$, such that $Min(A)<x<Max(A)$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q08",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Limits of Sequences"
+    },
+    "content": {
+      "questionText": "The $\\lim_{n\\rightarrow\\infty}\\frac{1+\\sqrt{2}+\\sqrt[3]{3}+\\cdot\\cdot\\cdot+\\sqrt[n]{n}}{n}$",
+      "options": {
+        "A": "is equal to 0.",
+        "B": "is equal to 2.",
+        "C": "is equal to 1.",
+        "D": "does not exist."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q09",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Sorting and Permutations"
+    },
+    "content": {
+      "questionText": "Let A and B be two arrays of size n, each containing the numbers \\{1, 2,..., n\\} in some order. The operations allowed on the entries of the arrays are comparisons between two entries and swapping two entries. Consider the best possible algorithm to transform the array A to array B using the above two operations only. The total number of operations in which the above algorithm can perform this task in the worst case is",
+      "options": {
+        "A": "a constant",
+        "B": "n",
+        "C": "n!",
+        "D": "none of these"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q10",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Properties of Complex Numbers"
+    },
+    "content": {
+      "questionText": "For $w\\in\\mathbb{C}$, let Re(w) and Im(w) denote the real and imaginary parts of w, respectively. Suppose $z\\in\\mathbb{C}$ is such that $|z|=1.$ Which of the following is necessarily true?",
+      "options": {
+        "A": "Re(z) is rational implies that $Re(z^{2})$ is rational.",
+        "B": "$Re(z^{2})$ is rational implies that Re(z) is rational.",
+        "C": "Im(z) is rational implies that $Im(z^{2})$ is rational.",
+        "D": "$Im(z^{2})$ is rational implies that Im(z) is rational."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q11",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Nilpotent Matrices"
+    },
+    "content": {
+      "questionText": "Suppose A is an $n\\times n$ matrix for some $n\\ge2$. Then $A^{n}=0$ if and only if",
+      "options": {
+        "A": "A = 0",
+        "B": "all the eigenvalues of A are zero.",
+        "C": "A is singular.",
+        "D": "Rank(A) $\\le 1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q12",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Set Theory"
+    },
+    "content": {
+      "questionText": "Let $A_{1}$ and $A_{2}$ be two arbitrarily chosen subsets of $\\{1,2,...,n\\}$. The number of ways such that $A_{1}\\cap A_{2}=\\emptyset$ is",
+      "options": {
+        "A": "$2^{n}$",
+        "B": "$4^{n}-3^{n}$",
+        "C": "$3^{n}$",
+        "D": "$3^{n}-1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q13",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Graph Theory",
+      "concept": "Graph Algorithms and Cliques"
+    },
+    "content": {
+      "questionText": "The following program Check takes as input a graph and an integer and outputs True or False.\n1: function CHECK($G=(V,E),k$)\n2: if for all vertices u and v in V, edge $(u,v)\\in E$ then\n3: if the number of vertices is at least k then\n4: Return True\n5: else\n6: Return False\n7: Let u and v be vertices in V such that $(u,v)\\notin E$\n8: $A:=V\\setminus\\{v\\}$\n9: Return $Check(A,k)$\nWhich of the following is true about the program?",
+      "options": {
+        "A": "There exists an input graph G and an integer k such that the program Check(A,k) never halts.",
+        "B": "For all input graphs G and integers k, the program Check(A,k) outputs True if and only if there are at least k vertices in the graph G.",
+        "C": "For all input graphs G and integers k, the program Check(A,k) outputs True if and only if there is a subset S of k vertices in the graph and all the vertices in S are connected to each other by an edge.",
+        "D": "For all input graphs G and integers k, the program Check(A,k) outputs True if and only if for all subsets S of k vertices in the graph, all the vertices in S are connected to each other by an edge."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q14",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "The maximum value of the function $f(x)=\\frac{x}{2}-\\frac{1}{1+x^{2}}$ on the set $\\{x\\in\\mathbb{R}:x(x-1)\\le12\\}$ is",
+      "options": {
+        "A": "0",
+        "B": "33/17",
+        "C": "-8/5",
+        "D": "-1"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q15",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Propositional Logic"
+    },
+    "content": {
+      "questionText": "If P and Q are two propositions, then the expression $(P\\wedge(P\\rightarrow Q))\\rightarrow Q$ is",
+      "options": {
+        "A": "always true.",
+        "B": "true for only one assignment.",
+        "C": "always false.",
+        "D": "false for only one assignment."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q16",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Rolle's Theorem and Roots"
+    },
+    "content": {
+      "questionText": "Let $n\\ge2$ Suppose $\\alpha_{1},\\alpha_{2},\\cdot\\cdot\\cdot,\\alpha_{n}$ are real numbers such that $\\alpha_{1}<\\alpha_{2}<\\cdot\\cdot\\cdot<\\alpha_{n}$ Let $P(x)=(x-\\alpha_{1})^{2}(x-\\alpha_{2})\\cdot\\cdot\\cdot(x-\\alpha_{n})$, $x\\in\\mathbb{R}$. If $P^{\\prime}$ is the derivative of P, then $P^{\\prime}(x)$ has",
+      "options": {
+        "A": "no real root.",
+        "B": "n real roots, the smallest of which is $\\alpha_{1}$.",
+        "C": "n-1 real roots, the smallest of which is $\\alpha_{1}$.",
+        "D": "n real roots, the smallest of which is strictly larger than $\\alpha_{1}$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q17",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Polynomial Sequences"
+    },
+    "content": {
+      "questionText": "Let $p(x)$ be a polynomial in x of degree $k\\ge0$. For $n=1,2,...,$ define $a_{n}=p(n+1)-p(n)$. If $\\{a_{n}\\}_{n=1}^{\\infty}$ is in AP, then we must have",
+      "options": {
+        "A": "$k\\le1$",
+        "B": "$k\\le2$",
+        "C": "$k\\ge3$",
+        "D": "$k\\ge4$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q18",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Series and Sequences"
+    },
+    "content": {
+      "questionText": "Let $S_{n}=\\sum_{k=1}^{n}\\frac{1}{k}$ Then",
+      "options": {
+        "A": "$S_{2^{n}}\\ge\\frac{n}{2}$ for every $n\\ge1$",
+        "B": "$S_{n}$ is a bounded sequence.",
+        "C": "$|S_{2^{n}}-S_{2^{n-1}}|\\rightarrow0$ as $n\\rightarrow\\infty$",
+        "D": "$\\frac{S_{n}}{n}\\rightarrow1$ as $n\\rightarrow\\infty$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q19",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Modular Arithmetic"
+    },
+    "content": {
+      "questionText": "If $2021^{2024}=100m+n$, for some $m\\in\\{0,1,2,...\\}$ and $n\\in\\{0,1,...,99\\}$, then the value of n is",
+      "options": {
+        "A": "21",
+        "B": "31",
+        "C": "61",
+        "D": "81"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q20",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Connectivity and Bipartite Graphs"
+    },
+    "content": {
+      "questionText": "Let G be a simple undirected graph. For a vertex $u\\in V(G)$, let $N_{G}(u)$ denote the set of neighbours of u in G, i.e., $N_{G}(u)=\\{v:uv\\in E(G)\\}$. Let H be the undirected graph having $V(H)=V(G)$ and $E(H)=\\{uv:N_{G}(u)\\cap N_{G}(v)\\ne\\emptyset\\}$. If G is a connected bipartite graph, then the number of connected components of H:",
+      "options": {
+        "A": "is exactly one",
+        "B": "can be either one or two",
+        "C": "is exactly two",
+        "D": "can be any positive integer"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q21",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Directed Graphs and Matrices"
+    },
+    "content": {
+      "questionText": "What is the maximum number of nonzero values in the adjacency matrix of a directed graph that has 36 vertices, but no self-loops?",
+      "options": {
+        "A": "36",
+        "B": "180",
+        "C": "630",
+        "D": "1260"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q22",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Symmetric Matrices"
+    },
+    "content": {
+      "questionText": "Let A and B be two real symmetric square matrices with the property that both A and B have the same set of eigenvectors. Then, which of the following is always true?",
+      "options": {
+        "A": "A = B",
+        "B": "AB = BA",
+        "C": "$A=B^{-1}$",
+        "D": "$AA^{T}=BB^{T}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q23",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Recursion and Recurrence Relations"
+    },
+    "content": {
+      "questionText": "Consider the following pseudo-code.\n1: function $f(n,m)$\n2: if $m=0$ then\n3: return 1\n4: if $m=1$ then\n5: return n\n6: Return $f(n,\\lfloor\\frac{m}{2}\\rfloor)\\cdot f(n-\\lfloor\\frac{m}{2}\\rfloor,\\lceil\\frac{m}{2}\\rceil)$\nWhich of the following is true?",
+      "options": {
+        "A": "$f(n,m)=n^{m}$",
+        "B": "$f(n,m)=(n+1-m)^{m}$",
+        "C": "$f(n,m)=\\frac{n!}{(n-m)!}$",
+        "D": "$f(n,m)=(\\frac{n(n-1)}{n-m})^{m}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q24",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Multiple Integrals"
+    },
+    "content": {
+      "questionText": "The value of $\\int_{0}^{1}\\int_{x^{2}}^{1}e^{y^{3/2}}dy~dx$ is",
+      "options": {
+        "A": "$\\frac{2}{3}(e-1)$",
+        "B": "$e-1$",
+        "C": "$\\frac{2e}{3}$",
+        "D": "$\\frac{2e}{3}-\\frac{3}{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q25",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Polynomial Intersections"
+    },
+    "content": {
+      "questionText": "Consider the curves\n$y_{1}(x)=\\frac{1}{2}x+\\frac{1}{2}x^{5}$,\n$y_{2}(x)=\\frac{1}{2}x^{3}+\\frac{1}{2}x^{7}$,\n$y_{3}(x)=1+\\frac{1}{2}x^{3}+\\frac{1}{2}x^{7}$.\nWhich of the following is true?",
+      "options": {
+        "A": "$y_{1}$ and $y_{2}$ meet at 2 points, $y_{1}$ and $y_{3}$ meet at 1 point.",
+        "B": "$y_{1}$ and $y_{2}$ meet at 3 points, $y_{1}$ and $y_{3}$ meet at 2 points.",
+        "C": "$y_{1}$ and $y_{2}$ meet at more than 3 points, $y_{1}$ and $y_{3}$ meet at 1 point.",
+        "D": "$y_{1}$ and $y_{2}$ meet at 3 points, $y_{1}$ and $y_{3}$ meet at 1 point."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q26",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Theory of Computation",
+      "concept": "Finite Automata and Regular Expressions"
+    },
+    "content": {
+      "questionText": "Which of the following regular expressions is equivalent to the non-deterministic finite automaton shown in the figure below?",
+      "options": {
+        "A": "$(a^{*}b^{*}a)^{*}(\\epsilon\\cup aa^{*}b^{*})$",
+        "B": "$(aa^{*}bb^{*}a)(\\epsilon\\cup aa^{*}\\cup bb^{*})$",
+        "C": "$(aa^{*}bb^{*}a)(\\epsilon\\cup aa^{*}\\cup aa^{*}bb^{*})$",
+        "D": "$(aa^{*}bb^{*}a)^{*}(\\epsilon\\cup aa^{*}b^{*})$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q27",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Probability",
+      "concept": "Permutations and Combinations"
+    },
+    "content": {
+      "questionText": "The 26 letters of the alphabet are randomly permuted. What is the probability that at least two of the three letters I, N, D come next to each other?",
+      "options": {
+        "A": "$\\frac{72}{325}$",
+        "B": "$\\frac{3}{26}$",
+        "C": "$\\frac{3}{13}$",
+        "D": "$\\frac{3}{25\\times26}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q28",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Bayes' Theorem"
+    },
+    "content": {
+      "questionText": "There are two coins in a box. One of the coins is a fair coin and for the other, the probability of head is $\\frac{2}{3}$. A coin is chosen at random from the box and tossed 5 times. Given that at least 4 heads were obtained, what is the conditional probability that the fair coin was chosen?",
+      "options": {
+        "A": "$\\frac{729}{2521}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{3}$",
+        "D": "$\\frac{243}{275}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q29",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Inequalities and Regions"
+    },
+    "content": {
+      "questionText": "For x, $y\\ge0$ consider the regions $A=\\{(x,y)\\in\\mathbb{R}^{2}:x^{2}+y^{2}\\le1\\}$ and $B=\\{(x,y)\\in\\mathbb{R}^{2}:x^{4}+y^{4}>1\\}$. Then",
+      "options": {
+        "A": "$A\\subset B$",
+        "B": "$B\\subset A$",
+        "C": "$A\\cap B=\\emptyset$",
+        "D": "$A\\cup B=\\mathbb{R}^{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2025-q30",
+    "years": [
+      2025
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Matrix Groups"
+    },
+    "content": {
+      "questionText": "Let $S=\\{\\begin{pmatrix}a\\\\ -b\\sqrt{5}\\end{pmatrix}:a,b\\in\\mathbb{Z}\\}$. The number of $A\\in S$ such that $A^{-1}$ is also in S is",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "more than 4 but finite",
+        "D": "infinite"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  }
+]

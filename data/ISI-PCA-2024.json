@@ -1,0 +1,782 @@
+[
+  {
+    "id": "isi-pca-2024-q01",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Roots of Quadratic Equations"
+    },
+    "content": {
+      "questionText": "Let $\\alpha, \\beta$ be roots of the equation $x^{2}+3x+1$ Then $\\frac{\\alpha^{3}}{\\beta^{3}}+\\frac{\\beta^{3}}{\\alpha^{3}}$ equals",
+      "options": {
+        "A": "320.",
+        "B": "321.",
+        "C": "322.",
+        "D": "323."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q02",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Quantifiers and Set Theory"
+    },
+    "content": {
+      "questionText": "Which of the following statements is the negation of \"for all sets X and for all sets Y, if $X\\subseteq Y$ then $X\\setminus Y=\\emptyset^{\\prime\\prime}$?",
+      "options": {
+        "A": "For all sets X, there is a set Y such that if $X\\subseteq Y$ then $X\\setminus Y=\\emptyset$.",
+        "B": "There is a set X such that for all sets Y, if $X\\subseteq Y$ then $X\\setminus Y=\\emptyset$.",
+        "C": "There are sets X and Y for which $X\\subseteq Y$ and $X\\setminus Y=\\emptyset$",
+        "D": "There are sets X and Y for which $X\\subseteq Y$ and $X\\setminus Y\\ne\\emptyset$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q03",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Divisibility Rules"
+    },
+    "content": {
+      "questionText": "Let $n=$ be a 12-digit number divisible by 45 where $a\\ne0$ and a, b, c, d need not be distinct. How many such numbers are possible?",
+      "options": {
+        "A": "180",
+        "B": "189",
+        "C": "198",
+        "D": "207"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q04",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Rank"
+    },
+    "content": {
+      "questionText": "The rank of the matrix $\\begin{pmatrix}0&1&0&0\\\\ 0&1&2&0&0\\\\ 0&0&3&0\\\\ 0&1&0&a&0\\\\ 1&0&0&b\\end{pmatrix}$",
+      "options": {
+        "A": "depends on the value of a but not on the value of b.",
+        "B": "depends on the value of b but not on the value of a.",
+        "C": "depends on the values of both a and b.",
+        "D": "is independent of the values of both a and b."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q05",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Recurrence Relations"
+    },
+    "content": {
+      "questionText": "Express the output $f(n)$ of the following code fragment as a mathematical function of n (where n is a natural number).\n$f(n)\\{$\nif n is 0\nreturn 0;\nreturn $2*f(n-1)+1$;\n\\}",
+      "options": {
+        "A": "$f(n)=2^{n+1}-2$",
+        "B": "$f(n)=2^{n}-1$",
+        "C": "$f(n)=n!-1$",
+        "D": "$f(n)=n\\cdot2^{n-1}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q06",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Quadratic Roots and Probability"
+    },
+    "content": {
+      "questionText": "Let $p(x):=ax^{2}+bx+c$ be a polynomial where a, $b,c$ are drawn uniformly at random with replacement from the set \\{0,1,2\\}. What is the probability that the equation $p(x)=0$ has two distinct real roots?",
+      "options": {
+        "A": "$\\frac{2}{27}$",
+        "B": "$\\frac{4}{27}$",
+        "C": "$\\frac{5}{27}$",
+        "D": "$\\frac{21}{27}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q07",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Probability Distributions"
+    },
+    "content": {
+      "questionText": "Let $a<500$ be a positive integer. Let there be a box containing balls numbered a, $a+1,...,500$ Suppose that for each x, $a\\le x\\le500$ the probability that the ball numbered x is picked is $\\frac{xa}{(500+a)(500-a+1)}.$ Then the value of a is",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q08",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Set Theory",
+      "concept": "Functions and Sets (Image and Preimage)"
+    },
+    "content": {
+      "questionText": "For a function $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ Rand a subset A of R, define $f(A)=\\{f(x)|x\\in A\\}$ and $f^{-1}(A)=\\{x\\in\\mathbb{R}|f(x)\\in A\\}$ Consider the following statements.\n(I) $f(X\\cap Y)=f(X)\\cap f(Y)$ for all subsets X, Y of R.\n(II) $f^{-1}(X\\cap Y)=f^{-1}(X)\\cap f^{-1}(Y)$ for all subsets X, Y of R.\nWhich of the following is correct?",
+      "options": {
+        "A": "(I) is always true; (II) need not be true.",
+        "B": "(II) is always true; (I) need not be true.",
+        "C": "Both (I) and (II) are always true.",
+        "D": "Neither (I) nor (II) is always true."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q09",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Inversion and Polynomials"
+    },
+    "content": {
+      "questionText": "Let A be a $4\\times4$ upper triangular matrix with diagonal entries $(-1,1,\\frac{1}{2},-\\frac{1}{2})$. Then $A^{-1}$ equals",
+      "options": {
+        "A": "$-5A-4A^{3}$",
+        "B": "$5A-4A^{3}$",
+        "C": "$4A+A^{2}$",
+        "D": "$A^{2}+A^{3}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q10",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Graph Theory",
+      "concept": "Connected Components"
+    },
+    "content": {
+      "questionText": "A connected component of a simple undirected graph $G=(V,E)$ is a subset of vertices $U\\subseteq V$ such that between any pair of vertices in U there is a path between these two vertices. Let $|V|=n$ and $|E|=m$ with $0\\le m\\le(n-1)$ Then the number of connected components in G is",
+      "options": {
+        "A": "at least $(n-m)$",
+        "B": "at most $(n-m)$",
+        "C": "exactly $(n-m)$",
+        "D": "none of the above"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q11",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Recursion and Distances"
+    },
+    "content": {
+      "questionText": "Consider the following routine for driving a robot:\nDrive(n) \\{\nif $n<2$\nSTOP\nelse \\{\nMove NORTH n kms.\nMove WEST n kms.\nMove SOUTH n kms.\nMove EAST (n-1) kms.\nMove NORTH 1 km.\nDrive(n-2)\n\\}\n\\}\nLet $M(n)$ denote the distance (in kms) traversed by the robot when we call Drive(n). What is the value of $M(n)$ when $n\\in\\mathbb{N}$",
+      "options": {
+        "A": "$4\\cdot[\\frac{n}{2}]\\cdot[\\frac{n+3}{2}]$",
+        "B": "$4\\cdot[\\frac{n}{2}]\\cdot[\\frac{n+2}{2}]$",
+        "C": "$3\\cdot[\\frac{n}{2}]\\cdot[\\frac{n+2}{2}]$",
+        "D": "$3\\cdot[\\frac{n}{2}]\\cdot[\\frac{n+3}{2}]$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q12",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry/Trigonometry",
+      "concept": "Law of Cosines"
+    },
+    "content": {
+      "questionText": "Let a, b and e be the sides of a triangle such that $c^{2}=a^{2}+b^{2}-ab$. Then which of the following is always true?",
+      "options": {
+        "A": "$a\\le c$ and $b\\le c$",
+        "B": "$a\\ge c$ and $b\\ge c$",
+        "C": "$a\\le c\\le b$ or $b\\le c\\le a$",
+        "D": "None of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q13",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Algorithms",
+      "concept": "Bitwise Operations and Multiplication"
+    },
+    "content": {
+      "questionText": "For any non-negative integers x and y, consider the following function\n$f(x,y)\\{$\nif y is 0\nreturn 0;\nelse\nif y is even\nreturn $2f(x, [y/2])$;\nelse\nreturn $2f(x, [y/2])+x$;\n\\}\nWhich of the following is true:",
+      "options": {
+        "A": "$f(x+1,y+1)=2f(x,y)+x+y$",
+        "B": "$f(x+1,y+1)=2f(x,y)+x+y+1$",
+        "C": "$f(x+1,y+1)=f(x,y)+x+y$",
+        "D": "$f(x+1,y+1)=f(x,y)+x+y+1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q14",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Determinants"
+    },
+    "content": {
+      "questionText": "If the matrix $A=\\begin{pmatrix}a&1\\\\ 2&3\\end{pmatrix}$ has 1 as an eigenvalue, then the determinant of A is",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q15",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Function Iteration"
+    },
+    "content": {
+      "questionText": "Let $f(x)=ax+b$ for some a, $b\\in\\mathbb{R}$ Define $f_{n}(x)$ inductively by setting $f_{1}(x)=f(x)$ and $f_{n+1}(x)=f(f_{n}(x))$ for $n>1$. If $f_{7}(x)=128x+381$, then $a^{b}$ equals",
+      "options": {
+        "A": "$\\frac{1}{32}$",
+        "B": "$\\frac{1}{8}$",
+        "C": "8",
+        "D": "32"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q16",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Definite Integrals and Floor Function"
+    },
+    "content": {
+      "questionText": "For a real number a, the value of $\\int_{a}^{a+1}[x]dx$ is",
+      "options": {
+        "A": "1",
+        "B": "a",
+        "C": "[a]",
+        "D": "$[a]+1$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q17",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Logic",
+      "concept": "Propositional Logic"
+    },
+    "content": {
+      "questionText": "Diplomats of 4 countries C1, C2, C3 and C4 are having some serious negotiation with a fifth country C5. If country Cl buys fighter jets from country C5, then country C2 cannot buy helicopters from country C5. If country C3 sells cars to country C5, then country C5 will buy petroleum from country C4. Now if country C1 does not buy fighter jets from country C5 or country C5 buys petroleum from country C4 then the people of country C4 are happy. Which of the following is necessarily TRUE?",
+      "options": {
+        "A": "If the people of country C4 are happy then it means country C5 buys petroleum from country C4.",
+        "B": "If country C5 buys petroleum from country C4 then country C1 buys fighter jets from country \u04215.",
+        "C": "If the people of country C4 are not happy then country C2 does not buy helicopters from country C5 and country C3 does not sell cars to country C5.",
+        "D": "None of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q18",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra/Combinatorics",
+      "concept": "Multinomial Theorem"
+    },
+    "content": {
+      "questionText": "The coefficient of $a^{6}b^{4}c^{2}$ in the expansion of $(ac+bd)^{6}(1+\\frac{a}{d})^{8}$ is",
+      "options": {
+        "A": "$\\frac{12\\times6!8!}{(4!)^{4}}$",
+        "B": "$\\frac{11!}{3!3!4!}$",
+        "C": "1551",
+        "D": "$\\frac{11!}{3!4!5!}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q19",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Coordinate Geometry and Area"
+    },
+    "content": {
+      "questionText": "Let ABC be a triangular park with vertices A, B and C located at the coordinates (0,0), (1, 4) and (4,0), respectively. A pavement of uniform width 1 unit has to be built all around the park as shown in the figure below. What is the total area of the pavement?",
+      "options": {
+        "A": "$(9+\\sqrt{17})+\\pi$",
+        "B": "$(9+\\sqrt{17})+2\\pi$",
+        "C": "$(17+\\sqrt{17})+\\pi$",
+        "D": "$(17+\\sqrt{17})+2\\pi$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q20",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Real Numbers and Inequalities"
+    },
+    "content": {
+      "questionText": "Let $a\\in\\mathbb{R}$ be such that $n=\\frac{1-2a}{4+a}-\\frac{\\sqrt{|a|-3}+\\sqrt{3-|a|}}{3-a}$ is an integer. Then the value of n is",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "5",
+        "D": "7"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q21",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Continuity"
+    },
+    "content": {
+      "questionText": "Let $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ be the function defined by $f(x)=\\begin{cases}x^{2}&if~x\\in\\mathbb{Q}\\\\ 3x-2&if~x\\notin\\mathbb{Q}\\end{cases}$ Then",
+      "options": {
+        "A": "f is not continuous at any real number.",
+        "B": "f is continuous exactly at $x=-1$ and $x=-2$.",
+        "C": "f is continuous at all rational numbers.",
+        "D": "f is continuous exactly at $x=1$ and $x=2$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q22",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Rolle's Theorem and Roots"
+    },
+    "content": {
+      "questionText": "Suppose P is a real polynomial of degree 5 such that the equation $P(x)=0$ has exactly 4 distinct real roots $\\alpha_{1}$, $\\alpha_{2}$, $\\alpha_{3}$, $\\alpha_{4}$ Let $P^{\\prime}$ denote the derivative of P. The equation $P^{\\prime}(x)=0$",
+      "options": {
+        "A": "has exactly 3 distinct real solutions.",
+        "B": "has exactly 4 distinct real solutions, none of which belongs to $\\{\\alpha_{1},\\alpha_{2},\\alpha_{3},\\alpha_{4}\\}$.",
+        "C": "has exactly 4 distinct real solutions, at least two of which belong to $\\{\\alpha_{1},\\alpha_{2},\\alpha_{3},\\alpha_{4}\\}$.",
+        "D": "has exactly 4 distinct real solutions, exactly one of which belongs to $\\{\\alpha_{1},\\alpha_{2},\\alpha_{3},\\alpha_{4}\\}$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q23",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Coordinate Geometry and Circles"
+    },
+    "content": {
+      "questionText": "Let A be the centre of the circle $x^{2}+y^{2}-4x-6y-12=0$ . Tangents are drawn at the points $B=(2,8)$ and $D=(5,-1)$ on the circle. Those tangents meet at C. Then the area of the quadrilateral ABCD is",
+      "options": {
+        "A": "60.",
+        "B": "75.",
+        "C": "90.",
+        "D": "105."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q24",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Arithmetic Progressions"
+    },
+    "content": {
+      "questionText": "The sum of all 3-digit positive numbers which are divisible by 7 but not by 14 is",
+      "options": {
+        "A": "$62\\times548$.",
+        "B": "$63\\times547$",
+        "C": "$64\\times546$.",
+        "D": "$65\\times545$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q25",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations and Rolle's Theorem"
+    },
+    "content": {
+      "questionText": "Let $a<b$ be real numbers. Let f be a real-valued continuous function on [a, b] which is differentiable on (a, b) and which satisfies the condition $f(a)=f(b)=0$ Which of the following is true?",
+      "options": {
+        "A": "For every $\\alpha\\in\\mathbb{R}$, there exists $x_{0}\\in(a,b)$ such that $\\alpha f(x_{0})+f^{\\prime}(x_{0})=0$.",
+        "B": "For $\\alpha\\in(0,1)$, there does not exist $x_{0}\\in(a,b)$ such that $\\alpha f(x_{0})+f^{\\prime}(x_{0})=0$.",
+        "C": "If there exists $x_{0}\\in(a,b)$ for which $\\alpha f(x_{0})+f^{\\prime}(x_{0})=0$ then a must be a non-zero integer.",
+        "D": "If there exists $x_{0}\\in(a,b)$ and $\\alpha\\in\\mathbb{R}$ for which $\\alpha f(x_{0})+f^{\\prime}(x_{0})=0$ then a must be zero."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q26",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Pigeonhole Principle"
+    },
+    "content": {
+      "questionText": "Consider an equilateral triangle ABC where each side is 1 unit long. Let A be the collection of points lying inside or on the boundary of ABC. Which of the following statements is true?",
+      "options": {
+        "A": "Any set of 5 points in $\\Delta$ will have two points whose distance is at most $1/2$ unit.",
+        "B": "Any set of 5 points in $\\Delta$ will have two points whose distance is strictly less than $1/2$ unit.",
+        "C": "Any set of 6 points in $\\Delta$ will have two points whose distance is strictly less than $1/2$ unit.",
+        "D": "None of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q27",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Computer Science",
+      "topic": "Theory of Computation",
+      "concept": "Regular Expressions"
+    },
+    "content": {
+      "questionText": "Consider the regular expressions $R_{1}=a^{*}(ba^{*}ba^{*})^{*}$ and $R_{2}=a^{*}(ba^{*}b)^{*}a^{*}$ over the alphabet {a,b}. Let $L(R_{i})$ denote the languages corresponding to the regular expressions $R_{i}$, $i=1,2$. Consider the string $w=$ bbaaabb. Which of the following statements is correct?",
+      "options": {
+        "A": "$w\\in L(R_{1})$ and $w\\in L(R_{2})$.",
+        "B": "$w\\notin L(R_{1})$ and $w\\in L(R_{2})$",
+        "C": "$w\\in L(R_{1})$ and $w\\notin L(R_{2})$.",
+        "D": "$w\\notin L(R_{1})$ and $w\\notin L(R_{2})$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q28",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra/Calculus",
+      "concept": "Inequalities"
+    },
+    "content": {
+      "questionText": "What is the minimum value of e such that the inequality $\\frac{x+\\epsilon}{1-x-\\epsilon}\\ge\\frac{2x}{1-x}$ holds for all real $x\\in[0,1/2]$?",
+      "options": {
+        "A": "$1/2$",
+        "B": "$3-2\\sqrt{2}$",
+        "C": "0",
+        "D": "$3+2\\sqrt{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q29",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and L'Hopital's Rule"
+    },
+    "content": {
+      "questionText": "The value of $lim_{x\\rightarrow1}\\frac{\\sqrt{x+8}-\\sqrt{8x+1}}{\\sqrt{5-x}-\\sqrt{7x-3}}$ is",
+      "options": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{2}{3}$",
+        "C": "$\\frac{7}{12}$",
+        "D": "undefined"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2024-q30",
+    "years": [
+      2024
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Recurrence Relations"
+    },
+    "content": {
+      "questionText": "Let $T(n)$ be the count of n-digit numbers (using digits 0, 1, 9. with first digit non-zero) such that no three consecutive digits are the same. Then which of the following is a correct recurrence relation for $T(n)$? Note that $T(1)=9$ and $T(2)=90$",
+      "options": {
+        "A": "$T(n)=9T(n-1)+9T(n-2)$",
+        "B": "$T(n)=9T(n-1)+8T(n-2)+9$",
+        "C": "$T(n)=9T(n-1)+9$",
+        "D": "$T(n)=9T(n-1)-9T(n-2)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  }
+]

@@ -1,0 +1,2446 @@
+[
+  {
+    "id": "isi-pca-2016-q01",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Sequence of Polynomials"
+    },
+    "content": {
+      "questionText": "Let $\\{f_{n}(x)\\}$ be a sequence of polynomials defined inductively as $\\begin{matrix}f_{1}(x)&=&(x-2)^{2}\\end{matrix}$ and $\\begin{matrix}f_{n+1}(x)&=&(f_{n}(x)-2)^{2}\\end{matrix}$ , $n\\ge1$. Let $a_{n}$ and $b_{n}$ respectively denote the constant term and the coefficient of x in $f_{n}(x)$. Then",
+      "options": {
+        "A": "$a_{n}=4$ $b_{n}=-4^{n}$",
+        "B": "$a_{n}=4$, $b_{n}=-4n^{2}$",
+        "C": "$a_{n}=4^{(n-1)!}$ $b_{n}=-4^{n}$",
+        "D": "$a_{n}=4^{(n-1)!}$!, $b_{n}=-4n^{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q02",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inequalities (AM-GM)"
+    },
+    "content": {
+      "questionText": "If a, b are positive real variables whose sum is a constant $\\lambda$, then the minimum value of $\\sqrt{(1+1/a)(1+1/b)}$ is",
+      "options": {
+        "A": "$\\lambda-1/\\lambda$",
+        "B": "$\\lambda+2/\\lambda$",
+        "C": "$\\lambda+1/\\lambda$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q03",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inequalities and Exponentials"
+    },
+    "content": {
+      "questionText": "Let x be a positive real number. Then",
+      "options": {
+        "A": "$x^{2}+\\pi^{2}+x^{2\\pi}>x\\pi+(\\pi+x)x^{\\pi}$",
+        "B": "$x^{\\pi}+\\pi^{x}>x^{2\\pi}+\\pi^{2x}$",
+        "C": "$\\pi x+(\\pi+x)x^{\\pi}>x^{2}+\\pi^{2}+x^{2\\pi}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q04",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Permutations and Probabilities"
+    },
+    "content": {
+      "questionText": "Suppose in a competition 11 matches are to be played, each having one of 3 distinct outcomes as possibilities. The number of ways one can predict the outcomes of all 11 matches such that exactly 6 of the predictions turn out to be correct is",
+      "options": {
+        "A": "$\\binom{11}{6}\\times2^{5}$",
+        "B": "$\\binom{11}{6}$",
+        "C": "$3^{6}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q05",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Set Theory (Subsets)"
+    },
+    "content": {
+      "questionText": "A set contains $2n+1$ elements. The number of subsets of the set which contain at most n elements is",
+      "options": {
+        "A": "$2^{n}$",
+        "B": "$2^{n+1}$",
+        "C": "$2^{n-1}$",
+        "D": "$2^{2n}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q06",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Graph Theory and Committees"
+    },
+    "content": {
+      "questionText": "A club with x members is organized into four committees such that (a) each member is in exactly two committees, (b) any two committees have exactly one member in common. Then x has",
+      "options": {
+        "A": "exactly two values both between 4 and 8",
+        "B": "exactly one value and this lies between 4 and 8",
+        "C": "exactly two values both between 8 and 16",
+        "D": "exactly one value and this lies between 8 and 16."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q07",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Modular Arithmetic and Relations"
+    },
+    "content": {
+      "questionText": "Let X be the set {1,2,3,4,5,6,7,8,9,10}. Define the set $\\mathcal{R}$ by $\\mathcal{R}=\\{(x,y)\\in X\\times X:x \\text{ and } y \\text{ have the same remainder when divided by 3}\\}.$ Then the number of elements in $\\mathcal{R}$ is",
+      "options": {
+        "A": "40",
+        "B": "36",
+        "C": "34",
+        "D": "33."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q08",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Disjoint Subsets"
+    },
+    "content": {
+      "questionText": "Let A be a set of n elements. The number of ways, we can choose an ordered pair (B,C), where B, C are disjoint subsets of A, equals",
+      "options": {
+        "A": "$n^{2}$",
+        "B": "$n^{3}$",
+        "C": "$2^{n}$",
+        "D": "$3^{n}$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q09",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Binomial Coefficients"
+    },
+    "content": {
+      "questionText": "Let $(1+x)^{n}=C_{0}+C_{1}x+C_{2}x^{2}+...+C_{n}x^{n}$, n being a positive integer. The value of $(1+\\frac{C_{0}}{C_{1}})(1+\\frac{C_{1}}{C_{2}})...(1+\\frac{C_{n-1}}{C_{n}})$ is",
+      "options": {
+        "A": "$(\\frac{n+1}{n+2})^{n}$",
+        "B": "$\\frac{n^{n}}{n!}$",
+        "C": "$(\\frac{n}{n+1})^{n}$",
+        "D": "$\\frac{(n+1)^{n}}{n!}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q10",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Infinite Products"
+    },
+    "content": {
+      "questionText": "The value of the infinite product $P=\\frac{7}{9}\\times\\frac{26}{28}\\times\\frac{63}{65}\\times\\cdot\\cdot\\cdot\\times\\frac{n^{3}-1}{n^{3}+1}\\times\\cdot\\cdot\\cdot$ is",
+      "options": {
+        "A": "1",
+        "B": "2/3",
+        "C": "7/3",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q11",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Combinatorics",
+      "concept": "Inclusion-Exclusion Principle"
+    },
+    "content": {
+      "questionText": "The number of positive integers which are less than or equal to 1000 and are divisible by none of 17, 19 and 23 equals",
+      "options": {
+        "A": "854",
+        "B": "153",
+        "C": "160",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q12",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Complex Roots of Polynomials"
+    },
+    "content": {
+      "questionText": "Consider the polynomial $x^{5}+ax^{4}+bx^{3}+cx^{2}+dx+4$ where a, b, c, d are real numbers. If $(1+2i)$ and $(3-2i)$ are two roots of this polynomial then the value of a is",
+      "options": {
+        "A": "-524/65",
+        "B": "524/65",
+        "C": "-1/65",
+        "D": "1/65"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q13",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Trigonometry",
+      "concept": "Trigonometric and Exponential Equations"
+    },
+    "content": {
+      "questionText": "The number of real roots of the equation $2~\\cos(\\frac{x^{2}+x}{6})=2^{x}+2^{-x}$ is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "infinitely many."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q14",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Chinese Remainder Theorem"
+    },
+    "content": {
+      "questionText": "Consider the following system of equivalences of integers. $x\\equiv2$ mod 15, $x\\equiv 4$ mod 21. The number of solutions in x, where $1\\le x\\le315$, to the above system of equivalences is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q15",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Exponential Equations"
+    },
+    "content": {
+      "questionText": "The number of real solutions of the equation $(9/10)^{x}=-3+x-x^{2}$ is",
+      "options": {
+        "A": "2",
+        "B": "0",
+        "C": "1",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q16",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Roots and Derivatives of Polynomials"
+    },
+    "content": {
+      "questionText": "If two real polynomials $f(x)$ and $g(x)$ of degrees $m(\\ge2)$ and $n(\\ge1)$ respectively, satisfy $f(x^{2}+1)=f(x)g(x)$ for every $x\\in\\mathbb{R}$, then",
+      "options": {
+        "A": "f has exactly one real root $x_{0}$ such that $f^{\\prime}(x_{0})\\ne0$",
+        "B": "f has exactly one real root $x_{0}$ such that $f^{\\prime}(x_{0})=0$",
+        "C": "f has m distinct real roots",
+        "D": "f has no real root."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q17",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Series Bounds and Inequalities"
+    },
+    "content": {
+      "questionText": "Let $X=\\frac{1}{1001}+\\frac{1}{1002}+\\frac{1}{1003}+\\cdot\\cdot\\cdot+\\frac{1}{3001}.$ Then,",
+      "options": {
+        "A": "$X<1$",
+        "B": "$X>3/2$",
+        "C": "$1<X<3/2$",
+        "D": "none of the above holds."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q18",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Geometry in Complex Plane"
+    },
+    "content": {
+      "questionText": "The set of complex numbers z satisfying the equation $(3+7i)z+(10-2i)\\overline{z}+100=0$ represents, in the complex plane,",
+      "options": {
+        "A": "a straight line",
+        "B": "a pair of intersecting straight lines",
+        "C": "a point",
+        "D": "a pair of distinct parallel straight lines."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q19",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Limits and Geometry"
+    },
+    "content": {
+      "questionText": "The limit $\\lim_{n\\rightarrow\\infty}\\sum_{k=1}^{n}|e^{\\frac{2\\pi ik}{n}}-e^{\\frac{2\\pi i(k-1)}{n}}|$ is",
+      "options": {
+        "A": "2",
+        "B": "2e",
+        "C": "$2\\pi$",
+        "D": "21."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q20",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Limits of Sequences"
+    },
+    "content": {
+      "questionText": "The limit $\\lim_{n\\rightarrow\\infty}(1-\\frac{1}{n^{2}})^{n}$ equals",
+      "options": {
+        "A": "$e^{-1}$",
+        "B": "$e^{-1/2}$",
+        "C": "$e^{-2}$",
+        "D": "1."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q21",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Roots of Unity"
+    },
+    "content": {
+      "questionText": "Let $\\omega$ denote a complex fifth root of unity. Define $b_{k}=\\sum_{j=0}^{4}j\\omega^{-kj},$ for $0\\le k\\le4$ Then $\\sum_{k=0}^{4}b_{k}\\omega^{k}$ is equal to",
+      "options": {
+        "A": "5",
+        "B": "5$\\omega$",
+        "C": "$5(1+\\omega)$",
+        "D": "0."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q22",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Infinite Products and Limits"
+    },
+    "content": {
+      "questionText": "Let $a_{n}=(1-\\frac{1}{\\sqrt{2}})\\cdot\\cdot\\cdot(1-\\frac{1}{\\sqrt{n+1}})$ $n\\ge1$ Then $\\lim_{n\\rightarrow\\infty}a_{n}$",
+      "options": {
+        "A": "equals 1",
+        "B": "does not exist",
+        "C": "equals $\\frac{1}{\\sqrt{\\pi}}$",
+        "D": "equals 0."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q23",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Set Theory",
+      "concept": "Indicator Functions"
+    },
+    "content": {
+      "questionText": "Let X be a nonempty set and let $\\mathcal{P}(X)$ denote the collection of all subsets of X. Define f: $X\\times\\mathcal{P}(X)\\rightarrow\\mathbb{R}$ by $f(x,A)=\\begin{cases}1&if~x\\in A\\\\ 0&if~x\\notin A.\\end{cases}$ Then $f(x,A\\cup B)$ equals",
+      "options": {
+        "A": "$f(x,A)+f(x,B)$",
+        "B": "$f(x,A)+f(x,B)-1$",
+        "C": "$f(x,A)+f(x,B)-f(x,A)\\cdot f(x,B)$",
+        "D": "$f(x,A)+|f(x,A)-f(x,B)|$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q24",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Telescoping Series"
+    },
+    "content": {
+      "questionText": "The series $\\sum_{k=2}^{\\infty}\\frac{1}{k(k-1)}$ converges to",
+      "options": {
+        "A": "-1",
+        "B": "1",
+        "C": "0",
+        "D": "does not converge."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q25",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits and Exponentials"
+    },
+    "content": {
+      "questionText": "The limit $\\lim_{x\\rightarrow\\infty}(\\frac{3x-1}{3x+1})^{4x}$ equals",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "$e^{-8/3}$",
+        "D": "$e^{4/9}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q26",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limit of Sums and Integrals"
+    },
+    "content": {
+      "questionText": "$\\lim_{n\\rightarrow\\infty}\\frac{1}{n}(\\frac{n}{n+1}+\\frac{n}{n+2}+\\cdot\\cdot\\cdot+\\frac{n}{2n})$ is equal to",
+      "options": {
+        "A": "$\\infty$",
+        "B": "0",
+        "C": "$\\log_{e}2$",
+        "D": "1"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q27",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Trigonometry",
+      "concept": "Expansion of Powers of Cosine"
+    },
+    "content": {
+      "questionText": "Let $\\cos^{6}\\theta=a_{6}\\cos~6\\theta+a_{5}\\cos~5\\theta+a_{4}\\cos~4\\theta+a_{3}\\cos~3\\theta+a_{2}\\cos~2\\theta+a_{1}\\cos~\\theta+a_{0}.$ Then $a_{0}$ is",
+      "options": {
+        "A": "0",
+        "B": "1/32.",
+        "C": "15/32.",
+        "D": "10/32."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q28",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Apollonius's Theorem"
+    },
+    "content": {
+      "questionText": "In a triangle ABC, AD is the median. If length of AB is 7, length of AC is 15 and length of BC is 10 then length of AD equals",
+      "options": {
+        "A": "$\\sqrt{125}$",
+        "B": "69/5",
+        "C": "$\\sqrt{112}$",
+        "D": "$\\sqrt{864}/5.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q29",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Absolute Value Inequalities"
+    },
+    "content": {
+      "questionText": "The set $\\{x:|x+\\frac{1}{x}|>6\\}$ equals the set",
+      "options": {
+        "A": "$(0,3-2\\sqrt{2})\\cup(3+2\\sqrt{2},\\infty)$",
+        "B": "$(-\\infty,-3-2\\sqrt{2})\\cup(-3+2\\sqrt{2},\\infty)$",
+        "C": "$(-\\infty,3-2\\sqrt{2})\\cup(3+2\\sqrt{2},\\infty)$",
+        "D": "$(-\\infty,-3-2\\sqrt{2})\\cup(-3+2\\sqrt{2},3-2\\sqrt{2})\\cup(3+2\\sqrt{2},\\infty)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q30",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Functional Equations"
+    },
+    "content": {
+      "questionText": "Suppose that a function f defined on $\\mathbb{R}^{2}$ satisfies the following conditions: $\\begin{matrix}f(x+t,y)&=&f(x,y)+ty\\end{matrix}$, $\\begin{matrix}f(x,t+y)&=&f(x,y)+tx\\end{matrix}$ and $\\begin{matrix}f(0,0)&=&K\\end{matrix}$ , a constant. Then for all x, $y\\in\\mathbb{R}$, $f(x,y)$ is equal to",
+      "options": {
+        "A": "$K(x+y)$.",
+        "B": "$K-xy.$",
+        "C": "$K+xy$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q31",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inequalities and Regions"
+    },
+    "content": {
+      "questionText": "Consider the sets defined by the real solutions of the inequalities $A=\\{(x,y):x^{2}+y^{4}\\le1\\}$, $B=\\{(x,y):x^{4}+y^{6}\\le1\\}$. Then",
+      "options": {
+        "A": "$B\\subseteq A$",
+        "B": "$A\\subseteq B$",
+        "C": "Each of the sets $A-B$, $B-A$ and $A\\cap B$ is non-empty",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q32",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Geometry",
+      "concept": "Inscribed Figures"
+    },
+    "content": {
+      "questionText": "If a square of side a and an equilateral triangle of side b are inscribed in a circle then $a/b$ equals",
+      "options": {
+        "A": "$\\sqrt{2/3}$",
+        "B": "$\\sqrt{3/2}$",
+        "C": "$3/\\sqrt{2}$",
+        "D": "$\\sqrt{2}/3$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q33",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Functional Equations"
+    },
+    "content": {
+      "questionText": "If $f(x)$ is a real valued function such that $2f(x)+3f(-x)=15-4x$ for every $x\\in\\mathbb{R}$, then $f(2)$ is",
+      "options": {
+        "A": "-15",
+        "B": "22",
+        "C": "11",
+        "D": "0."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q34",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Range of Trigonometric Functions"
+    },
+    "content": {
+      "questionText": "If $f(x)=\\frac{\\sqrt{3}\\sin~x}{2+\\cos~x}$ then the range of $f(x)$ is",
+      "options": {
+        "A": "the interval $[-1,\\sqrt{3}/2]$",
+        "B": "the interval $[-\\sqrt{3}/2,1]$",
+        "C": "the interval [-1,1]",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q35",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Roots of Equations"
+    },
+    "content": {
+      "questionText": "If $f(x)=x^{2}$ and $g(x)=x\\sin~x+\\cos~x$ then",
+      "options": {
+        "A": "f and g agree at no points",
+        "B": "f and g agree at exactly one point",
+        "C": "f and g agree at exactly two points",
+        "D": "f and g agree at more than two points."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q36",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Discrete Mathematics",
+      "topic": "Algorithms",
+      "concept": "Recursive Functions (Ackermann)"
+    },
+    "content": {
+      "questionText": "For non-negative integers m, n define a function as follows $f(m,n)=\\begin{cases}n+1&\\text{if }m=0\\\\ f(m-1,1)&\\text{if }m\\ne0, n=0\\\\ f(m-1,f(m,n-1))&\\text{if }m\\ne0, n\\ne0\\end{cases}$ Then the value of $f(1,1)$ is",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q37",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Determinants and Roots"
+    },
+    "content": {
+      "questionText": "Let a be a nonzero real number. Define $f(x)=\\begin{vmatrix}x&a&a&a\\\\ a&x&a&a\\\\ a&a&x&a\\\\ a&a&a&x\\end{vmatrix}$ $x\\in\\mathbb{R}$ Then, the number of distinct real roots of $f(x)=0$ is",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q38",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Powers and Real Entries"
+    },
+    "content": {
+      "questionText": "A real $2\\times2$ matrix M such that $M^{2}=\\begin{pmatrix}-1&0\\\\ 0&-1-\\epsilon\\end{pmatrix}$",
+      "options": {
+        "A": "exists for all $\\epsilon>0$",
+        "B": "does not exist for any $\\epsilon>0$",
+        "C": "exists for some $\\epsilon>0$",
+        "D": "none of the above is true"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q39",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues of Special Matrices"
+    },
+    "content": {
+      "questionText": "The eigenvalues of the matrix $X=\\begin{pmatrix}2&1&1\\\\ 1&2&1\\\\ 1&1&2\\end{pmatrix}$ are",
+      "options": {
+        "A": "1, 1, 4",
+        "B": "1, 4, 4",
+        "C": "0, 1, 4",
+        "D": "0, 4, 4."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q40",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Rank of Outer Product Matrices"
+    },
+    "content": {
+      "questionText": "Let $x_{1}$, $x_{2}$, $x_{3}$, $x_{4},$ $y_{1}$, $y_{2},$ $y_{3}$ and $y_{4}$ be fixed real numbers, not all of them equal to zero. Define a $4\\times4$ matrix A by $A=\\begin{pmatrix}x_{1}^{2}+y_{1}^{2}&x_{1}x_{2}+y_{1}y_{2}&x_{1}x_{3}+y_{1}y_{3}&x_{1}x_{4}+y_{1}y_{4}\\\\ x_{2}x_{1}+y_{2}y_{1}&x_{2}^{2}+y_{2}^{2}&x_{2}x_{3}+y_{2}y_{3}&x_{2}x_{4}+y_{2}y_{4}\\\\ x_{3}x_{1}+y_{3}y_{1}&x_{3}x_{2}+y_{3}y_{2}&x_{3}^{2}+y_{3}^{2}&x_{3}x_{4}+y_{3}y_{4}\\\\ x_{4}x_{1}+y_{4}y_{1}&x_{4}x_{2}+y_{4}y_{2}&x_{4}x_{3}+y_{4}y_{3}&x_{4}^{2}+y_{4}^{2}\\end{pmatrix}$. Then rank(A) equals",
+      "options": {
+        "A": "1 or 2.",
+        "B": "0.",
+        "C": "4.",
+        "D": "2 or 3."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q41",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Number Theory",
+      "concept": "Factorials and Divisibility"
+    },
+    "content": {
+      "questionText": "Let k and n be integers greater than 1. Then (kn)! is not necessarily divisible by",
+      "options": {
+        "A": "$(n!)^{k}$.",
+        "B": "$(k!)^{n}$.",
+        "C": "n!.k!.",
+        "D": "$2^{kn}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q42",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues of Rotation Matrices"
+    },
+    "content": {
+      "questionText": "Let $\\lambda_{1}$, $\\lambda_{2}$, $\\lambda_{3}$ denote the eigenvalues of the matrix $A=\\begin{pmatrix}1&0&0\\\\ 0&\\cos~t&\\sin~t\\\\ 0&-\\sin~t&\\cos~t\\end{pmatrix}$. If $\\lambda_{1}+\\lambda_{2}+\\lambda_{3}=\\sqrt{2}+1$, then the set of possible values of t, $-\\pi\\le t<\\pi,$ is",
+      "options": {
+        "A": "Empty set",
+        "B": "$\\{\\frac{\\pi}{4}\\}$",
+        "C": "$\\{-\\frac{\\pi}{4},\\frac{\\pi}{4}\\}$",
+        "D": "$\\{-\\frac{\\pi}{3},\\frac{\\pi}{3}\\}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q43",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "System of Equations and Consistency"
+    },
+    "content": {
+      "questionText": "The values of $\\eta$ for which the following system of equations $x+y+z=1$, $x+2y+4z=\\eta$, $x+4y+10z=\\eta^{2}$ has a solution are",
+      "options": {
+        "A": "$\\eta=1,-2$",
+        "B": "$\\eta=-1,-2$",
+        "C": "$\\eta=3,-3$",
+        "D": "$\\eta=1,2$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q44",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "3D Geometry",
+      "concept": "Intersection of Planes"
+    },
+    "content": {
+      "questionText": "Let $P_{1}$ $P_{2}$ and $P_{3}$ denote, respectively, the planes defined by $a_{1}x+b_{1}y+c_{1}z=\\alpha_{1}$, $a_{2}x+b_{2}y+c_{2}z=\\alpha_{2}$, $a_{3}x+b_{3}y+c_{3}z=\\alpha_{3}$ . It is given that $P_{1}$, $P_{2}$ and $P_{3}$ intersect exactly at one point when $\\alpha_{1}=\\alpha_{2}=\\alpha_{3}=1$ If now $\\alpha_{1}=2$, $\\alpha_{2}=3$ and $\\alpha_{3}=4$ then the planes",
+      "options": {
+        "A": "do not have any common point of intersection",
+        "B": "intersect at a unique point",
+        "C": "intersect along a straight line",
+        "D": "intersect along a plane."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q45",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "3D Geometry",
+      "concept": "Vectors and Cubes"
+    },
+    "content": {
+      "questionText": "Angles between any pair of 4 main diagonals of a cube are",
+      "options": {
+        "A": "$\\cos^{-1}1/\\sqrt{3}$, $\\pi-\\cos^{-1}1/\\sqrt{3}$",
+        "B": "$\\cos^{-1}1/3$, $\\pi-\\cos^{-1}1/3$",
+        "C": "$\\pi/2$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q46",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Tangents and Normals"
+    },
+    "content": {
+      "questionText": "If the tangent at the point P with co-ordinates (h, k) on the curve $y^{2}=2x^{3}$ is perpendicular to the straight line $4x=3y$, then",
+      "options": {
+        "A": "$(h,k)=(0,0)$",
+        "B": "$(h,k)=(1/8,-1/16)$",
+        "C": "$(h,k)=(0,0)$ or $(h,k)=(1/8,-1/16)$",
+        "D": "no such point (h, k) exists."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q47",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations (Orthogonal Trajectories)"
+    },
+    "content": {
+      "questionText": "Consider the family F of curves in the plane given by $x=cy^{2}$, where c is a real parameter. Let G be the family of curves having the following property: every member of G intersects each member of F orthogonally. Then G is given by",
+      "options": {
+        "A": "$xy=k$",
+        "B": "$x^{2}+y^{2}=k^{2}$",
+        "C": "$y^{2}+2x^{2}=k^{2}$",
+        "D": "$x^{2}-y^{2}+2yk=k^{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q48",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Intersection of Conics"
+    },
+    "content": {
+      "questionText": "Suppose the circle with equation $x^{2}+y^{2}+2fx+2gy+c=0$ cuts the parabola $y^{2}=4ax$ $(a>0)$ at four distinct points. If d denotes the sum of ordinates of these four points, then the set of possible values of d is",
+      "options": {
+        "A": "{0}",
+        "B": "$(-4a,4a)$",
+        "C": "(-a,a)",
+        "D": "$(18,\\infty)$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q49",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Coordinate Geometry",
+      "concept": "Polar Coordinates"
+    },
+    "content": {
+      "questionText": "The polar equation $r=a~\\cos~\\theta$ represents",
+      "options": {
+        "A": "a spiral",
+        "B": "a parabola",
+        "C": "a circle",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q50",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Statistics",
+      "concept": "Variance"
+    },
+    "content": {
+      "questionText": "Let $V_{1}=\\frac{7^{2}+8^{2}+15^{2}+23^{2}}{4}-(\\frac{7+8+15+23}{4})^{2}$, $V_{2}=\\frac{6^{2}+8^{2}+15^{2}+24^{2}}{4}-(\\frac{6+8+15+24}{4})^{2}$, $V_{3}=\\frac{5^{2}+8^{2}+15^{2}+25^{2}}{4}-(\\frac{5+8+15+25}{4})^{2}$. Then",
+      "options": {
+        "A": "$V_{3}<V_{2}<V_{1}$",
+        "B": "$V_{3}<V_{1}<V_{2}$",
+        "C": "$V_{1}<V_{2}<V_{3}$",
+        "D": "$V_{2}<V_{3}<V_{1}$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q51",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Permutations and Adjacent Elements"
+    },
+    "content": {
+      "questionText": "A permutation of 1,2,..., n is chosen at random. Then the probability that the numbers 1 and 2 appear as neighbour equals",
+      "options": {
+        "A": "$\\frac{1}{n}$",
+        "B": "$\\frac{2}{n}$",
+        "C": "$\\frac{1}{n-1}$",
+        "D": "$\\frac{1}{n-2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q52",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Conditional Probability"
+    },
+    "content": {
+      "questionText": "Two coins are tossed independently where P(head occurs when coin i is tossed) $=p_{i}$ $i=1,2$. Given that at least one head has occurred, the probability that coins produced different outcomes is",
+      "options": {
+        "A": "$\\frac{2p_{1}p_{2}}{p_{1}+p_{2}-2p_{1}p_{2}}$",
+        "B": "$\\frac{p_{1}+p_{2}-2p_{1}p_{2}}{p_{1}+p_{2}-p_{1}p_{2}}$",
+        "C": "$\\frac{2}{3}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q53",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Probability",
+      "concept": "Poisson Distribution and Expectation"
+    },
+    "content": {
+      "questionText": "The number of cars (X) arriving at a service station per day follows a Poisson distribution with mean 4. The service station can provide service to a maximum of 4 cars per day. Then the expected number of cars that do not get service per day equals",
+      "options": {
+        "A": "4",
+        "B": "0",
+        "C": "$\\sum_{i=0}^{\\infty}i P(X=i+4)$",
+        "D": "$\\sum_{i=4}^{\\infty}i P(X=i-4)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q54",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Power Series Expansion"
+    },
+    "content": {
+      "questionText": "If $0<x<1$ then the sum of the infinite series $\\frac{1}{2}x^{2}+\\frac{2}{3}x^{3}+\\frac{3}{4}x^{4}+\\cdot\\cdot\\cdot$ is",
+      "options": {
+        "A": "$\\log\\frac{1+x}{1-x}$",
+        "B": "$\\frac{x}{1-x}+\\log(1+x)$",
+        "C": "$\\frac{1}{1-x}+\\log(1-x)$",
+        "D": "$\\frac{x}{1-x}+\\log(1-x)$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q55",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Limits of Sequences"
+    },
+    "content": {
+      "questionText": "Let $\\{a_{n}\\}$ be a sequence of real numbers. Then $\\lim_{n\\rightarrow\\infty}a_{n}$ exists if and only if",
+      "options": {
+        "A": "$\\lim_{n\\rightarrow\\infty}a_{2n}$ and $\\lim_{n\\rightarrow\\infty}a_{2n+2}$ exists",
+        "B": "$\\lim_{n\\rightarrow\\infty}a_{2n}$ and $\\lim_{n\\rightarrow\\infty}a_{2n+1}$ exist",
+        "C": "$\\lim_{n\\rightarrow\\infty}a_{2n}$, $\\lim_{n\\rightarrow\\infty}a_{2n+1}$ and $\\lim_{n\\rightarrow\\infty}a_{3n}$ exist",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q56",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Infinite Series and Convergence"
+    },
+    "content": {
+      "questionText": "Let $\\{a_{n}\\}$ be a sequence of non-negative real numbers such that the series $\\sum_{n=1}^{\\infty}a_{n}$ is convergent. If p is a real number such that the series $\\sum\\frac{\\sqrt{a_{n}}}{n^{p}}$ diverges, then",
+      "options": {
+        "A": "p must be strictly less than $\\frac{1}{2}$",
+        "B": "p must be strictly less than or equal to $\\frac{1}{2}$",
+        "C": "p must be strictly less than or equal to 1 but can be greater than $\\frac{1}{2}$",
+        "D": "p must be strictly less than 1 but can be greater than or equal to $\\frac{1}{2}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q57",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Limits and Exponentials"
+    },
+    "content": {
+      "questionText": "Suppose $a>0$. Consider the sequence $a_{n}=n\\{\\sqrt[n]{ea}-\\sqrt[n]{a}\\}$ $n\\ge1$. Then",
+      "options": {
+        "A": "$\\lim_{n\\rightarrow\\infty}a_{n}$ does not exist",
+        "B": "$\\lim_{n\\rightarrow\\infty}a_{n}=e$",
+        "C": "$\\lim_{n\\rightarrow\\infty}a_{n}=0$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q58",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Cesaro Means"
+    },
+    "content": {
+      "questionText": "Let $\\{a_{n}\\}$ $n\\ge1$, be a sequence of real numbers satisfying $|a_{n}|\\le1$ for all n. Define $A_{n}=\\frac{1}{n}(a_{1}+a_{2}+\\cdot\\cdot\\cdot+a_{n})$ for $n\\ge1$. Then $\\lim_{n\\rightarrow\\infty}\\sqrt{n}(A_{n+1}-A_{n})$ is equal to",
+      "options": {
+        "A": "0",
+        "B": "-1",
+        "C": "1",
+        "D": "none of these."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q59",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Taylor Series"
+    },
+    "content": {
+      "questionText": "In the Taylor expansion of the function $f(x)=e^{x/2}$ about $x=3$, the coefficient of $(x-3)^{5}$ is",
+      "options": {
+        "A": "$e^{3/2}\\frac{1}{5!}$",
+        "B": "$e^{3/2}\\frac{1}{2^{5}5!}$",
+        "C": "$e^{-3/2}\\frac{1}{2^{5}5!}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q60",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Permutations and Order"
+    },
+    "content": {
+      "questionText": "Let $\\sigma$ be the permutation: $\\begin{pmatrix}1&2&3&4&5&6&7&8&9\\\\ 3&5&6&2&4&9&8&7&1\\end{pmatrix}$, I be the identity permutation and m be the order of $\\sigma$ i.e. $m = \\min\\{\\text{positive integers } n:\\sigma^{n}=I\\}$. Then m is",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "360",
+        "D": "2520."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q61",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Commutativity"
+    },
+    "content": {
+      "questionText": "Let $A=\\begin{pmatrix}1&1&1\\\\ 1&2&2\\\\ 1&2&3\\end{pmatrix}$ and $B=\\begin{pmatrix}1&0&0\\\\ 1&1&0\\\\ 1&1&1\\end{pmatrix}.$ Then",
+      "options": {
+        "A": "there exists a matrix C such that $A=BC=CB$",
+        "B": "there is no matrix C such that $A=BC$",
+        "C": "there exists a matrix C such that $A=BC$ but $A\\ne CB$",
+        "D": "there is no matrix C such that $A=CB$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q62",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Eigenvalues and Trace"
+    },
+    "content": {
+      "questionText": "If the matrix $A=\\begin{pmatrix}a&1\\\\ 2&3\\end{pmatrix}$ has 1 as an eigenvalue, then trace(A) is",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q63",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Linear Algebra",
+      "concept": "Matrix Powers and Rotation"
+    },
+    "content": {
+      "questionText": "Let $\\theta=2\\pi/67.$ Now consider the matrix $A=\\begin{pmatrix}\\cos~\\theta&\\sin~\\theta\\\\ -\\sin~\\theta&\\cos~\\theta\\end{pmatrix}$ Then the matrix $A^{2010}$ is",
+      "options": {
+        "A": "$\\begin{pmatrix}\\cos~\\theta&\\sin~\\theta\\\\ -\\sin~\\theta&\\cos~\\theta\\end{pmatrix}$",
+        "B": "$\\begin{pmatrix}1&0\\\\ 0&1\\end{pmatrix}$",
+        "C": "$\\begin{pmatrix}\\cos^{30}\\theta&\\sin^{30}\\theta\\\\ -\\sin^{30}\\theta&\\cos^{30}\\theta\\end{pmatrix}$",
+        "D": "$\\begin{pmatrix}0&1\\\\ -1&0\\end{pmatrix}.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q64",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Arc Length of Parametric Curves"
+    },
+    "content": {
+      "questionText": "Let the position of a particle in three dimensional space at time t be $(t,\\cos~t,\\sin~t)$ Then the length of the path traversed by the particle between the times $t=0$ and $t=2\\pi$ is",
+      "options": {
+        "A": "$2\\pi.$",
+        "B": "$2\\sqrt{2}\\pi$.",
+        "C": "$\\sqrt{2}\\pi$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q65",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Mean Value Theorem and Inequalities"
+    },
+    "content": {
+      "questionText": "Let n be a positive real number and p be a positive integer. Which of the following inequalities is true?",
+      "options": {
+        "A": "$n^{p}>\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$",
+        "B": "$n^{p}<\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$",
+        "C": "$(n+1)^{p}<\\frac{(n+1)^{p+1}-n^{p+1}}{p+1}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q66",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Lipschitz Condition and Derivatives"
+    },
+    "content": {
+      "questionText": "The smallest positive number K for which the inequality $|\\sin^{2}x-\\sin^{2}y|\\le K|x-y|$ holds for all x and y is",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "$\\frac{\\pi}{2}$",
+        "D": "there is no smallest positive value of K; any $K>0$ will make the inequality hold."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q67",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Real Analysis",
+      "concept": "Distance Functions and Continuity"
+    },
+    "content": {
+      "questionText": "Given two real numbers $a<b$, let $d(x,[a,b])=\\min\\{|x-y|:a\\le y\\le b\\}$ for $-\\infty<x<\\infty$. Then the function $f(x)=\\frac{d(x,[0,1])}{d(x,[0,1])+d(x,[2,3])}$ satisfies",
+      "options": {
+        "A": "$0\\le f(x)<\\frac{1}{2}$ for every x",
+        "B": "$0<f(x)<1$ for every x",
+        "C": "$f(x)=0$ if $2\\le x\\le3$ and $f(x)=1$ if $0\\le x\\le1$",
+        "D": "$f(x)=0$ if $0\\le x\\le1$ and $f(x)=1$ if $2\\le x\\le3$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q68",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Multivariable Calculus",
+      "concept": "Continuity and Differentiability at Origin"
+    },
+    "content": {
+      "questionText": "Let $f(x,y)=\\begin{cases}e^{-1/(x^{2}+y^{2})}&\\text{if }(x,y)\\ne(0,0)\\\\ 0&\\text{if }(x,y)=(0,0).\\end{cases}$ Then $f(x,y)$ is",
+      "options": {
+        "A": "not continuous at (0,0)",
+        "B": "continuous at (0,0) but does not have first order partial derivatives",
+        "C": "continuous at (0,0) and has first order partial derivatives, but not differentiable at (0,0)",
+        "D": "differentiable at (0,0)"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q69",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Fundamental Theorem of Calculus and Continuity"
+    },
+    "content": {
+      "questionText": "Consider the function $f(x)=\\begin{cases}\\int_{0}^{x}(5+|1-y|)dy&\\text{if }x>2\\\\ 5x+2&\\text{if }x\\le2\\end{cases}$ Then",
+      "options": {
+        "A": "f is not continuous at $x=2$",
+        "B": "f is continuous and differentiable everywhere",
+        "C": "f is continuous everywhere but not differentiable at $x=1$",
+        "D": "f is continuous everywhere but not differentiable at $x=2$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q70",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Multivariable Calculus",
+      "concept": "Partial Derivatives and Chain Rule"
+    },
+    "content": {
+      "questionText": "Let $w=\\log(u^{2}+v^{2})$ where $u=e^{(x^{2}+y)}$ and $v=e^{(x+y^{2})}$. Then $\\frac{\\partial w}{\\partial x}|_{x=0,y=0}$ is",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q71",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Multivariable Calculus",
+      "concept": "Partial Derivatives and Continuity"
+    },
+    "content": {
+      "questionText": "Let $f(x,y)=\\begin{cases}1,&\\text{if }xy=0,\\\\ xy,&\\text{if }xy\\ne0.\\end{cases}$ Then",
+      "options": {
+        "A": "f is continuous at (0,0) and $\\frac{\\partial f}{\\partial x}(0,0)$ exists",
+        "B": "f is not continuous at (0,0) and $\\frac{\\partial f}{\\partial x}(0,0)$ exists",
+        "C": "f is continuous at (0,0) and $\\frac{\\partial f}{\\partial x}(0,0)$ does not exist",
+        "D": "f is not continuous at (0,0) and $\\frac{\\partial f}{\\partial x}(0,0)$ does not exist."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q72",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differentiability of Absolute Value Functions"
+    },
+    "content": {
+      "questionText": "The map $f(x)=a_{0}\\cos|x|+a_{1}\\sin|x|+a_{2}|x|^{3}$ is differentiable at $x=0$ if and only if",
+      "options": {
+        "A": "$a_{1}=0$ and $a_{2}=0$",
+        "B": "$a_{0}=0$ and $a_{1}=0$",
+        "C": "$a_{1}=0$",
+        "D": "$a_{0}$, $a_{1}$, $a_{2}$ can take any real value."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q73",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limits at Infinity and Derivatives"
+    },
+    "content": {
+      "questionText": "$f(x)$ is a differentiable function on the real line such that $\\lim_{x\\rightarrow\\infty}f(x)=1$ and $\\lim_{x\\rightarrow\\infty}f^{\\prime}(x)=\\alpha$ . Then",
+      "options": {
+        "A": "$\\alpha$ must be 0",
+        "B": "$\\alpha$ need not be 0, but $|\\alpha|<1$",
+        "C": "$\\alpha>1$",
+        "D": "$\\alpha<-1$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q74",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Derivatives and Inequalities"
+    },
+    "content": {
+      "questionText": "Let f and g be two differentiable functions such that $f^{\\prime}(x)\\le g^{\\prime}(x)$ for all $x<1$ and $f^{\\prime}(x)\\ge g^{\\prime}(x)$ for all $x>1$ Then",
+      "options": {
+        "A": "if $f(1)\\ge g(1)$, then $f(x)\\ge g(x)$ for all x",
+        "B": "if $f(1)\\le g(1),$ then $f(x)\\le g(x)$ for all x",
+        "C": "$f(1)\\le g(1)$",
+        "D": "$f(1)\\ge g(1).$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q75",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Arc Length of Parametric Curves"
+    },
+    "content": {
+      "questionText": "The length of the curve $x=t^{3}$, $y=3t^{2}$ from $t=0$ to $t=4$ is",
+      "options": {
+        "A": "$5\\sqrt{5}+1$",
+        "B": "$8(5\\sqrt{5}+1)$",
+        "C": "$5\\sqrt{5}-1$",
+        "D": "$8(5\\sqrt{5}-1)$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q76",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Double Integrals (Gaussian)"
+    },
+    "content": {
+      "questionText": "Given that $\\int_{-\\infty}^{\\infty}e^{-x^{2}}dx=\\sqrt{\\pi},$ the value of $\\int_{-\\infty}^{\\infty}\\int_{-\\infty}^{\\infty}e^{-(x^{2}+xy+y^{2})}dxdy$ is",
+      "options": {
+        "A": "$\\sqrt{\\pi/3}$",
+        "B": "$\\pi/\\sqrt{3}$",
+        "C": "$\\sqrt{2\\pi/3}$",
+        "D": "$2\\pi/\\sqrt{3}.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q77",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Double Integrals (Change of Order)"
+    },
+    "content": {
+      "questionText": "Let R be the triangle in the xy-plane bounded by the x-axis, the line $y=x,$ and the line $x=1$ The value of the double integral $\\int\\int_{R}\\frac{\\sin~x}{x}dxdy$ is",
+      "options": {
+        "A": "$1-\\cos~1$",
+        "B": "\\cos 1",
+        "C": "$\\frac{\\pi}{2}$",
+        "D": "$\\pi$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q78",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Limit of Integral"
+    },
+    "content": {
+      "questionText": "The value of $\\lim_{n\\rightarrow\\infty}[(n+1)\\int_{0}^{1}x^{n}\\ln(1+x)dx]$ is",
+      "options": {
+        "A": "0",
+        "B": "\\ln 2",
+        "C": "\\ln 3",
+        "D": "\\infty."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q79",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Multivariable Calculus",
+      "concept": "Maxima and Minima on a Line"
+    },
+    "content": {
+      "questionText": "Let $g(x,y)=\\max\\{12-x,8-y\\}$. Then the minimum value of $g(x,y)$ as (x, y) varies over the line $x+y=10$ is",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "1",
+        "D": "3."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q80",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Telescoping Series of Integrals"
+    },
+    "content": {
+      "questionText": "Let $0<\\alpha<\\beta<1$ Then $\\sum_{k=1}^{\\infty}\\int_{1/(k+\\beta)}^{1/(k+\\alpha)}\\frac{1}{1+x}dx$ is equal to",
+      "options": {
+        "A": "$\\log_{e}\\frac{\\beta}{\\alpha}$",
+        "B": "$\\log_{e}\\frac{1+\\beta}{1+\\alpha}$",
+        "C": "$\\log_{e}\\frac{1+\\alpha}{1+\\beta}$",
+        "D": "\\infty."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q81",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Riemann Sum Limits"
+    },
+    "content": {
+      "questionText": "If f is continuous in [0, 1] then $\\lim_{n\\rightarrow\\infty}\\sum_{j=0}^{[n/2]}\\frac{1}{n}f(\\frac{j}{n})$ (where [y] is the largest integer less than or equal to y)",
+      "options": {
+        "A": "does not exist",
+        "B": "exists and is equal to $\\frac{1}{2}\\int_{0}^{1}f(x)dx$",
+        "C": "exists and is equal to $\\int_{0}^{1}f(x)dx$",
+        "D": "exists and is equal to $\\int_{0}^{1/2}f(x)dx.$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q82",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Volume of Solid of Revolution"
+    },
+    "content": {
+      "questionText": "The volume of the solid, generated by revolving about the horizontal line $y=2$ the region bounded by $y^{2}\\le2x$, $x\\le8$ and $y\\ge2$, is",
+      "options": {
+        "A": "$2\\sqrt{2\\pi}$",
+        "B": "$28\\pi/3$",
+        "C": "$84\\pi$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q83",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Complex Numbers",
+      "concept": "Maxima and Minima"
+    },
+    "content": {
+      "questionText": "If $\\alpha$, $\\beta$ are complex numbers then the maximum value of $\\frac{\\alpha\\overline{\\beta}+\\overline{\\alpha}\\beta}{|\\alpha\\beta|}$ is",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "the expression may not always be a real number and hence maximum does not make sense",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q84",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Algebra",
+      "concept": "Inequalities and Sums"
+    },
+    "content": {
+      "questionText": "For positive real numbers $a_{1},a_{2},...,a_{100}$, let $p=\\sum_{i=1}^{100}a_{i}$ and $q=\\sum_{1\\le i<j\\le100}a_{i}a_{j}.$ Then",
+      "options": {
+        "A": "$q=\\frac{p^{2}}{2}$",
+        "B": "$q^{2}\\ge\\frac{p^{2}}{2}$",
+        "C": "$q<\\frac{p^{2}}{2}$",
+        "D": "none of the above."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q85",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations of Families of Curves"
+    },
+    "content": {
+      "questionText": "The differential equation of all the ellipses centred at the origin is",
+      "options": {
+        "A": "$y^{2}+x(y^{\\prime})^{2}-yy^{\\prime}=0$",
+        "B": "$xyy^{\\prime\\prime}+x(y^{\\prime})^{2}-yy^{\\prime}=0$",
+        "C": "$yy^{\\prime\\prime}+x(y^{\\prime})^{2}-xy^{\\prime}=0$",
+        "D": "none of these."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q86",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Parametric Equations and Curves"
+    },
+    "content": {
+      "questionText": "The coordinates of a moving point P satisfy the equations $\\frac{dx}{dt}=\\tan~x$, $\\frac{dy}{dt}=-\\sin^{2}x,$ $t\\ge0$ If the curve passes through the point $(\\pi/2,0)$ when $t=0,$ then the equation of the curve in rectangular co-ordinates is",
+      "options": {
+        "A": "$y=1/2~\\cos^{2}x$",
+        "B": "$y=\\sin~2x$",
+        "C": "$y=\\cos~2x+1$",
+        "D": "$y=\\sin^{2}x-1$."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q87",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "First Order Linear Differential Equations"
+    },
+    "content": {
+      "questionText": "If $x(t)$ is a solution of $(1-t^{2})dx-tx~dt=dt$ and $x(0)=1,$ then $x(\\frac{1}{2})$ is equal to",
+      "options": {
+        "A": "$\\frac{2}{\\sqrt{3}}(\\frac{\\pi}{6}+1)$",
+        "B": "$\\frac{2}{\\sqrt{3}}(\\frac{\\pi}{6}-1)$",
+        "C": "$\\frac{\\pi}{3\\sqrt{3}}$",
+        "D": "$\\frac{\\pi}{\\sqrt{3}}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q88",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Bernoulli Differential Equations"
+    },
+    "content": {
+      "questionText": "Let $f(x)$ be a given differentiable function. Consider the following differential equation in y: $f(x)\\frac{dy}{dx}=yf^{\\prime}(x)-y^{2}.$ The general solution of this equation is given by",
+      "options": {
+        "A": "$y=-\\frac{x+c}{f(x)}$",
+        "B": "$y^{2}=\\frac{f(x)}{x+c}$",
+        "C": "$y=\\frac{f(x)}{x+c}$",
+        "D": "$y=\\frac{[f(x)]^{2}}{x+c}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q89",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Second Order Linear Differential Equations"
+    },
+    "content": {
+      "questionText": "Let $y(x)$ be a non-trivial solution of the second order linear differential equation $\\frac{d^{2}y}{dx^{2}}+2c\\frac{dy}{dx}+ky=0.$ where $c<0$, $k>0$ and $c^{2}>k$. Then",
+      "options": {
+        "A": "$|y(x)|\\rightarrow\\infty$ as $x\\rightarrow\\infty$",
+        "B": "$|y(x)|\\rightarrow0$ as $x\\rightarrow\\infty$",
+        "C": "$\\lim_{x\\rightarrow\\pm\\infty}|y(x)|$ exists and is finite",
+        "D": "none of the above is true."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q90",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Differential Equations of Families of Curves"
+    },
+    "content": {
+      "questionText": "The differential equation of the system of circles touching the y-axis at the origin is",
+      "options": {
+        "A": "$x^{2}+y^{2}-2xy\\frac{dy}{dx}=0$",
+        "B": "$x^{2}+y^{2}+2xy\\frac{dy}{dx}=0$",
+        "C": "$x^{2}-y^{2}-2xy\\frac{dy}{dx}=0$",
+        "D": "$x^{2}-y^{2}+2xy\\frac{dy}{dx}=0$ ."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q91",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Calculus",
+      "concept": "Linear Differential Equations"
+    },
+    "content": {
+      "questionText": "Suppose a solution of the differential equation $(xy^{3}+x^{2}y^{7})\\frac{dy}{dx}=1$ , satisfies the initial condition $y(1/4)=1.$ Then the value of $\\frac{dy}{dx}$ when $y=-1$ is",
+      "options": {
+        "A": "$\\frac{4}{3}$",
+        "B": "$-\\frac{4}{3}$",
+        "C": "$\\frac{16}{5}$",
+        "D": "$-\\frac{16}{5}$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q92",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Group Theory and Normal Subgroups"
+    },
+    "content": {
+      "questionText": "Consider the group $G=\\{(\\begin{matrix}a&b\\\\ 0&a^{-1}\\end{matrix}) : a, b\\in\\mathbb{R}. a > 0\\}$ with usual matrix multiplication. Let $N=\\{(\\begin{matrix}1&b\\\\ 0&1\\end{matrix}):b\\in\\mathbb{R}\\}.$ Then,",
+      "options": {
+        "A": "N is not a subgroup of G",
+        "B": "N is a subgroup of G but not a normal subgroup",
+        "C": "N is a normal subgroup and the quotient group $G/N$ is of finite order",
+        "D": "N is a normal subgroup and the quotient group is isomorphic to $\\mathbb{R}^{+}$ (the group of positive reals with multiplication)."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Hard"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q93",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Group Theory and Element Order"
+    },
+    "content": {
+      "questionText": "Let G be a group with identity element e. If x and y are elements in G satisfying $x^{5}y^{3}=x^{8}y^{5}=e,$ then which of the following conditions is true?",
+      "options": {
+        "A": "$x=e$, $y=e$",
+        "B": "$x\\ne e,$ $y=e$",
+        "C": "$x=e,y\\ne e$",
+        "D": "$x\\ne e$ $y\\ne e$"
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  },
+  {
+    "id": "isi-pca-2016-q94",
+    "years": [
+      2016
+    ],
+    "classification": {
+      "subject": "Mathematics",
+      "topic": "Abstract Algebra",
+      "concept": "Group Homomorphisms"
+    },
+    "content": {
+      "questionText": "Let G be the group $\\{\\pm1,\\pm i\\}$ with multiplication of complex numbers as composition. Let H be the quotient group $\\mathbb{Z}/4\\mathbb{Z}$ Then the number of nontrivial group homomorphisms from H to G is",
+      "options": {
+        "A": "4",
+        "B": "1",
+        "C": "2",
+        "D": "3."
+      }
+    },
+    "metadata": {
+      "isRepeating": false,
+      "occurrenceCount": 1,
+      "trend": "",
+      "difficulty": "Medium"
+    }
+  }
+]
